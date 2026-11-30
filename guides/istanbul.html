@@ -509,61 +509,20 @@ footer .wrap{display:grid;gap:6px}
 .chip-r:hover{border-color:var(--c)}
 .chip-r[aria-pressed="true"]{background:var(--c);border-color:var(--c);color:#fff}
 .chip-r[aria-pressed="true"] .dot{background:#fff}
-.gmap{position:relative;width:100%;background:#a9d3ee;overflow:hidden;min-height:0}
-.gmap>svg{position:absolute;inset:0;width:100%;height:100%;display:block}
-.map .sea{fill:#a9d3ee}
-.map .land{fill:#f7f3ea;stroke:#88abc3;stroke-width:1}
-.map .wl{font:italic 600 13px "Noto Sans KR",sans-serif;fill:#3c78a3;letter-spacing:.12em}
-.map .ctx{fill:none;stroke:#9aa5b3;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
-.map .ctx.b1{stroke:#5b6b80;stroke-width:2.6}
-.map .ctx.t3{stroke:#0f8a8f;stroke-width:2.2;opacity:.75}
-.map .ctl{font:700 11px "Noto Sans KR",sans-serif;fill:#5b6b80}
-.map .case{fill:none;stroke:#fff;stroke-linecap:round;stroke-linejoin:round;opacity:.92}
-.map .ln{fill:none;stroke-linecap:round;stroke-linejoin:round}
-.map .rt{transition:opacity .25s}
-.map .rt.dim{opacity:.12}
-.map .st{fill:#fff;stroke:#10213a;stroke-width:2}
-.map .st.xf{stroke-width:2.6}
-.map .st.air{fill:#10213a;stroke:#fff;stroke-width:1.5}
-.map .pin{fill:#e30a17;stroke:#fff;stroke-width:2.5}
-.map .nb{fill:#10213a;stroke:#fff;stroke-width:2}
-.map .zn{fill:#fff;stroke:#1d4f91;stroke-width:2.4}
-.map .nt{font:800 11.5px "Noto Sans KR",sans-serif;fill:#fff}
-.map .nt.zt{fill:#1d4f91}
-.map .lb{font:800 14px "Noto Sans KR",sans-serif;fill:#10213a}
-.map .lb.big{font-size:16px}
-.map .lb.small{font-size:12px;font-weight:700}
-.map .lb2{font:500 11.5px "Noto Sans KR",sans-serif;fill:#3d4d63}
-.map .sl{font:800 12px "Noto Sans KR",sans-serif}
-.map .edge{font:700 12px "Noto Sans KR",sans-serif;fill:#10213a}
-.map .scale path{fill:none;stroke:#10213a;stroke-width:1.6}
-.map .scale text,.map .north text{font:700 11px "Noto Sans KR",sans-serif;fill:#10213a}
-.map .north path{fill:#10213a}
-/* 라벨 뒤 흰 바탕(plate): 다크 모드/휴대폰 강제 다크에서도 글자와 바탕이 함께 뒤집혀 읽히도록 */
-.map .plate{fill:#fff;opacity:.88}
-.map a{cursor:pointer}
-.map a:hover .lb,.map a:focus .lb{fill:#1a56b8;text-decoration:underline}
-.map a:focus-visible circle{stroke:#0f8a8f;stroke-width:3.5}
-/* 다크 모드에서도 지도는 밝은 바탕 + 진한 글자를 유지한다 (라벨이 흰 덩어리로 뭉개지지 않게) */
+/* 지도는 캔버스에 그린다. 삼성 인터넷 '강제 다크 모드'는 인라인 SVG 안의 글자색을
+   흰색으로 뒤집어 흐릿하게 만들지만, 캔버스(그림) 안의 색은 뒤집지 못한다. */
+.gmap{position:relative;width:100%;background:#a9d3ee;overflow:hidden;min-height:0;isolation:isolate}
+.gmap>canvas.mapcv{position:absolute;inset:0;width:100%;height:100%;display:block;border:0}
+/* 누를 수 있는 정류장: 캔버스 위에 겹쳐 둔 투명 링크 (구글 지도 열기) */
+.gmap>a.hot{position:absolute;display:block;background:transparent;border-radius:9px;
+  -webkit-tap-highlight-color:transparent}
+.gmap>a.hot:focus-visible{outline:3px solid #0f8a8f;outline-offset:1px;background:rgba(15,138,143,.14)}
+/* 다크 모드에서도 지도 카드는 밝게 둔다 */
 @media (prefers-color-scheme:dark){
   :root:not([data-theme="light"]) .mapcard{background:#fff;color:#10213a}
-  :root:not([data-theme="light"]) .gmap{background:#a9d3ee}
-  :root:not([data-theme="light"]) .map .lb,
-  :root:not([data-theme="light"]) .map .edge,
-  :root:not([data-theme="light"]) .map .scale text,
-  :root:not([data-theme="light"]) .map .north text{fill:#0f172a}
-  :root:not([data-theme="light"]) .map .lb2{fill:#3d4d63}
-  :root:not([data-theme="light"]) .map .plate{fill:#fff}
   :root:not([data-theme="light"]) .mapfoot{color:#4f5f75;border-top-color:#e3e9f1}
 }
 :root[data-theme="dark"] .mapcard{background:#fff;color:#10213a}
-:root[data-theme="dark"] .gmap{background:#a9d3ee}
-:root[data-theme="dark"] .map .lb,
-:root[data-theme="dark"] .map .edge,
-:root[data-theme="dark"] .map .scale text,
-:root[data-theme="dark"] .map .north text{fill:#0f172a}
-:root[data-theme="dark"] .map .lb2{fill:#3d4d63}
-:root[data-theme="dark"] .map .plate{fill:#fff}
 :root[data-theme="dark"] .mapfoot{color:#4f5f75;border-top-color:#e3e9f1}
 .mapfoot{display:flex;flex-wrap:wrap;gap:6px 16px;align-items:center;padding:10px 14px;font-size:13px;color:#4f5f75;border-top:1px solid #e3e9f1}
 .mapfoot .k{display:inline-flex;align-items:center;gap:6px;white-space:nowrap}
@@ -638,8 +597,6 @@ footer .wrap{display:grid;gap:6px}
   .chips[data-chips]{flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none;-webkit-mask-image:linear-gradient(90deg,#000 86%,transparent);mask-image:linear-gradient(90deg,#000 86%,transparent);padding-right:28px}
   .chips[data-chips]::-webkit-scrollbar{display:none}
   .chip-r{flex:none;font-size:13.5px;min-height:38px}
-  .map .lb{font-size:12.5px}.map .lb.big{font-size:14px}.map .lb.small{font-size:11px}
-  .map .wl{font-size:11px}
 }
 @media print{
   .chips,.gbtn,.mbtn{display:none!important}
@@ -666,7 +623,7 @@ footer .wrap{display:grid;gap:6px}
   </div>
   <div class="mapcard" id="map">
    <div class="chips" data-chips="all" role="group" aria-label="노선 고르기"></div>
-   <div class="gmap map" data-map="reg"><svg id="m-reg" role="img" aria-label="İzmit에서 İstanbul까지 실제 지도 위 다섯 가지 노선: 초록선 버스+배, 파란선 200번, 빨간선 YHT, 노란선 차량, 보라선 Ada Ekspresi"></svg></div>
+   <div class="gmap map" data-map="reg" data-label="İzmit에서 İstanbul까지 실제 지도 위 다섯 가지 노선: 초록선 버스+배, 파란선 200번, 빨간선 YHT, 노란선 차량, 보라선 Ada Ekspresi"></div>
    <div class="mapfoot">
     <span class="k"><svg viewBox="0 0 30 10" aria-hidden="true"><line x1="3" y1="5" x2="27" y2="5" stroke="#10213a" stroke-width="3.5" stroke-linecap="round"/></svg>버스·열차·차</span>
     <span class="k"><svg viewBox="0 0 30 10" aria-hidden="true"><line x1="2" y1="5" x2="28" y2="5" stroke="#10213a" stroke-width="3.5" stroke-dasharray="7 5"/></svg>배 · 해저 터널</span>
@@ -1096,7 +1053,7 @@ footer .wrap{display:grid;gap:6px}
  <p class="mut lead">숙소에서 <b>Kocaelispor T3 트램 정류장</b>까지 걸어서 6분입니다. 트램을 타면 🔵 파란선이 타는 <b>Otogar</b>와 🔴·🟣 기차역 <b>İzmit Gar</b>까지 갈아타지 않고 한 번에 갑니다. 다만 🟢 초록선(하렘행 버스)은 Otogar에 서지 않으니, <b>Efe Tur 시내 영업소</b>(Fevziye 정류장)이나 버스 타는 곳 <b>Efetur Yenidoğan</b>으로 가야 합니다.</p>
  <figure class="mapfig" aria-label="숙소에서 각 노선 출발점까지 지도">
   <div class="chips" data-chips="bus,b200,yht,car,ada"></div>
-  <div class="gmap map" data-map="izm"><svg id="m-izm" role="img" aria-label="İzmit 시내 지도: 숙소, Efetur Yenidoğan 버스 타는 곳, İzmit Garı, Efe Tur 시내 영업소와 Fevziye 정류장, İzmit Otogarı, Kocaelispor 트램 정류장"></svg></div>
+  <div class="gmap map" data-map="izm" data-label="İzmit 시내 지도: 숙소, Efetur Yenidoğan 버스 타는 곳, İzmit Garı, Efe Tur 시내 영업소와 Fevziye 정류장, İzmit Otogarı, Kocaelispor 트램 정류장"></div>
   <ol class="maplist">
    <li><span class="mnum">1</span><span><b>Efetur Yenidoğan</b> <span class="swd" style="--c:#0e9f6e"></span>Harem행 버스 <b>실제 타는 곳</b> · 택시 직행 12~15분 (11.5 km)<br><small>Otogar가 아닙니다. 기사님께 “Efetur Yenidoğan, lütfen.”</small><br><a href="https://maps.app.goo.gl/NDZSHwDCVAhvokFWA" target="_blank" rel="noopener">구글 지도</a> · <a href="https://www.google.com/maps/dir/?api=1&amp;destination=Efetur%20Yenido%C4%9Fan%20%C4%B0zmit&amp;travelmode=driving" target="_blank" rel="noopener">택시 경로</a></span></li>
    <li><span class="mnum">2</span><span><b>İzmit Garı</b> <span class="swd" style="--c:#e11d2e"></span><span class="swd" style="--c:#7c3aed"></span>YHT · Ada Ekspresi · 택시 15분 (11 km, 막히면 20~25분) · 트램 38분<br><a href="https://www.google.com/maps/search/?api=1&amp;query=%C4%B0zmit%20Gar%C4%B1" target="_blank" rel="noopener">구글 지도</a> · <a href="https://www.google.com/maps/dir/?api=1&amp;destination=%C4%B0zmit%20Gar%C4%B1&amp;travelmode=driving" target="_blank" rel="noopener">택시 경로</a></span></li>
@@ -1169,7 +1126,7 @@ footer .wrap{display:grid;gap:6px}
 
  <figure class="mapfig" aria-label="İstanbul 도착 지도">
   <div class="chips" data-chips="bus,b200,yht,car,ada"></div>
-  <div class="gmap map" data-map="ist"><svg id="m-ist" role="img" aria-label="İstanbul 도착 지도: 노선별 색으로 표시한 T1 트램, M2·M4 지하철, B1 Marmaray, F1 푸니쿨라, YHT, Harem 배"></svg></div>
+  <div class="gmap map" data-map="ist" data-label="İstanbul 도착 지도: 노선별 색으로 표시한 T1 트램, M2·M4 지하철, B1 Marmaray, F1 푸니쿨라, YHT, Harem 배"></div>
   <div class="mapfoot"><span class="k"><svg viewBox="0 0 30 10" aria-hidden="true"><line x1="3" y1="5" x2="27" y2="5" stroke="#1d4ed8" stroke-width="4" stroke-linecap="round"/></svg>T1 트램</span><span class="k"><svg viewBox="0 0 30 10" aria-hidden="true"><line x1="3" y1="5" x2="27" y2="5" stroke="#16a34a" stroke-width="4" stroke-linecap="round"/></svg>M2 지하철</span><span class="k"><svg viewBox="0 0 30 10" aria-hidden="true"><line x1="3" y1="5" x2="27" y2="5" stroke="#db2777" stroke-width="4" stroke-linecap="round"/></svg>M4 지하철</span><span class="k"><svg viewBox="0 0 30 10" aria-hidden="true"><line x1="3" y1="5" x2="27" y2="5" stroke="#7c3aed" stroke-width="4" stroke-linecap="round"/></svg>B1 Marmaray</span><span class="k"><svg viewBox="0 0 30 10" aria-hidden="true"><line x1="3" y1="5" x2="27" y2="5" stroke="#f97316" stroke-width="4" stroke-linecap="round"/></svg>F1 푸니쿨라</span><span class="k"><svg viewBox="0 0 30 10" aria-hidden="true"><line x1="3" y1="5" x2="27" y2="5" stroke="#dc2626" stroke-width="4" stroke-linecap="round"/></svg>YHT 고속열차</span><span class="k"><svg viewBox="0 0 30 10" aria-hidden="true"><line x1="3" y1="5" x2="27" y2="5" stroke="#0891b2" stroke-width="4" stroke-dasharray="7 5" stroke-linecap="round"/></svg>Harem–Sirkeci 배</span><span class="k"><svg viewBox="0 0 30 10" aria-hidden="true"><line x1="3" y1="5" x2="27" y2="5" stroke="#0e9f6e" stroke-width="4" stroke-linecap="round"/></svg>Harem행 버스</span></div>
   <ol class="maplist">
    <li><span class="mnum">1</span><span><b>Sirkeci</b> Harem 배 선착장 · Marmaray역 · T1. Ayasofya까지 걸어서 10분<br><a href="https://www.google.com/maps/search/?api=1&amp;query=Sirkeci%20Harem%20Arabal%C4%B1%20Vapur%20%C4%B0skelesi" target="_blank" rel="noopener">선착장</a> · <a href="https://www.google.com/maps/search/?api=1&amp;query=Sirkeci%20Marmaray%20%C4%B0stasyonu" target="_blank" rel="noopener">Marmaray역</a></span></li>
@@ -2086,7 +2043,7 @@ const STOPS={
   {k:'sogutlu',t:'Söğütlüçeşme',a:'start',dx:8,dy:15,q:'sogutlu',x:1},
   {k:'haremotogar',t:'Harem',a:'start',dx:16,dy:-10,ma:'start',mdx:17,mdy:5,m:1,q:'haremotogar',x:1},
   {k:'sirkeci',t:'Sirkeci',s:'구시가지',big:1,a:'end',dx:-12,dy:-11,ma:'middle',mdx:8,mdy:-15,m:1,q:'sirkeci'},
-  {k:'dudullu',t:'Dudullu',a:'start',dx:7,dy:4,q:'dudullu',sm:1},
+  {k:'dudullu',t:'Dudullu',a:'start',dx:7,dy:4,q:'dudullu',sm:1,hs:1},
   {k:'alibeykoy',t:'Alibeyköy',a:'start',dx:7,dy:4,q:'alibeykoy',sm:1},
   {k:'esenler',t:'Esenler',a:'start',dx:7,dy:-4,q:'esenler',sm:1}
  ],
@@ -2140,117 +2097,226 @@ function midpoint(p){
  for(let i=1;i<p.length;i++){if(h<=seg[i-1]){const t=h/(seg[i-1]||1);return[p[i-1][0]+(p[i][0]-p[i-1][0])*t,p[i-1][1]+(p[i][1]-p[i-1][1])*t]}h-=seg[i-1]}
  return p[p.length-1];
 }
-const tw=(t,fs)=>[...String(t||'')].reduce((n,c)=>n+(c.charCodeAt(0)>0x2e80?1:(c===' '?.32:.6)),0)*fs;
-function label(x,y,t,s,a,cls,sm,W,H){
- const fs=cls==='big'?(sm?14:16):(cls==='small'?(sm?11:12):(sm?12.5:14)),w=Math.max(tw(t,fs),s&&!sm?tw(s,11.5):0);
- let L=a==='end'?x-w:(a==='middle'?x-w/2:x),R=L+w;
- if(W){if(L<4)x+=4-L;else if(R>W-4)x-=R-(W-4)}
- if(H&&y<14)y=14;
- let o=`<text x="${f1(x)}" y="${f1(y)}" text-anchor="${a||'start'}" class="lb ${cls||''}">${esc(t)}</text>`;
- if(s&&!sm) o+=`<text x="${f1(x)}" y="${f1(y+14)}" text-anchor="${a||'start'}" class="lb2">${esc(s)}</text>`;
- return o;
-}
-const SVGNS='http://www.w3.org/2000/svg';
-/* 라벨 뒤에 흰 바탕(plate)을 깔아, 다크 모드나 휴대폰의 강제 다크가 글자색을 뒤집어도 바탕과 함께 뒤집혀 읽히게 한다 */
-function plates(svg,W,H){
- svg.querySelectorAll('text').forEach(t=>{
-  if(t.classList.contains('nt')) return;
-  if(t.hasAttribute('transform')) return;
-  let b; try{b=t.getBBox()}catch(e){return}
-  if(!b.width||!b.height) return;
-  const big=t.classList.contains('lb'),padY=big?2:1.4,padX=big?3.2:2.2;
-  let x=b.x-padX,y=b.y-padY,w=b.width+padX*2,h=b.height+padY*2;
-  const free=!t.hasAttribute('transform')&&!t.closest('g[transform]');
-  if(free&&W){
-   let dx=0;
-   if(x<0.5) dx=0.5-x; else if(x+w>W-2) dx=(W-2)-(x+w);
-   if(dx){ const tx=(parseFloat(t.getAttribute('x'))||0)+dx; t.setAttribute('x',f1(tx)); x+=dx; }
-   if(y<0.5){ const ty=(parseFloat(t.getAttribute('y'))||0)+(0.5-y); t.setAttribute('y',f1(ty)); y=0.5; }
-  }
-  const r=document.createElementNS(SVGNS,'rect');
-  r.setAttribute('x',f1(x)); r.setAttribute('y',f1(y));
-  r.setAttribute('width',f1(w)); r.setAttribute('height',f1(h));
-  r.setAttribute('rx',3); r.setAttribute('class','plate');
-  t.parentNode.insertBefore(r,t);
- });
-}
+/* ── 지도는 캔버스에 그린다 ───────────────────────────────────────────
+   휴대폰 브라우저(삼성 인터넷)의 '강제 다크 모드'는 인라인 SVG 안의 글자색을
+   흰색으로 뒤집어, 흰 바탕 위 흰 글자로 만들어 지도를 흐리게 만든다.
+   캔버스에 그린 그림은 이런 색 뒤집기를 하지 않으므로, 지도·경로·모든 라벨을
+   캔버스에 그리고, 누를 수 있는 정류장은 투명한 HTML 링크(.hot)를 위에 겹쳐
+   클릭·필터·테마 전환을 그대로 살린다. */
+const FONT='"Noto Sans KR","Malgun Gothic",system-ui,sans-serif';
+const LANDP={};
+function path2d(id,src){ if(!LANDP[id]) LANDP[id]=new Path2D(src); return LANDP[id]; }
+function rr(c,x,y,w,h,r){ r=Math.min(r,Math.abs(w)/2,Math.abs(h)/2); c.beginPath();
+ c.moveTo(x+r,y); c.lineTo(x+w-r,y); c.quadraticCurveTo(x+w,y,x+w,y+r);
+ c.lineTo(x+w,y+h-r); c.quadraticCurveTo(x+w,y+h,x+w-r,y+h);
+ c.lineTo(x+r,y+h); c.quadraticCurveTo(x,y+h,x,y+h-r);
+ c.lineTo(x,y+r); c.quadraticCurveTo(x,y,x+r,y); c.closePath(); }
+const dashes=a=>a?a.trim().split(/[ ,]+/).map(Number).filter(n=>!isNaN(n)):[];
 function draw(id){
- const svg=document.getElementById('m-'+id); if(!svg) return;
- const g=GEO[id],W=svg.clientWidth,H=svg.clientHeight; if(!W||!H) return;
+ const box=document.querySelector('.gmap[data-map="'+id+'"]'); if(!box) return;
+ const g=GEO[id],W=box.clientWidth,H=box.clientHeight; if(!W||!H) return;
+ const dpr=Math.max(1,Math.min(window.devicePixelRatio||1,3));
+ let cv=box.querySelector('canvas.mapcv');
+ if(!cv){ cv=document.createElement('canvas'); cv.className='mapcv'; box.appendChild(cv); }
+ cv.setAttribute('role','img'); cv.setAttribute('aria-label',box.getAttribute('data-label')||'');
+ if(cv.width!==Math.round(W*dpr)||cv.height!==Math.round(H*dpr)){ cv.width=Math.round(W*dpr); cv.height=Math.round(H*dpr); }
+ const c=cv.getContext('2d');
+ c.setTransform(dpr,0,0,dpr,0,0); c.clearRect(0,0,W,H);
  const s=Math.min(W/g.w,H/g.h),ox=(W-g.w*s)/2,oy=(H-g.h*s)/2,sm=W<620;
  const P=q=>[ox+q[0]*s,oy+q[1]*s];
- let o=`<rect width="${W}" height="${H}" class="sea"/>`;
- o+=`<g transform="translate(${f1(ox)} ${f1(oy)}) scale(${s.toFixed(5)})"><path d="${g.land}" class="land" vector-effect="non-scaling-stroke"/></g>`;
+ const LBL=[],MARK=[],HOT=[],placed=[];
+ const LSZ=cls=>cls==='big'?(sm?14:16):(cls==='small'?(sm?11:12):(sm?12.5:14));
+ function L(o){ o.anchor=o.anchor||'start'; o.weight=o.weight||'800'; o.color=o.color||'#0f172a';
+  o.plate=o.plate!==false; o.alpha=o.alpha==null?1:o.alpha; o.letter=o.letter||0;
+  o.subSize=o.subSize||11.5; o.subColor=o.subColor||'#3d4d63'; LBL.push(o); return o; }
+ function circle(x,y,r,fill,stroke,lw){ c.beginPath(); c.arc(x,y,r,0,Math.PI*2);
+  if(fill){ c.fillStyle=fill; c.fill(); } if(stroke){ c.strokeStyle=stroke; c.lineWidth=lw; c.stroke(); } }
+ function num(x,y,t,color,size){ c.font='800 '+size+'px '+FONT; c.fillStyle=color;
+  c.textAlign='center'; c.textBaseline='alphabetic'; c.fillText(t,x,y); c.textAlign='left'; }
+ function stroke(p,col,width,dashArr,alpha,casew){
+  c.globalAlpha=alpha; c.lineCap='round'; c.lineJoin='round';
+  c.beginPath(); p.forEach((q,i)=>i?c.lineTo(q[0],q[1]):c.moveTo(q[0],q[1]));
+  if(casew>0){ c.strokeStyle='rgba(255,255,255,.92)'; c.lineWidth=casew; c.setLineDash([]); c.stroke(); }
+  c.strokeStyle=col; c.lineWidth=width; c.setLineDash(dashArr||[]); c.stroke(); c.setLineDash([]);
+  c.globalAlpha=1;
+ }
+ /* 바다·육지 */
+ c.fillStyle='#a9d3ee'; c.fillRect(0,0,W,H);
+ c.save(); c.translate(ox,oy); c.scale(s,s);
+ const lp=path2d(id,g.land);
+ c.fillStyle='#f7f3ea'; c.fill(lp);
+ c.lineWidth=Math.max(0.6,1/s); c.strokeStyle='#88abc3'; c.stroke(lp);
+ c.restore();
+ /* 바다 이름 */
  (WATER[id]||[]).forEach(w=>{ if(sm&&w.sm) return; const p=P([w.x,w.y]);
-  o+=`<text x="${f1(p[0])}" y="${f1(p[1])}" text-anchor="middle" class="wl"${w.r?` transform="rotate(${w.r} ${f1(p[0])} ${f1(p[1])})"`:''}>${esc(w.t)}</text>`});
- (g.ctx||[]).forEach(c=>{ const p=c.p.map(P);
-  o+=`<path d="${pd(p)}" class="ctx ${c.k}"/>`;
-  if(!sm&&c.t){const m=c.li!=null&&p[c.li+1]?midpoint([p[c.li],p[c.li+1]]):midpoint(p);o+=`<text x="${f1(m[0]+6)}" y="${f1(m[1]-6)}" class="ctl">${esc(c.t)}</text>`}});
+  L({t:w.t,x:p[0],y:p[1],anchor:'middle',size:sm?11:13,weight:'600',italic:true,color:'#3c78a3',
+     plate:false,rot:w.r||0,letter:(sm?11:13)*0.12})});
+ /* 보조선 */
+ (g.ctx||[]).forEach(k=>{ const p=k.p.map(P);
+  c.globalAlpha=k.k==='t3'?.75:1; c.lineCap='round'; c.lineJoin='round';
+  c.beginPath(); p.forEach((q,i)=>i?c.lineTo(q[0],q[1]):c.moveTo(q[0],q[1]));
+  c.strokeStyle=k.k==='b1'?'#5b6b80':(k.k==='t3'?'#0f8a8f':'#9aa5b3');
+  c.lineWidth=k.k==='b1'?2.6:(k.k==='t3'?2.2:2); c.stroke(); c.globalAlpha=1;
+  if(!sm&&k.t){ const m=(k.li!=null&&p[k.li+1])?midpoint([p[k.li],p[k.li+1]]):midpoint(p);
+   L({t:k.t,x:m[0]+6,y:m[1]-6,size:11,weight:'700',color:'#5b6b80'})}});
+ /* 노선 */
  const ids=ORDER.filter(r=>g.routes[r]).sort((a,b)=>(a===sel)-(b===sel));
  ids.forEach(rid=>{
-  const dim=sel&&sel!==rid,hi=sel===rid,col=RC[rid];
-  o+=`<g class="rt${dim?' dim':''}${hi?' hi':''}" data-r="${rid}">`;
+  const dim=sel&&sel!==rid,hi=sel===rid,col=RC[rid],al=dim?.12:1;
   g.routes[rid].forEach(sg=>{
    if(id==='izm'&&(sg.st==='taxi'||sg.st==='svc')&&!hi) return;
-   let p=offset(sg.p.map(P),((OFF[id]||{})[rid]||0)*(sm?.6:1));
-   const w=(SW[sg.st]||4)*(sm?.8:1)+(hi?1.8:0),d=pd(p);
-   if(!(sg.st==='dot'||sg.st==='svc')) o+=`<path d="${d}" class="case" stroke-width="${f1(w+3.2)}"/>`;
-   o+=`<path d="${d}" stroke="${col}" stroke-width="${f1(w)}"${DASH[sg.st]?` stroke-dasharray="${DASH[sg.st]}"`:''} class="ln ${sg.st}"/>`;
-   if(sg.st==='arrow'){const a=p[p.length-1],b=p[p.length-2],ang=Math.atan2(a[1]-b[1],a[0]-b[0]),L=9+w;
-    o+=`<path d="M${f1(a[0]+Math.cos(ang)*4)},${f1(a[1]+Math.sin(ang)*4)}L${f1(a[0]-Math.cos(ang-.5)*L)},${f1(a[1]-Math.sin(ang-.5)*L)}L${f1(a[0]-Math.cos(ang+.5)*L)},${f1(a[1]-Math.sin(ang+.5)*L)}Z" fill="${col}"/>`}
-   if(sg.t&&!sm&&(hi||(!sel&&id!=='izm'))){const m=midpoint(p);o+=`<text x="${f1(m[0])}" y="${f1(m[1]-8)}" text-anchor="middle" class="sl" fill="${col}">${esc(sg.t)}</text>`}
+   const p=offset(sg.p.map(P),((OFF[id]||{})[rid]||0)*(sm?.6:1));
+   const w=(SW[sg.st]||4)*(sm?.8:1)+(hi?1.8:0);
+   stroke(p,col,w,dashes(DASH[sg.st]),al,(sg.st==='dot'||sg.st==='svc')?0:w+3.2);
+   if(sg.st==='arrow'){const a=p[p.length-1],b=p[p.length-2],ang=Math.atan2(a[1]-b[1],a[0]-b[0]),Lh=9+w;
+    c.globalAlpha=al; c.fillStyle=col; c.beginPath();
+    c.moveTo(a[0]+Math.cos(ang)*4,a[1]+Math.sin(ang)*4);
+    c.lineTo(a[0]-Math.cos(ang-.5)*Lh,a[1]-Math.sin(ang-.5)*Lh);
+    c.lineTo(a[0]-Math.cos(ang+.5)*Lh,a[1]-Math.sin(ang+.5)*Lh);
+    c.closePath(); c.fill(); c.globalAlpha=1}
+   if(sg.t&&!sm&&(hi||(!sel&&id!=='izm'))){const m=midpoint(p);
+    L({t:sg.t,x:m[0],y:m[1]-8,anchor:'middle',size:12,weight:'800',color:col,alpha:al})}
   });
-  o+='</g>';
  });
  if(id==='reg'||id==='ist'){
   const fp=g.routes.bus&&g.routes.bus.find(x=>x.st==='ferry'), tp=g.routes.car&&g.routes.car.find(x=>x.st==='tunnel');
-  if(fp&&(!sel||sel==='bus')&&!(id==='reg'&&sm)){const m=midpoint(fp.p.map(P));o+=`<text x="${f1(m[0])}" y="${f1(m[1]-(id==='ist'?10:7))}" text-anchor="middle" class="sl" fill="${RC.bus}">${id==='ist'?'배 20분':'배'}</text>`}
-  if(id==='ist'&&tp&&(!sel||sel==='car')&&!sm){const m=midpoint(tp.p.map(P));o+=`<text x="${f1(m[0])}" y="${f1(m[1]+18)}" text-anchor="middle" class="sl" fill="${RC.car}">유라시아 터널(차량)</text>`}
+  if(fp&&(!sel||sel==='bus')&&!(id==='reg'&&sm)){const m=midpoint(fp.p.map(P));
+   L({t:id==='ist'?'배 20분':'배',x:m[0],y:m[1]-(id==='ist'?10:7),anchor:'middle',size:12,weight:'800',color:RC.bus})}
+  if(id==='ist'&&tp&&(!sel||sel==='car')&&!sm){const m=midpoint(tp.p.map(P));
+   L({t:'유라시아 터널(차량)',x:m[0],y:m[1]+18,anchor:'middle',size:12,weight:'800',color:RC.car})}
  }
  (g.lines||[]).forEach(Ln=>{
   const dim=sel&&!Ln.r.includes(sel),hi=sel&&Ln.r.includes(sel);
   let p=Ln.p.map(P); if(Ln.id==='yht') p=offset(p,sm?3:5);
-  const w=(Ln.w||4)*(sm?.8:1)+(hi?1.4:0),d=pd(p);
-  o+=`<g class="rt${dim?' dim':''}"><path d="${d}" class="case" stroke-width="${f1(w+3)}"/><path d="${d}" stroke="${Ln.c}" stroke-width="${f1(w)}"${Ln.d&&Ln.d!=='2 0'?` stroke-dasharray="${Ln.d}"`:''} class="ln"/></g>`;
+  const w=(Ln.w||4)*(sm?.8:1)+(hi?1.4:0);
+  stroke(p,Ln.c,w,(Ln.d&&Ln.d!=='2 0')?dashes(Ln.d):[],dim?.12:1,w+3);
  });
  if(g.lines){
   const lab={b1:'B1 Marmaray',t1:'T1',m2:'M2',m4:'M4',f1:'F1',yht:'YHT',ferry:'배 20분',bus:'하렘행 버스'};
   const at={b1:[2,3,.5,0,-9],t1:[10,11,.5,0,-8],m2:[5,6,.5,8,0],m4:[3,4,.5,0,-8],f1:[0,1,.5,0,-8],yht:[1,2,.45,16,4],ferry:[1,2,.45,0,18],bus:[1,2,.45,0,-9]};
-  if(!sm) g.lines.forEach(Ln=>{const s_=at[Ln.id]; if(!s_||(sel&&!Ln.r.includes(sel))) return; const A_=P(Ln.p[s_[0]]),B_=P(Ln.p[s_[1]]);
-   o+=`<text x="${f1(A_[0]+(B_[0]-A_[0])*s_[2]+s_[3])}" y="${f1(A_[1]+(B_[1]-A_[1])*s_[2]+s_[4])}" text-anchor="middle" class="sl" fill="${Ln.c}">${esc(lab[Ln.id])}</text>`});
+  if(!sm) g.lines.forEach(Ln=>{const s_=at[Ln.id]; if(!s_||(sel&&!Ln.r.includes(sel))) return;
+   const A_=P(Ln.p[s_[0]]),B_=P(Ln.p[s_[1]]);
+   L({t:lab[Ln.id],x:A_[0]+(B_[0]-A_[0])*s_[2]+s_[3],y:A_[1]+(B_[1]-A_[1])*s_[2]+s_[4],
+      anchor:'middle',size:12,weight:'800',color:Ln.c})});
  }
+ /* 역·선착장 */
  (g.sta||[]).forEach(st=>{
-  const [x,y]=P(st.p); const showL=!sm||st.m; let m='';
-  if(st.n){m+=`<circle cx="${f1(x)}" cy="${f1(y)}" r="${sm?8:9.5}" class="nb"/><text x="${f1(x)}" y="${f1(y+4.2)}" text-anchor="middle" class="nt">${esc(st.n)}</text>`}
-  else if(st.pl){m+=`<circle cx="${f1(x)}" cy="${f1(y)}" r="${sm?2.6:3.4}" fill="#10213a"/>`}
-  else{m+=`<circle cx="${f1(x)}" cy="${f1(y)}" r="${st.x?(sm?4.5:6):(sm?3:4.2)}" fill="#fff" stroke="${st.c}" stroke-width="${st.x?3:2.4}"/>`}
-  if(showL) m+=label(x+st.dx,y+st.dy,st.t,st.s,st.a,st.b?'':(st.sm||st.pl?'small':''),sm,W,H);
-  o+=`<a href="${GM(st.t+' İstanbul')}" target="_blank" rel="noopener" aria-label="${esc(st.t)} 구글 지도">${m}</a>`;
+  const [x,y]=P(st.p); const showL=!sm||st.m, marks=[];
+  if(st.n){ const r=sm?8:9.5; circle(x,y,r,'#10213a','#fff',2); num(x,y+4.2,st.n,'#fff',11.5); marks.push([x,y,r]); }
+  else if(st.pl){ const r=sm?2.6:3.4; circle(x,y,r,'#10213a',null,0); marks.push([x,y,r]); }
+  else { const r=st.x?(sm?4.5:6):(sm?3:4.2); circle(x,y,r,'#fff',st.c,st.x?3:2.4); marks.push([x,y,r]); }
+  let lb=null;
+  if(showL) lb=L({t:st.t,x:x+st.dx,y:y+st.dy,anchor:st.a,sub:(st.s&&!sm)?st.s:null,
+    size:LSZ(st.b?'':(st.sm||st.pl?'small':'')),own:[x,y]});
+  marks.forEach(m=>MARK.push({x:m[0],y:m[1],r:m[2]}));
+  HOT.push({href:GM(st.t+' İstanbul'),label:st.t,marks:marks,l:lb});
  });
+ /* 정류장·숙소 */
  (STOPS[id]||[]).forEach(st=>{
   const q=g.stops[st.k]; if(!q||(sm&&st.hs)) return; const [x,y]=P(q);
   const la=sm&&st.ma?st.ma:st.a, ldx=sm&&st.mdx!=null?st.mdx:(st.dx||0), ldy=sm&&st.mdy!=null?st.mdy:(st.dy||0);
-  const showL=st.t&&(!sm||st.m);
-  let m='';
-  if(st.big){m+=`<circle cx="${f1(x)}" cy="${f1(y)}" r="${sm?6.6:10}" class="pin"/><circle cx="${f1(x)}" cy="${f1(y)}" r="${sm?2.6:4}" fill="#fff"/>`}
-  else if(st.n){const z=st.z;m+=`<circle cx="${f1(x)}" cy="${f1(y)}" r="${sm?8:9.5}" class="${z?'zn':'nb'}"/><text x="${f1(x)}" y="${f1(y+4.2)}" text-anchor="middle" class="nt${z?' zt':''}">${esc(st.n)}</text>`}
-  else if(st.air){m+=`<circle cx="${f1(x)}" cy="${f1(y)}" r="${sm?4.5:5.5}" class="st air"/>`}
-  else{m+=`<circle cx="${f1(x)}" cy="${f1(y)}" r="${st.x?(sm?2.8:5.5):(sm?2.6:3.6)}" class="st${st.x?' xf':''}"/>`}
-  if(showL) m+=label(x+ldx,y+ldy,sm&&st.tm?st.tm:st.t,st.s,la,st.big?'big':(st.sm?'small':''),sm,W,H);
-  o+= st.q? `<a href="${GM(Q[st.q])}" target="_blank" rel="noopener" aria-label="${esc((st.t||'')+' 구글 지도')}">${m}</a>` : m;
+  const showL=st.t&&(!sm||st.m), marks=[];
+  if(st.big){ const r1=sm?6.6:10; circle(x,y,r1,'#e30a17','#fff',2.5); circle(x,y,sm?2.6:4,'#fff',null,0); marks.push([x,y,r1]); }
+  else if(st.n){ const r=sm?8:9.5; circle(x,y,r,st.z?'#fff':'#10213a',st.z?'#1d4f91':'#fff',st.z?2.4:2);
+   num(x,y+4.2,st.n,st.z?'#1d4f91':'#fff',11.5); marks.push([x,y,r]); }
+  else if(st.air){ const r=sm?4.5:5.5; circle(x,y,r,'#10213a','#fff',1.5); marks.push([x,y,r]); }
+  else { const r=st.x?(sm?2.8:5.5):(sm?2.6:3.6); circle(x,y,r,'#fff','#10213a',st.x?2.6:2); marks.push([x,y,r]); }
+  let lb=null;
+  if(showL) lb=L({t:(sm&&st.tm)?st.tm:st.t,x:x+ldx,y:y+ldy,anchor:la,sub:(st.s&&!sm)?st.s:null,
+    size:LSZ(st.big?'big':(st.sm?'small':'')),own:[x,y]});
+  if(st.q) HOT.push({href:GM(Q[st.q]),label:st.t||'',marks:marks,l:lb});
  });
- (EDGE[id]||[]).forEach(e=>{ if(!e.t||sm&&id!=='izm') return; const p=P([e.x,e.y]);
-  o+=`<text x="${f1(p[0])}" y="${f1(p[1])}" text-anchor="${e.a}" class="edge">${esc(e.t)}</text>`});
+ /* 방면 표시 */
+ (EDGE[id]||[]).forEach(e=>{ if(!e.t||(sm&&id!=='izm')) return; const p=P([e.x,e.y]);
+  L({t:e.t,x:p[0],y:p[1],anchor:e.a,size:12,weight:'700',color:'#10213a'})});
+ /* 축척·북쪽 */
  const km=id==='reg'?(sm?20:10):1, px=km*1000/g.mpp*s, bx=10, by=H-12;
- o+=`<g class="scale"><path d="M${bx},${by-5}V${by}H${f1(bx+px)}V${by-5}"/><text x="${f1(bx+px+5)}" y="${by}">${km} km</text></g>`;
- o+=`<g class="north" transform="translate(${W-18} 22)"><path d="M0,-11L5,4L0,1L-5,4Z"/><text y="16" text-anchor="middle">N</text></g>`;
- svg.setAttribute('viewBox',`0 0 ${W} ${H}`);
- svg.innerHTML=o;
- plates(svg,W,H);
+ c.globalAlpha=1; c.strokeStyle='#10213a'; c.lineWidth=1.6; c.lineCap='butt';
+ c.beginPath(); c.moveTo(bx,by-5); c.lineTo(bx,by); c.lineTo(bx+px,by); c.lineTo(bx+px,by-5); c.stroke();
+ L({t:km+' km',x:bx+px+5,y:by,size:11,weight:'700',color:'#10213a'});
+ c.save(); c.translate(W-18,22); c.fillStyle='#10213a'; c.beginPath();
+ c.moveTo(0,-11); c.lineTo(5,4); c.lineTo(0,1); c.lineTo(-5,4); c.closePath(); c.fill(); c.restore();
+ L({t:'N',x:W-18,y:38,anchor:'middle',size:11,weight:'700',color:'#10213a'});
+
+ /* ── 라벨 자리: 흰 바탕(plate)을 깔고, 점·다른 라벨과 겹치면 위아래로 민다 ── */
+ function boxOf(it,dx,dy){
+  c.font=(it.italic?'italic ':'')+it.weight+' '+it.size+'px '+FONT;
+  let w=c.measureText(it.t).width+(it.letter?it.letter*Math.max(0,it.t.length-1):0);
+  const mm=c.measureText(it.t);
+  it._asc=mm.actualBoundingBoxAscent||it.size*0.8; it._desc=mm.actualBoundingBoxDescent||it.size*0.25;
+  if(it.sub){ c.font='500 '+it.subSize+'px '+FONT; w=Math.max(w,c.measureText(it.sub).width); }
+  const x0=it.x+dx, yy=it.y+dy;
+  const left=it.anchor==='end'?x0-w:(it.anchor==='middle'?x0-w/2:x0);
+  const top=yy-it._asc, bottom=it.sub?yy+it.size+3:yy+it._desc;
+  return {x:left,y:top,w:w,h:bottom-top};
+ }
+ function hits(b,own){
+  if(b.x<1||b.y<1||b.x+b.w>W-1||b.y+b.h>H-1) return true;
+  for(let i=0;i<placed.length;i++){const p=placed[i];
+   if(!(b.x+b.w<=p.x||p.x+p.w<=b.x||b.y+b.h<=p.y||p.y+p.h<=b.y)) return true;}
+  for(let i=0;i<MARK.length;i++){const k=MARK[i]; if(k.r<2) continue;
+   if(own&&Math.abs(k.x-own[0])<0.01&&Math.abs(k.y-own[1])<0.01) continue;
+   if(k.x>b.x-1&&k.x<b.x+b.w+1&&k.y>b.y-1&&k.y<b.y+b.h+1) return true;}
+  return false;
+ }
+ LBL.forEach(it=>{
+  if(it.rot||!it.plate) return;
+  const b0=boxOf(it,0,0);
+  let dx=0,dy=0;
+  const MG=4;
+  if(b0.x<MG) dx=MG-b0.x; else if(b0.x+b0.w>W-MG) dx=(W-MG)-(b0.x+b0.w);
+  if(b0.y<MG) dy=MG-b0.y; else if(b0.y+b0.h>H-MG) dy=(H-MG)-(b0.y+b0.h);
+  let b=boxOf(it,dx,dy);
+  if(hits(b,it.own)){
+   const step=b.h+5;
+   const cand=[[dx,dy-step],[dx,dy+step],[dx,dy-2*step],[dx,dy+2*step]];
+   for(let i=0;i<cand.length;i++){ const bb=boxOf(it,cand[i][0],cand[i][1]);
+    if(!hits(bb,it.own)){ dx=cand[i][0]; dy=cand[i][1]; b=bb; break; } }
+  }
+  it._dx=dx; it._dy=dy; it._box=b; placed.push(b);
+ });
+ LBL.forEach(it=>{ if(it.rot||!it.plate||!it._box) return; const b=it._box;
+  c.globalAlpha=it.alpha; c.fillStyle='#fff'; rr(c,b.x,b.y,b.w,b.h,3); c.fill(); c.globalAlpha=1; });
+ LBL.forEach(it=>{
+  c.globalAlpha=it.alpha; c.fillStyle=it.color; c.textBaseline='alphabetic';
+  c.font=(it.italic?'italic ':'')+it.weight+' '+it.size+'px '+FONT;
+  c.letterSpacing=it.letter?it.letter.toFixed(2)+'px':'0px';
+  if(it.rot){ c.save(); c.translate(it.x,it.y); c.rotate(it.rot*Math.PI/180);
+   c.textAlign='center'; c.fillText(it.t,0,0); c.restore(); }
+  else{
+   c.textAlign=it.anchor==='end'?'right':(it.anchor==='middle'?'center':'left');
+   c.fillText(it.t,it.x+it._dx,it.y+it._dy);
+   if(it.sub){ c.font='500 '+it.subSize+'px '+FONT; c.fillStyle=it.subColor;
+    c.fillText(it.sub,it.x+it._dx,it.y+it._dy+it.size); }
+  }
+  c.globalAlpha=1; c.letterSpacing='0px';
+ });
+ /* 누를 수 있는 곳: 캔버스 위에 투명 링크를 겹친다 (칩 필터·테마 전환과 무관하게 그대로 동작) */
+ box.querySelectorAll('.hot').forEach(n=>n.remove());
+ HOT.forEach(h=>{
+  let x0=1e9,y0=1e9,x1=-1e9,y1=-1e9;
+  h.marks.forEach(m=>{ x0=Math.min(x0,m[0]-m[2]); x1=Math.max(x1,m[0]+m[2]);
+   y0=Math.min(y0,m[1]-m[2]); y1=Math.max(y1,m[1]+m[2]); });
+  if(h.l&&h.l._box){ const b=h.l._box; x0=Math.min(x0,b.x); x1=Math.max(x1,b.x+b.w);
+   y0=Math.min(y0,b.y); y1=Math.max(y1,b.y+b.h); }
+  if(x1-x0<34){ const cx=(x0+x1)/2; x0=cx-17; x1=cx+17; }
+  if(y1-y0<34){ const cy=(y0+y1)/2; y0=cy-17; y1=cy+17; }
+  x0=Math.max(0,x0); y0=Math.max(0,y0); x1=Math.min(W,x1); y1=Math.min(H,y1);
+  const a=document.createElement('a');
+  a.className='hot'; a.href=h.href; a.target='_blank'; a.rel='noopener';
+  a.setAttribute('aria-label',h.label+' 구글 지도');
+  a.style.left=x0.toFixed(1)+'px'; a.style.top=y0.toFixed(1)+'px';
+  a.style.width=(x1-x0).toFixed(1)+'px'; a.style.height=(y1-y0).toFixed(1)+'px';
+  box.appendChild(a);
+ });
 }
 const figs=[...document.querySelectorAll('.gmap[data-map]')];
 figs.forEach(f=>{const g=GEO[f.dataset.map]; if(g) f.style.aspectRatio=g.w+' / '+g.h;});
 function drawAll(){figs.forEach(f=>draw(f.dataset.map))}
+/* 웹폰트(Noto Sans KR)가 늦게 도착하면 글자 폭이 달라지므로 한 번 더 그린다 */
+if(document.fonts&&document.fonts.ready) document.fonts.ready.then(()=>drawAll());
+if(document.fonts&&document.fonts.addEventListener) document.fonts.addEventListener('loadingdone',()=>drawAll());
+window.addEventListener('orientationchange',()=>setTimeout(drawAll,300));
 function chips(){
  document.querySelectorAll('[data-chips]').forEach(box=>{
   box.innerHTML=`<button type="button" class="chip-r" data-r="" style="--c:#10213a" aria-pressed="${!sel}"><span class="dot"></span>전체</button>`+
