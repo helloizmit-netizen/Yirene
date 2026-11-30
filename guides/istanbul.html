@@ -527,6 +527,14 @@ footer .wrap{display:grid;gap:6px}
 .mapfoot{display:flex;flex-wrap:wrap;gap:6px 16px;align-items:center;padding:10px 14px;font-size:13px;color:#4f5f75;border-top:1px solid #e3e9f1}
 .mapfoot .k{display:inline-flex;align-items:center;gap:6px;white-space:nowrap}
 .mapfoot svg{width:30px;height:10px;flex:none}
+/* 출발점 지도 바로 아래: 실선·점선이 무슨 뜻인지 (지도 카드는 다크 모드에서도 밝게 유지) */
+.linekey{display:grid;grid-template-columns:1fr;gap:7px 22px;align-items:start;
+  padding:10px 14px;background:#fff;border-top:1px solid #e3e9f1;font-size:13px;line-height:1.45;color:#4f5f75}
+@media(min-width:640px){.linekey{grid-template-columns:1fr 1fr}}
+.linekey .k{display:flex;align-items:flex-start;gap:7px;white-space:normal}
+.linekey .k svg{width:30px;height:10px;flex:none;margin-top:4px}
+.linekey .k b{color:#10213a}
+.linekey .n{grid-column:1/-1;margin-top:1px;font-size:12.5px;color:#6b7a90}
 .rdetail{padding:4px 14px 6px}
 [data-rpanel][hidden]{display:none!important}
 .rdp{display:grid;gap:8px 14px;grid-template-columns:minmax(0,1fr) auto;align-items:center;border-left:5px solid var(--c);background:#f4f7fb;
@@ -1053,17 +1061,24 @@ footer .wrap{display:grid;gap:6px}
 <!-- ================= 출발점 ================= -->
 <section class="band" id="start" style="background:var(--pan)"><div class="wrap">
  <h2>게스트하우스에서 각 노선 출발점까지</h2>
- <p class="mut lead">숙소에서 <b>Kocaelispor T3 트램 정류장</b>까지 걸어서 6분입니다. 트램을 타면 🔵 파란선이 타는 <b>Otogar</b>와 🔴·🟣 기차역 <b>İzmit Gar</b>까지 갈아타지 않고 한 번에 갑니다. 다만 🟢 초록선(하렘행 버스)은 Otogar에 서지 않으니, <b>Efe Tur 시내 영업소</b>(Fevziye 정류장)이나 버스 타는 곳 <b>Efetur Yenidoğan</b>으로 가야 합니다. 위의 <b>노선 칩</b>을 고르면 그 노선에서 쓰는 출발점만 진하게 보입니다.</p>
+ <p class="mut lead">숙소에서 <b>Kocaelispor T3 트램 정류장</b>까지 걸어서 6분입니다. 트램을 타면 🔵 파란선이 타는 <b>Otogar</b>와 🔴·🟣 기차역 <b>İzmit Gar</b>까지 갈아타지 않고 한 번에 갑니다. 다만 🟢 초록선(하렘행 버스)은 Otogar에 서지 않으니, <b>Efe Tur 시내 영업소</b>(Fevziye 정류장)이나 버스 타는 곳 <b>Efetur Yenidoğan</b>으로 가야 합니다. 위의 <b>노선 칩</b>을 고르면 그 노선에서 쓰는 출발점만 진하게 보입니다. 지도의 <b>실선과 점선이 무슨 뜻인지</b>는 지도 바로 아래 범례에 있습니다.</p>
  <figure class="mapfig" aria-label="숙소에서 각 노선 출발점까지 지도">
   <div class="chips" data-chips="bus,b200,yht,car,ada"></div>
   <div class="gmap map" data-map="izm" data-label="İzmit 시내 지도: 숙소, Efetur Yenidoğan 버스 타는 곳, İzmit Garı, Efe Tur 시내 영업소와 Fevziye 정류장, İzmit Otogarı, Kocaelispor 트램 정류장"></div>
+  <div class="mapfoot linekey" aria-label="지도에 그린 선 보는 법">
+   <span class="k"><svg viewBox="0 0 30 10" aria-hidden="true"><line x1="3" y1="5" x2="21" y2="5" stroke="#10213a" stroke-width="4"/><path d="M21 1.4 28.6 5 21 8.6Z" fill="#10213a"/></svg><span><b>굵은 실선</b> = 출발점에서 이스탄불 쪽으로 가는 길</span></span>
+   <span class="k"><svg viewBox="0 0 30 10" aria-hidden="true"><line x1="2" y1="5" x2="28" y2="5" stroke="#10213a" stroke-width="3.2" stroke-dasharray="7 5"/></svg><span><b>점선</b> = 숙소에서 출발점까지 <b>택시</b></span></span>
+   <span class="k"><svg viewBox="0 0 30 10" aria-hidden="true"><line x1="3" y1="5" x2="27" y2="5" stroke="#10213a" stroke-width="3.2" stroke-dasharray="0.1 6" stroke-linecap="round"/></svg><span><b>잔점선</b> = Efe Tur 영업소에서 버스 타는 곳까지 <b class="nw">무료 셔틀</b>(🟢 초록선)</span></span>
+   <span class="k"><svg viewBox="0 0 30 10" aria-hidden="true"><line x1="3" y1="5" x2="27" y2="5" stroke="#0f8a8f" stroke-width="2.2" stroke-linecap="round"/></svg><span><b>가는 청록선</b> = <b>T3 트램</b>(대략적인 노선)</span></span>
+   <span class="n">선 색은 노선 색과 같습니다. 점선·잔점선은 <b>노선 단추를 고를 때만</b> 나오고, 청록선(트램)을 따라가면 <b>2·3·4번</b> 출발점에도 갈 수 있습니다.</span>
+  </div>
   <ol class="maplist">
    <li data-r="bus"><span class="mnum">1</span><span><b>Efetur Yenidoğan</b> <span class="swd" style="--c:#0e9f6e"></span>Harem행 버스 <b>실제 타는 곳</b> · 택시 직행 12~15분 (11.5 km)<br><small>Otogar가 아닙니다. 기사님께 “Efetur Yenidoğan, lütfen.”</small><br><a href="https://maps.app.goo.gl/NDZSHwDCVAhvokFWA" target="_blank" rel="noopener">구글 지도</a> · <a href="https://www.google.com/maps/dir/?api=1&amp;destination=Efetur%20Yenido%C4%9Fan%20%C4%B0zmit&amp;travelmode=driving" target="_blank" rel="noopener">택시 경로</a></span></li>
    <li data-r="yht,ada"><span class="mnum">2</span><span><b>İzmit Garı</b> <span class="swd" style="--c:#e11d2e"></span><span class="swd" style="--c:#7c3aed"></span>YHT · Ada Ekspresi · 택시 15분 (11 km, 막히면 20~25분) · 트램 38분<br><a href="https://www.google.com/maps/search/?api=1&amp;query=%C4%B0zmit%20Gar%C4%B1" target="_blank" rel="noopener">구글 지도</a> · <a href="https://www.google.com/maps/dir/?api=1&amp;destination=%C4%B0zmit%20Gar%C4%B1&amp;travelmode=driving" target="_blank" rel="noopener">택시 경로</a></span></li>
    <li data-r="bus"><span class="mnum">3</span><span><b>Efe Tur Kuruçeşme · Fevziye</b> <span class="swd" style="--c:#0e9f6e"></span>시내 영업소, <b>버스 출발 20분 전</b> 무료 셔틀 · Şahabettin Bilgisu Cd. No:108 · 택시 15분 (7.1 km) · 트램 Fevziye 36분, 걸어서 1분<br><a href="https://maps.app.goo.gl/7pcge3LCTxmLVRte6" target="_blank" rel="noopener">영업소</a> · <a href="https://maps.app.goo.gl/d14QY98jtmEBVtzJA" target="_blank" rel="noopener">Fevziye 정류장</a></span></li>
    <li data-r="b200"><span class="mnum">4</span><span><b>İzmit Otogarı</b> <span class="swd" style="--c:#1d5fd1"></span>200번 · 택시 5분 (2 km) · 트램 6정거장 14분<br><a href="https://www.google.com/maps/search/?api=1&amp;query=%C4%B0zmit%20Otogar%C4%B1%20Kocaeli" target="_blank" rel="noopener">구글 지도</a> · <a href="https://www.google.com/maps/dir/?api=1&amp;destination=%C4%B0zmit%20Otogar%C4%B1%20Kocaeli&amp;travelmode=driving" target="_blank" rel="noopener">택시 경로</a></span></li>
    <li data-r="bus,b200,yht,ada"><span class="mnum">5</span><span><b>Kocaelispor (T3)</b> 숙소에서 걸어서 6분 · 첫차 06:05 · 16분마다 · 36 TL(Kocaelikart)<br><a href="https://www.google.com/maps/search/?api=1&amp;query=Kocaelispor%20Tramvay%20Dura%C4%9F%C4%B1%20%C4%B0zmit" target="_blank" rel="noopener">구글 지도</a></span></li>
-   <li><span class="mnum pin"></span><span><b>숙소</b> 이레네 게스트하우스 (Alikahya). 점선은 택시·셔틀이 가는 방향을 대략 그린 것입니다.<br></span></li>
+   <li><span class="mnum pin"></span><span><b>숙소</b> 이레네 게스트하우스 (Alikahya) · 다섯 노선 모두 여기서 시작합니다.<br></span></li>
   </ol>
  </figure>
  <div class="grid3">
