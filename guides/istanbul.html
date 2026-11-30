@@ -2044,7 +2044,7 @@ const STOPS={
   {k:'haremotogar',t:'Harem',a:'start',dx:16,dy:-10,ma:'start',mdx:17,mdy:5,m:1,q:'haremotogar',x:1},
   {k:'sirkeci',t:'Sirkeci',s:'구시가지',big:1,a:'end',dx:-12,dy:-11,ma:'middle',mdx:8,mdy:-15,m:1,q:'sirkeci'},
   {k:'dudullu',t:'Dudullu',a:'start',dx:7,dy:4,q:'dudullu',sm:1,hs:1},
-  {k:'alibeykoy',t:'Alibeyköy',a:'start',dx:7,dy:4,q:'alibeykoy',sm:1},
+  {k:'alibeykoy',t:'Alibeyköy',a:'end',dx:-7,dy:5,q:'alibeykoy',sm:1},
   {k:'esenler',t:'Esenler',a:'start',dx:7,dy:-4,q:'esenler',sm:1}
  ],
  ist:[],
@@ -2268,8 +2268,9 @@ function draw(id){
   if(b0.y<MG) dy=MG-b0.y; else if(b0.y+b0.h>H-MG) dy=(H-MG)-(b0.y+b0.h);
   let b=boxOf(it,dx,dy);
   if(hits(b,it.own)){
-   const step=b.h+5;
-   const cand=[[dx,dy-step],[dx,dy+step],[dx,dy-2*step],[dx,dy+2*step]];
+   const step=b.h+5, n=it.own?2:4, cand=[];
+   for(let k=1;k<=n;k++){ cand.push([dx,dy-step*k]); cand.push([dx,dy+step*k]); }
+   if(!it.own){ cand.push([dx+b.w*.55,dy]); cand.push([dx-b.w*.55,dy]); }
    for(let i=0;i<cand.length;i++){ const bb=boxOf(it,cand[i][0],cand[i][1]);
     if(!hits(bb,it.own)){ dx=cand[i][0]; dy=cand[i][1]; b=bb; break; } }
   }
