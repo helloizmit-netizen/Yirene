@@ -3,6 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="color-scheme" content="light dark">
 <title>İzmit → İstanbul 주말 안내서 | 이레네 게스트하우스</title>
 <meta name="description" content="İzmit 이레네 게스트하우스에서 İstanbul 주말 여행. 노선별 색상 구분(빨강·파랑·초록·노랑·보라), Efe Tur·Asya Tur 버스+배, YHT, 200번 버스, 다섯 구역 볼거리·검증 맛집 26곳, 하루 코스, 밤 귀가표.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -516,7 +517,7 @@ footer .wrap{display:grid;gap:6px}
 .map .ctx{fill:none;stroke:#9aa5b3;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
 .map .ctx.b1{stroke:#5b6b80;stroke-width:2.6}
 .map .ctx.t3{stroke:#0f8a8f;stroke-width:2.2;opacity:.75}
-.map .ctl{font:700 11px "Noto Sans KR",sans-serif;fill:#5b6b80;paint-order:stroke;stroke:#f7f3ea;stroke-width:3px;stroke-linejoin:round}
+.map .ctl{font:700 11px "Noto Sans KR",sans-serif;fill:#5b6b80}
 .map .case{fill:none;stroke:#fff;stroke-linecap:round;stroke-linejoin:round;opacity:.92}
 .map .ln{fill:none;stroke-linecap:round;stroke-linejoin:round}
 .map .rt{transition:opacity .25s}
@@ -529,18 +530,41 @@ footer .wrap{display:grid;gap:6px}
 .map .zn{fill:#fff;stroke:#1d4f91;stroke-width:2.4}
 .map .nt{font:800 11.5px "Noto Sans KR",sans-serif;fill:#fff}
 .map .nt.zt{fill:#1d4f91}
-.map .lb{font:800 14px "Noto Sans KR",sans-serif;fill:#10213a;paint-order:stroke;stroke:#fff;stroke-width:4px;stroke-linejoin:round}
+.map .lb{font:800 14px "Noto Sans KR",sans-serif;fill:#10213a}
 .map .lb.big{font-size:16px}
 .map .lb.small{font-size:12px;font-weight:700}
-.map .lb2{font:500 11.5px "Noto Sans KR",sans-serif;fill:#3d4d63;paint-order:stroke;stroke:#fff;stroke-width:3.5px;stroke-linejoin:round}
-.map .sl{font:800 12px "Noto Sans KR",sans-serif;paint-order:stroke;stroke:#fff;stroke-width:3.5px;stroke-linejoin:round}
-.map .edge{font:700 12px "Noto Sans KR",sans-serif;fill:#10213a;paint-order:stroke;stroke:#fff;stroke-width:3.5px;stroke-linejoin:round}
+.map .lb2{font:500 11.5px "Noto Sans KR",sans-serif;fill:#3d4d63}
+.map .sl{font:800 12px "Noto Sans KR",sans-serif}
+.map .edge{font:700 12px "Noto Sans KR",sans-serif;fill:#10213a}
 .map .scale path{fill:none;stroke:#10213a;stroke-width:1.6}
-.map .scale text,.map .north text{font:700 11px "Noto Sans KR",sans-serif;fill:#10213a;paint-order:stroke;stroke:#fff;stroke-width:3px}
+.map .scale text,.map .north text{font:700 11px "Noto Sans KR",sans-serif;fill:#10213a}
 .map .north path{fill:#10213a}
+/* 라벨 뒤 흰 바탕(plate): 다크 모드/휴대폰 강제 다크에서도 글자와 바탕이 함께 뒤집혀 읽히도록 */
+.map .plate{fill:#fff;opacity:.88}
 .map a{cursor:pointer}
 .map a:hover .lb,.map a:focus .lb{fill:#1a56b8;text-decoration:underline}
 .map a:focus-visible circle{stroke:#0f8a8f;stroke-width:3.5}
+/* 다크 모드에서도 지도는 밝은 바탕 + 진한 글자를 유지한다 (라벨이 흰 덩어리로 뭉개지지 않게) */
+@media (prefers-color-scheme:dark){
+  :root:not([data-theme="light"]) .mapcard{background:#fff;color:#10213a}
+  :root:not([data-theme="light"]) .gmap{background:#a9d3ee}
+  :root:not([data-theme="light"]) .map .lb,
+  :root:not([data-theme="light"]) .map .edge,
+  :root:not([data-theme="light"]) .map .scale text,
+  :root:not([data-theme="light"]) .map .north text{fill:#0f172a}
+  :root:not([data-theme="light"]) .map .lb2{fill:#3d4d63}
+  :root:not([data-theme="light"]) .map .plate{fill:#fff}
+  :root:not([data-theme="light"]) .mapfoot{color:#4f5f75;border-top-color:#e3e9f1}
+}
+:root[data-theme="dark"] .mapcard{background:#fff;color:#10213a}
+:root[data-theme="dark"] .gmap{background:#a9d3ee}
+:root[data-theme="dark"] .map .lb,
+:root[data-theme="dark"] .map .edge,
+:root[data-theme="dark"] .map .scale text,
+:root[data-theme="dark"] .map .north text{fill:#0f172a}
+:root[data-theme="dark"] .map .lb2{fill:#3d4d63}
+:root[data-theme="dark"] .map .plate{fill:#fff}
+:root[data-theme="dark"] .mapfoot{color:#4f5f75;border-top-color:#e3e9f1}
 .mapfoot{display:flex;flex-wrap:wrap;gap:6px 16px;align-items:center;padding:10px 14px;font-size:13px;color:#4f5f75;border-top:1px solid #e3e9f1}
 .mapfoot .k{display:inline-flex;align-items:center;gap:6px;white-space:nowrap}
 .mapfoot svg{width:30px;height:10px;flex:none}
@@ -2060,8 +2084,8 @@ const STOPS={
   {k:'saw',t:'✈ Sabiha Gökçen',tm:'✈ SAW',a:'start',dx:9,dy:5,m:1,q:'saw',air:1},
   {k:'bostanci',t:'',sm:1},
   {k:'sogutlu',t:'Söğütlüçeşme',a:'start',dx:8,dy:15,q:'sogutlu',x:1},
-  {k:'haremotogar',t:'Harem',a:'start',dx:8,dy:-3,ma:'start',mdx:16,mdy:2,m:1,q:'haremotogar',x:1},
-  {k:'sirkeci',t:'Sirkeci',s:'구시가지',big:1,a:'end',dx:-10,dy:-10,ma:'middle',mdx:0,mdy:-14,m:1,q:'sirkeci'},
+  {k:'haremotogar',t:'Harem',a:'start',dx:16,dy:-10,ma:'start',mdx:17,mdy:5,m:1,q:'haremotogar',x:1},
+  {k:'sirkeci',t:'Sirkeci',s:'구시가지',big:1,a:'end',dx:-12,dy:-11,ma:'middle',mdx:8,mdy:-15,m:1,q:'sirkeci'},
   {k:'dudullu',t:'Dudullu',a:'start',dx:7,dy:4,q:'dudullu',sm:1},
   {k:'alibeykoy',t:'Alibeyköy',a:'start',dx:7,dy:4,q:'alibeykoy',sm:1},
   {k:'esenler',t:'Esenler',a:'start',dx:7,dy:-4,q:'esenler',sm:1}
@@ -2126,6 +2150,30 @@ function label(x,y,t,s,a,cls,sm,W,H){
  if(s&&!sm) o+=`<text x="${f1(x)}" y="${f1(y+14)}" text-anchor="${a||'start'}" class="lb2">${esc(s)}</text>`;
  return o;
 }
+const SVGNS='http://www.w3.org/2000/svg';
+/* 라벨 뒤에 흰 바탕(plate)을 깔아, 다크 모드나 휴대폰의 강제 다크가 글자색을 뒤집어도 바탕과 함께 뒤집혀 읽히게 한다 */
+function plates(svg,W,H){
+ svg.querySelectorAll('text').forEach(t=>{
+  if(t.classList.contains('nt')) return;
+  if(t.hasAttribute('transform')) return;
+  let b; try{b=t.getBBox()}catch(e){return}
+  if(!b.width||!b.height) return;
+  const big=t.classList.contains('lb'),padY=big?2:1.4,padX=big?3.2:2.2;
+  let x=b.x-padX,y=b.y-padY,w=b.width+padX*2,h=b.height+padY*2;
+  const free=!t.hasAttribute('transform')&&!t.closest('g[transform]');
+  if(free&&W){
+   let dx=0;
+   if(x<0.5) dx=0.5-x; else if(x+w>W-2) dx=(W-2)-(x+w);
+   if(dx){ const tx=(parseFloat(t.getAttribute('x'))||0)+dx; t.setAttribute('x',f1(tx)); x+=dx; }
+   if(y<0.5){ const ty=(parseFloat(t.getAttribute('y'))||0)+(0.5-y); t.setAttribute('y',f1(ty)); y=0.5; }
+  }
+  const r=document.createElementNS(SVGNS,'rect');
+  r.setAttribute('x',f1(x)); r.setAttribute('y',f1(y));
+  r.setAttribute('width',f1(w)); r.setAttribute('height',f1(h));
+  r.setAttribute('rx',3); r.setAttribute('class','plate');
+  t.parentNode.insertBefore(r,t);
+ });
+}
 function draw(id){
  const svg=document.getElementById('m-'+id); if(!svg) return;
  const g=GEO[id],W=svg.clientWidth,H=svg.clientHeight; if(!W||!H) return;
@@ -2184,10 +2232,10 @@ function draw(id){
   const la=sm&&st.ma?st.ma:st.a, ldx=sm&&st.mdx!=null?st.mdx:(st.dx||0), ldy=sm&&st.mdy!=null?st.mdy:(st.dy||0);
   const showL=st.t&&(!sm||st.m);
   let m='';
-  if(st.big){m+=`<circle cx="${f1(x)}" cy="${f1(y)}" r="${sm?8:10}" class="pin"/><circle cx="${f1(x)}" cy="${f1(y)}" r="${sm?3:4}" fill="#fff"/>`}
+  if(st.big){m+=`<circle cx="${f1(x)}" cy="${f1(y)}" r="${sm?6.6:10}" class="pin"/><circle cx="${f1(x)}" cy="${f1(y)}" r="${sm?2.6:4}" fill="#fff"/>`}
   else if(st.n){const z=st.z;m+=`<circle cx="${f1(x)}" cy="${f1(y)}" r="${sm?8:9.5}" class="${z?'zn':'nb'}"/><text x="${f1(x)}" y="${f1(y+4.2)}" text-anchor="middle" class="nt${z?' zt':''}">${esc(st.n)}</text>`}
   else if(st.air){m+=`<circle cx="${f1(x)}" cy="${f1(y)}" r="${sm?4.5:5.5}" class="st air"/>`}
-  else{m+=`<circle cx="${f1(x)}" cy="${f1(y)}" r="${st.x?(sm?4:5.5):(sm?2.6:3.6)}" class="st${st.x?' xf':''}"/>`}
+  else{m+=`<circle cx="${f1(x)}" cy="${f1(y)}" r="${st.x?(sm?2.8:5.5):(sm?2.6:3.6)}" class="st${st.x?' xf':''}"/>`}
   if(showL) m+=label(x+ldx,y+ldy,sm&&st.tm?st.tm:st.t,st.s,la,st.big?'big':(st.sm?'small':''),sm,W,H);
   o+= st.q? `<a href="${GM(Q[st.q])}" target="_blank" rel="noopener" aria-label="${esc((st.t||'')+' 구글 지도')}">${m}</a>` : m;
  });
@@ -2198,6 +2246,7 @@ function draw(id){
  o+=`<g class="north" transform="translate(${W-18} 22)"><path d="M0,-11L5,4L0,1L-5,4Z"/><text y="16" text-anchor="middle">N</text></g>`;
  svg.setAttribute('viewBox',`0 0 ${W} ${H}`);
  svg.innerHTML=o;
+ plates(svg,W,H);
 }
 const figs=[...document.querySelectorAll('.gmap[data-map]')];
 figs.forEach(f=>{const g=GEO[f.dataset.map]; if(g) f.style.aspectRatio=g.w+' / '+g.h;});
