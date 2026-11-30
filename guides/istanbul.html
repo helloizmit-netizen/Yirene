@@ -1,0 +1,2230 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>İzmit → İstanbul 주말 안내서 | 이레네 게스트하우스</title>
+<meta name="description" content="İzmit 이레네 게스트하우스에서 İstanbul 주말 여행. 노선별 색상 구분(빨강·파랑·초록·노랑·보라), Efe Tur·Asya Tur 버스+배, YHT, 200번 버스, 다섯 구역 볼거리·검증 맛집 26곳, 하루 코스, 밤 귀가표.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;700;900&display=swap" rel="stylesheet">
+<style>
+/* ===== 이레네 게스트하우스 · İzmit→İstanbul 주말 안내서 (노선 색상 구분 통합 최종판)
+   5대 노선 컬러:
+   - 🔴 빨간선 (고속열차 YHT): #e30a17
+   - 🔵 파란선 (200번 광역버스): #1d4f91
+   - 🟢 초록선 (시외버스 Efe Tur·Asya Tur): #15803d
+   - 🟡 노란선 (차량 이동·렌터카·셔틀): #d97706
+   - 🟣 보라선 (완행열차 Ada Ekspresi): #7c3aed
+*/
+:root{
+  color-scheme:light;
+  --bg:#ffffff; --bg2:#eef3fa; --ink:#10213a; --mut:#4f5f75;
+  --cob:#1d4f91; --cobdeep:#163f75; --tea:#0f8a8f;
+  --pan:#eef3fa; --card:#ffffff; --line:#d6e0ec;
+  --good:#0f8a8f; --warn:#b45309;
+  --shadow:0 10px 30px rgba(16,33,58,.08);
+
+  /* 5색 노선 팔레트 */
+  --c-red:#e30a17; --c-red-bg:#fef2f2; --c-red-bd:#fecaca;
+  --c-blue:#1d4f91; --c-blue-bg:#eff6ff; --c-blue-bd:#bfdbfe;
+  --c-green:#15803d; --c-green-bg:#f0fdf4; --c-green-bd:#bbf7d0;
+  --c-yellow:#b45309; --c-yellow-line:#f59e0b; --c-yellow-bg:#fffbeb; --c-yellow-bd:#fde68a;
+  --c-purple:#7c3aed; --c-purple-bg:#f5f3ff; --c-purple-bd:#ddd6fe;
+}
+:root[data-theme="dark"]{
+  color-scheme:dark;
+  --bg:#0e1a2b; --bg2:#0b1524; --ink:#e8eef7; --mut:#a9b6c8;
+  --cob:#6ea2e6; --cobdeep:#0b2342;
+  --pan:#16263d; --card:#132238; --line:#2a3d58;
+  --good:#4cc3c7; --warn:#e0a45c;
+  --shadow:0 10px 30px rgba(0,0,0,.35);
+
+  --c-red:#f87171; --c-red-bg:#2a1419; --c-red-bd:#7f1d1d;
+  --c-blue:#60a5fa; --c-blue-bg:#142238; --c-blue-bd:#1e3a8a;
+  --c-green:#4ade80; --c-green-bg:#12291e; --c-green-bd:#14532d;
+  --c-yellow:#fbbf24; --c-yellow-line:#fbbf24; --c-yellow-bg:#292112; --c-yellow-bd:#78350f;
+  --c-purple:#a78bfa; --c-purple-bg:#1e1836; --c-purple-bd:#4c1d95;
+}
+@media (prefers-color-scheme:dark){
+  :root:not([data-theme="light"]){
+    color-scheme:dark;
+    --bg:#0e1a2b; --bg2:#0b1524; --ink:#e8eef7; --mut:#a9b6c8;
+    --cob:#6ea2e6; --cobdeep:#0b2342;
+    --pan:#16263d; --card:#132238; --line:#2a3d58;
+    --good:#4cc3c7; --warn:#e0a45c;
+    --shadow:0 10px 30px rgba(0,0,0,.35);
+
+    --c-red:#f87171; --c-red-bg:#2a1419; --c-red-bd:#7f1d1d;
+    --c-blue:#60a5fa; --c-blue-bg:#142238; --c-blue-bd:#1e3a8a;
+    --c-green:#4ade80; --c-green-bg:#12291e; --c-green-bd:#14532d;
+    --c-yellow:#fbbf24; --c-yellow-line:#fbbf24; --c-yellow-bg:#292112; --c-yellow-bd:#78350f;
+    --c-purple:#a78bfa; --c-purple-bg:#1e1836; --c-purple-bd:#4c1d95;
+  }
+}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:76px}
+body{margin:0;background:var(--bg);color:var(--ink);overflow-x:clip;word-break:keep-all;overflow-wrap:break-word;
+  font:16px/1.65 "Noto Sans KR",system-ui,-apple-system,"Apple SD Gothic Neo","Malgun Gothic",sans-serif;
+  -webkit-text-size-adjust:100%;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+img{max-width:100%;display:block}
+a{color:var(--cob)}
+h1,h2,h3,h4{line-height:1.15;text-wrap:balance;margin:0 0 .45em}
+h1{font-size:clamp(28px,4.6vw,46px);font-weight:900;letter-spacing:-.02em}
+h2{font-size:clamp(22px,3vw,31px);font-weight:900;letter-spacing:-.015em}
+h3{font-size:19px;font-weight:700}
+h4{font-size:16.5px;font-weight:700}
+p{margin:0 0 .8em}
+.mut{color:var(--mut)}
+.sm{font-size:13.5px}
+.nw{white-space:nowrap}
+.band{padding:clamp(26px,3.4vw,52px) max(4vw,14px)}
+.wrap{max-width:1180px;margin:0 auto}
+.lead{max-width:72ch}
+hr.sep{border:0;border-top:1px solid var(--line);margin:22px 0}
+
+/* ===== 노선 색상 배지 & 보더 유틸 ===== */
+.line-pill{display:inline-flex;align-items:center;gap:6px;font-size:13px;font-weight:800;padding:3px 11px;border-radius:99px;white-space:nowrap}
+.line-pill .dot{width:10px;height:10px;border-radius:50%;display:inline-block;flex:none}
+.line-red{background:var(--c-red-bg);color:var(--c-red);border:1px solid var(--c-red-bd)}
+.line-red .dot{background:#e30a17}
+.line-blue{background:var(--c-blue-bg);color:var(--c-blue);border:1px solid var(--c-blue-bd)}
+.line-blue .dot{background:#2563eb}
+.line-green{background:var(--c-green-bg);color:var(--c-green);border:1px solid var(--c-green-bd)}
+.line-green .dot{background:#16a34a}
+.line-yellow{background:var(--c-yellow-bg);color:var(--c-yellow);border:1px solid var(--c-yellow-bd)}
+.line-yellow .dot{background:#f59e0b}
+.line-purple{background:var(--c-purple-bg);color:var(--c-purple);border:1px solid var(--c-purple-bd)}
+.line-purple .dot{background:#7c3aed}
+
+.card.bd-red{border-top:5px solid #e30a17}
+.card.bd-blue{border-top:5px solid #2563eb}
+.card.bd-green{border-top:5px solid #16a34a}
+.card.bd-yellow{border-top:5px solid #f59e0b}
+.card.bd-purple{border-top:5px solid #7c3aed}
+
+@media screen and (max-width:820px){
+  .mapfig{overflow-x:auto;-webkit-overflow-scrolling:touch}
+  .mapfig img{min-width:720px}
+  .mapfig figcaption{min-width:0}
+}
+
+/* ===== 히어로 ===== */
+.hero{background:#163f75;color:#fff;padding-bottom:0;overflow:hidden}
+.hero .wrap{display:grid;gap:16px}
+.hero .eyebrow{font-size:13px;color:#cfe0f7;margin:0 0 8px}
+.hero h1{color:#fff;margin-bottom:.35em}
+.hero p.sub{color:#dbe7f8;max-width:68ch;margin:0}
+.hero p.sub b{color:#fff}
+.hero .fig{background:#0b192e;border-radius:18px 18px 0 0;width:100%;aspect-ratio:1200/480;
+  margin-top:6px;position:relative;overflow:hidden;border:1px solid rgba(255,255,255,.12);border-bottom:0}
+.hero .fig>svg{position:absolute;inset:0;width:100%;height:100%}
+.hero .fig .m-map{display:none}
+.mlegend{display:none}
+
+/* ===== My Maps 버튼 (히어로 약도 바로 아래) ===== */
+.mapbtn-row{display:flex;flex-wrap:wrap;align-items:center;gap:8px 14px;margin:2px 0 18px}
+.mapbtn{display:inline-flex;align-items:center;gap:8px;background:#fff;color:#163f75;font-weight:900;
+  font-size:14.5px;line-height:1.25;padding:11px 18px;border-radius:999px;text-decoration:none;
+  border:1px solid #fff;box-shadow:0 2px 0 rgba(0,0,0,.28)}
+.mapbtn:hover{background:#eaf2ff}
+.mapbtn .pin{font-size:16px;line-height:1}
+.mapbtn-note{font-size:12.5px;color:#9fb8d9;line-height:1.4}
+.mapurl{display:none}
+
+/* ===== 히어로 경로 요약 스텝 바 (5색 체계) ===== */
+.route-overview{background:#0b192e;border:1px solid rgba(255,255,255,.12);border-radius:18px;
+  padding:clamp(14px,2.2vw,22px);color:#fff;display:grid;gap:9px}
+.route-endpoints{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:0 2px 4px}
+.route-endpoints .endpoint{display:grid;gap:1px}
+.route-endpoints .endpoint:last-child{text-align:right}
+.route-endpoints small{font-size:12px;color:#bcd3f2;font-weight:600}
+.route-endpoints strong{font-size:clamp(16px,2.1vw,20px);line-height:1.25;font-weight:900}
+.route-endpoints .arrow{font-size:22px;color:#9fb8d9;font-weight:900;line-height:1;flex:none}
+.route-line{--lc:#9fb8d9;display:grid;grid-template-columns:minmax(0,186px) minmax(0,1fr);gap:7px 14px;
+  align-items:center;padding:8px 12px;border-radius:11px;background:#122c4a;
+  border:1px solid rgba(255,255,255,.13);border-left:5px solid var(--lc)}
+.route-line.green{--lc:#22c55e}
+.route-line.blue{--lc:#3b82f6}
+.route-line.red{--lc:#e30a17}
+.route-line.yellow{--lc:#f59e0b}
+.route-line.purple{--lc:#8b5cf6}
+.route-line .route-name{font-size:14px;font-weight:800;line-height:1.3;display:flex;align-items:center;
+  gap:6px;flex-wrap:wrap}
+.route-line .route-name .rd{width:9px;height:9px;border-radius:50%;background:var(--lc);flex:none}
+.route-line .route-name .rtag{font-style:normal;font-size:11px;font-weight:800;line-height:1.6;padding:0 7px;
+  border-radius:99px;background:rgba(255,255,255,.11);border:1px solid rgba(255,255,255,.2);color:#fff}
+.route-line .route-name small{display:block;width:100%;color:#bcd3f2;font-size:12px;font-weight:500;
+  line-height:1.35;margin-top:1px}
+.route-line .steps{display:flex;align-items:center;flex-wrap:wrap;gap:5px 6px;font-size:13.5px;font-weight:700}
+.route-line .steps span{display:inline-flex;flex-direction:column;align-items:flex-start;gap:0;
+  padding:3px 8px;border-radius:7px;background:#0b192e;border:1px solid rgba(255,255,255,.14);
+  color:#fff;white-space:nowrap;line-height:1.2}
+.route-line .steps span small{font-size:10px;font-weight:600;color:#9fb8d9;letter-spacing:0}
+.route-line .steps i{font-style:normal;color:#a9c4e6;font-weight:900;font-size:12.5px}
+@media(max-width:820px){
+  .route-line{grid-template-columns:minmax(0,1fr);gap:5px}
+  .route-line .steps{font-size:12.8px}
+}
+
+/* ===== 카드 상단 1줄 경로 요약 ===== */
+.path1{font-size:13.5px;line-height:1.5;margin:6px 0 2px;padding:6px 10px;border-radius:9px;
+  background:var(--pan);border-left:4px solid var(--line);color:var(--ink);word-break:keep-all}
+.path1 b{font-weight:800;color:inherit}
+.path1.g{border-left-color:#16a34a}
+.path1.b{border-left-color:#2563eb}
+.path1.r{border-left-color:#e30a17}
+.path1.y{border-left-color:#f59e0b}
+.path1.p{border-left-color:#7c3aed}
+
+/* ===== obilet 예매 안내 ===== */
+.obilet{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin:12px 0 4px}
+.obilet figure{margin:0;background:var(--card);border:1px solid var(--line);border-radius:14px;
+  overflow:hidden;display:flex;flex-direction:column;box-shadow:var(--shadow)}
+.obilet .shot{position:relative;background:#f2f4f7}
+.obilet img{width:100%;height:auto;display:block}
+.obilet .stepn{display:inline-grid;place-items:center;width:22px;height:22px;border-radius:50%;
+  background:#1d4f91;color:#fff;font-weight:900;font-size:12.5px;line-height:1;margin-right:6px;
+  vertical-align:1px}
+.obilet figcaption{padding:9px 11px 11px;font-size:13px;line-height:1.5;color:var(--ink)}
+.obilet figcaption b{font-weight:800}
+@media(max-width:760px){.obilet{grid-template-columns:minmax(0,1fr);gap:10px}}
+
+/* ===== 목차 ===== */
+nav.toc{background:var(--bg);border-bottom:1px solid var(--line);position:sticky;top:0;z-index:20;
+  display:flex;align-items:center;gap:8px;padding:9px max(4vw,14px)}
+nav.toc .links{display:flex;gap:6px;overflow-x:auto;scrollbar-width:none;flex:1;
+  -webkit-mask-image:linear-gradient(90deg,#000 calc(100% - 18px),transparent);mask-image:linear-gradient(90deg,#000 calc(100% - 18px),transparent)}
+nav.toc .links a{flex:none}
+nav.toc .tools button{display:inline-flex;align-items:center;gap:6px}
+nav.toc .ico{width:17px;height:17px;display:block}
+#themeBtn .sun{display:none}
+html[data-theme="dark"] #themeBtn .sun{display:block}
+html[data-theme="dark"] #themeBtn .moon{display:none}
+nav.toc .links::-webkit-scrollbar{display:none}
+nav.toc a{color:var(--ink);text-decoration:none;padding:9px 13px;border-radius:99px;background:var(--pan);
+  font-size:14.5px;font-weight:500;white-space:nowrap;border:1px solid transparent}
+nav.toc a:hover{border-color:var(--line)}
+nav.toc .tools{display:flex;gap:6px;flex:none}
+nav.toc button{font:inherit;font-size:14px;font-weight:700;min-height:40px;padding:0 12px;border-radius:99px;
+  border:1px solid var(--line);background:var(--pan);color:var(--ink);cursor:pointer;white-space:nowrap}
+nav.toc button:hover{border-color:var(--cob)}
+nav.toc .links a.on{background:#1d4f91;color:#fff}
+a:focus-visible,button:focus-visible,summary:focus-visible{outline:3px solid var(--tea);outline-offset:2px}
+
+/* ===== 카드·표 ===== */
+.grid3{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:14px}
+.grid2{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,340px),1fr));gap:14px}
+.grid4{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,245px),1fr));gap:14px}
+.grid5{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,215px),1fr));gap:12px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:18px 18px 16px;box-shadow:var(--shadow)}
+.card.pan{background:var(--pan);box-shadow:none}
+.card.pick{border:2px solid #16a34a;border-top-width:5px}
+.card h3{margin-top:6px}
+.big{font-size:clamp(24px,3.4vw,31px);font-weight:900;line-height:1.1;color:var(--ink);margin:6px 0 4px;
+  font-variant-numeric:tabular-nums}
+.big small{font-size:13.5px;font-weight:500;color:var(--mut);letter-spacing:0}
+.kv{display:grid;grid-template-columns:auto 1fr;gap:4px 12px;margin:10px 0 0;font-size:14.5px}
+.kv dt{color:var(--mut)}
+.kv dd{margin:0;font-weight:500}
+/* ===== 스펙 표 (항목 | 내용) : 좁은 폭에서도 글자가 세로로 쪼개지지 않게 ===== */
+table.tblkv{width:100%;border-collapse:collapse;margin:10px 0 0;font-size:14.5px}
+table.tblkv th,table.tblkv td{padding:7px 0;border-bottom:1px solid var(--line);text-align:left;vertical-align:top}
+table.tblkv th{padding-right:12px;width:1%;white-space:nowrap;color:var(--mut);font-size:13px;
+  font-weight:700;background:transparent;line-height:1.5}
+table.tblkv td{font-weight:500}
+table.tblkv tr:last-child th,table.tblkv tr:last-child td{border-bottom:0}
+table.tblkv td small{display:block;font-size:12px;font-weight:500;color:var(--mut);line-height:1.45}
+/* ===== 거리·시간 표 (목적지 | 시간 | 거리) ===== */
+table.tk{width:100%;border-collapse:collapse;margin:10px 0 0;font-size:14.5px}
+table.tk th,table.tk td{padding:8px 6px;border-bottom:1px solid var(--line);text-align:left;vertical-align:top}
+table.tk thead th{padding:6px;font-size:12.5px;font-weight:800;color:var(--mut);white-space:nowrap;
+  background:var(--pan);border-bottom:1px solid var(--line)}
+table.tk thead th:first-child{padding-left:11px;border-radius:10px 0 0 10px}
+table.tk thead th:last-child{padding-right:11px;border-radius:0 10px 10px 0;text-align:right}
+table.tk thead th.c{text-align:right}
+table.tk tbody tr:last-child th,table.tk tbody tr:last-child td{border-bottom:0}
+table.tk td.dest{font-weight:700;line-height:1.35}
+table.tk td.dest small{display:block;font-size:12px;font-weight:500;color:var(--mut);line-height:1.4;margin-top:1px}
+table.tk td.c{width:1%;white-space:nowrap;text-align:right;font-weight:700;font-variant-numeric:tabular-nums;padding-left:10px}
+table.tk td.c small{display:block;font-size:11.5px;font-weight:600;color:var(--mut);white-space:normal;line-height:1.35;margin-top:1px}
+.note{margin:10px 0 0}
+table{width:100%;border-collapse:collapse;font-size:15px}
+th,td{padding:9px 10px;border-bottom:1px solid var(--line);text-align:left;vertical-align:top}
+th{font-size:13.5px;color:var(--mut);font-weight:600;background:transparent}
+tbody tr:last-child td{border-bottom:0}
+td.num,th.num{text-align:right;font-variant-numeric:tabular-nums}
+.tblwrap{border:1px solid var(--line);border-radius:14px;overflow:hidden;background:var(--card)}
+.tblwrap table{background:var(--card)}
+.scroll{overflow-x:auto}
+.times{display:flex;flex-wrap:wrap;gap:6px}
+.times span{font-weight:700;background:var(--bg);border:1px solid var(--line);border-radius:8px;padding:2px 8px;
+  font-variant-numeric:tabular-nums;white-space:nowrap;font-size:14.5px}
+.times span.last{background:#e30a17;color:#fff;border-color:#e30a17}
+@media(min-width:641px){.tblbus td:first-child,.tblbus th:first-child{width:10.5em}.tblbus td:first-child b{white-space:nowrap}}
+.alert{border-left:5px solid #e30a17;background:var(--pan);padding:13px 16px;border-radius:0 12px 12px 0;margin:14px 0}
+.alert.tip{border-left-color:var(--tea)}
+.alert b{color:inherit}
+.badge{display:inline-block;font-size:12.5px;font-weight:800;padding:1px 8px;border-radius:6px;background:var(--pan);
+  border:1px solid var(--line)}
+.badge.red{background:#e30a17;color:#fff;border-color:#e30a17}
+
+/* ===== 요일별 휴관 ===== */
+.wk{min-width:600px}
+.wk td,.wk th{text-align:center;padding:7px 4px}
+.wk td:first-child,.wk th:first-child{text-align:left;min-width:9.5em}
+.wk .x{background:#e30a17;color:#fff;font-weight:700;border-radius:6px}
+.wk .o{color:var(--tea);font-weight:700}
+.wk th.we{color:var(--cob);font-weight:700}
+
+/* ===== 탭 ===== */
+.tabs{display:flex;flex-wrap:wrap;gap:6px;margin:4px 0 16px}
+.tabs button{font:inherit;font-size:15px;font-weight:700;min-height:44px;padding:0 16px;border-radius:12px;
+  border:1px solid var(--line);background:var(--pan);color:var(--ink);cursor:pointer}
+.tabs button[aria-selected="true"]{background:#1d4f91;color:#fff;border-color:#1d4f91}
+
+/* ===== 구역 ===== */
+.zhead{display:grid;gap:6px;margin:0 0 14px}
+.zhead p{margin:0}
+.gal{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,210px),1fr));gap:10px;margin:0 0 18px}
+.gal figure{margin:0;background:var(--card);border:1px solid var(--line);border-radius:14px;overflow:hidden}
+.gal img{width:100%;aspect-ratio:4/3;object-fit:cover}
+.gal figcaption{font-size:12.5px;color:var(--mut);padding:8px 10px;line-height:1.45}
+.gal .credit{display:block;font-size:11px;opacity:.75}
+.zone{display:grid;gap:18px;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);align-items:start}
+@media(max-width:900px){.zone{grid-template-columns:minmax(0,1fr)}}
+.rst{list-style:none;padding:0;margin:0;display:grid;gap:10px}
+.rst li{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:11px 13px}
+.rst .top{display:flex;flex-wrap:wrap;gap:4px 10px;align-items:baseline;justify-content:space-between}
+.rst .nm{font-weight:800;font-size:16px}
+.rst .nm a{color:var(--ink);text-decoration:none}
+.rst .nm a:hover{color:var(--cob);text-decoration:underline}
+.rst .stars{font-size:13.5px;font-weight:700;color:var(--warn);white-space:nowrap;font-variant-numeric:tabular-nums}
+.rst .stars em{font-style:normal;color:var(--mut);font-weight:500}
+.rst p{margin:3px 0 0;font-size:14px;color:var(--mut)}
+.rst .addr{font-size:12.5px}
+.rst .addr a{color:var(--cob);font-weight:600;text-decoration:none}
+.rst .addr a:hover{text-decoration:underline}
+.chips{display:flex;flex-wrap:wrap;gap:5px;margin:5px 0 0}
+.chip{font-size:12px;font-weight:700;padding:1px 8px;border-radius:99px;background:var(--pan);border:1px solid var(--line);color:var(--mut)}
+.chip.hot{color:#fff;background:#e30a17;border-color:#e30a17}
+.sched{list-style:none;padding:0;margin:0}
+.sched li{display:grid;grid-template-columns:4.6em 1fr;gap:10px;padding:7px 0;border-bottom:1px dashed var(--line)}
+.sched li:last-child{border-bottom:0}
+.sched b{font-variant-numeric:tabular-nums;color:var(--cob);font-size:14.5px}
+.sched span{font-size:15px}
+
+/* ===== 터키어 ===== */
+.phr{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:10px}
+.phr button{all:unset;box-sizing:border-box;cursor:pointer;display:block;background:var(--card);border:1px solid var(--line);
+  border-radius:12px;padding:11px 14px;min-height:44px}
+.phr button:hover{border-color:var(--cob)}
+.phr button .ko{display:block;font-size:13px;color:var(--mut)}
+.phr button .tr{display:block;font-size:17px;font-weight:700}
+.phr button .cp{display:block;font-size:11.5px;color:var(--tea);font-weight:700;margin-top:2px}
+#copied{min-height:1.5em}
+
+/* ===== 접이식 ===== */
+details{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:0 16px;margin:12px 0}
+details>summary{cursor:pointer;font-weight:700;padding:13px 0;list-style:none;display:flex;justify-content:space-between;gap:8px}
+details>summary::-webkit-details-marker{display:none}
+details>summary::after{content:"＋";color:var(--cob);font-weight:900}
+details[open]>summary::after{content:"－"}
+details>summary+p,details>div{padding-bottom:12px}
+details .body{padding-bottom:14px}
+
+/* ===== 사진 출처 ===== */
+.credits table{font-size:13.5px}
+.credits td:first-child{white-space:nowrap;color:var(--mut)}
+
+/* ===== 푸터 ===== */
+footer{background:#163f75;color:#dbe7f8;font-size:14px}
+footer a{color:#fff}
+footer .wrap{display:grid;gap:6px}
+
+/* ===== 애니메이션 ===== */
+@keyframes flow{to{stroke-dashoffset:-52}}
+.flow{animation:flow 2.4s linear infinite}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.flow{animation:none}}
+
+/* ===== 모바일 표 ===== */
+@media(max-width:640px){
+  table{font-size:13.5px}
+  th,td{padding:7px 8px}
+  .stack thead{display:none}
+  .stack tbody tr{display:block;padding:9px 10px;border-bottom:1px solid var(--line)}
+  .stack tbody tr:last-child{border-bottom:0}
+  .stack td{display:block;position:relative;border:0;padding:2px 0 3px 6.8em;text-align:start}
+  .stack td::before{content:attr(data-l);position:absolute;left:0;top:2px;width:6.4em;color:var(--mut);
+    font-size:12.5px;line-height:1.7}
+  .stack td:empty{display:none}
+  .stack td[data-l=""]{padding-left:0}
+  .stack td[data-l=""]::before{display:none}
+  table.tblkv{font-size:14px}
+  table.tblkv th,table.tblkv td{padding:6px 0}
+  table.tblkv th{padding-right:10px;white-space:normal;width:auto;max-width:46%;font-size:12.5px}
+  table.tk{font-size:13.5px}
+  table.tk th,table.tk td{padding:7px 5px}
+  table.tk td.c{padding-left:8px}
+  table.tk td.dest small{font-size:11.5px}
+  table.tk thead th{padding:5px 4px;font-size:12px}
+  table.tk thead th:first-child{padding-left:9px}
+  table.tk thead th:last-child{padding-right:9px}
+  .kv dd.nw{white-space:normal}
+  table.tblkv th{min-width:6.2em}
+  .wk{min-width:520px}
+  nav.toc .tools{gap:4px}
+  nav.toc .txt{display:none}
+  nav.toc .tools button{padding:0 9px}
+  .hero .fig{aspect-ratio:360/410;height:auto;overflow:hidden}
+  .hero .fig>svg.d-map{display:none}
+  .hero .fig>svg.m-map{display:block}
+  .mlegend{display:grid;grid-template-columns:1fr 1fr;gap:4px 10px;margin:10px 0 0;font-size:12.5px;color:#cfe0f7;line-height:1.5}
+  .route-overview{padding:13px;gap:8px;border-radius:14px}
+  .route-endpoints strong{font-size:15px}
+  .route-line{padding:9px 11px;border-left-width:4px}
+  .route-line .route-name{font-size:13.5px}
+  .route-line .steps{gap:4px 5px}
+  .route-line .steps span{padding:2px 7px;font-size:12px}
+  .mlegend span{display:flex;align-items:center;gap:6px}
+  .mlegend b{color:#fff}
+  .mlegend .sw{width:18px;height:6px;border-radius:3px;display:inline-block;flex:none}
+  .hero h1{font-size:6.6vw;letter-spacing:-.01em}
+}
+/* ===== 인쇄 ===== */
+@media print{
+  @page{size:A4;margin:11mm}
+  :root,:root[data-theme="dark"]{color-scheme:light;--bg:#ffffff;--bg2:#f4f7fb;--ink:#111418;--mut:#4a4f57;
+    --cob:#1d4f91;--cobdeep:#163f75;--pan:#f4f7fb;--card:#ffffff;--line:#cfd6e0;--good:#0f8a8f;--warn:#8a5a00;--shadow:none}
+  body{font-size:9.6pt;line-height:1.45;overflow:visible}
+  .band{padding:0 0 7mm}
+  .hero{padding:6mm!important;border-radius:0!important;background:#163f75!important;color:#fff!important}
+  .hero h1{font-size:20pt}
+  .hero p.sub{font-size:9.5pt}
+  .hero .fig{height:64mm;aspect-ratio:auto;max-height:none;margin-top:3mm;break-inside:avoid}
+  .hero .m-map{display:none!important}
+  .hero .d-map{display:block!important}
+  .mapbtn-row{margin:1.6mm 0 0;gap:0 3mm}
+  .mapbtn{font-size:8.4pt;padding:1.6mm 3.2mm;border-radius:2mm;box-shadow:none}
+  .mapbtn-note{font-size:7pt}
+  .mapurl{display:block;width:100%;font-size:6.6pt;color:#bcd3f2;word-break:break-all;margin-top:1mm}
+  .route-overview{background:#0b2342!important;color:#fff!important;padding:2.6mm 3mm;gap:1.3mm;
+    border:0;border-radius:3mm;break-inside:avoid}
+  .route-endpoints{padding:0 0 .8mm}
+  .route-endpoints small{font-size:6.8pt}
+  .route-endpoints strong{font-size:9.6pt}
+  .route-endpoints .arrow{font-size:10pt}
+  .route-line{grid-template-columns:33mm minmax(0,1fr);gap:1mm 2.4mm;padding:1.2mm 2mm;
+    border-radius:2mm;border-left-width:1.1mm}
+  .route-line .route-name{font-size:8pt;gap:1.2mm}
+  .route-line .route-name .rd{width:1.6mm;height:1.6mm}
+  .route-line .route-name .rtag{font-size:6.2pt;padding:0 1.2mm;line-height:1.5}
+  .route-line .route-name small{font-size:6.8pt;margin-top:0}
+  .route-line .steps{font-size:7.3pt;gap:.7mm 1mm}
+  .route-line .steps span{padding:.35mm 1.4mm;border-radius:1mm}
+  .route-line .steps span small{font-size:5.6pt}
+  .route-line .steps i{font-size:6.8pt}
+  .path1{font-size:8.1pt;padding:1.1mm 2mm;border-radius:2mm;margin:1.2mm 0 1mm;border-left-width:1.2mm}
+  .obilet{grid-template-columns:repeat(3,minmax(0,1fr));gap:2.5mm;margin:2mm 0 0}
+  .obilet figure{border-radius:2mm;box-shadow:none}
+  .obilet figcaption{font-size:7.2pt;padding:1.4mm 1.8mm;line-height:1.4}
+  .obilet .stepn{width:3.8mm;height:3.8mm;font-size:6.6pt;margin-right:1.2mm;vertical-align:0}
+  .mlegend{display:none!important}
+  #railmap{break-before:page}
+  .mapfig{overflow:visible!important}
+  .mapfig img{min-width:0!important;width:100%!important}
+  nav.toc{display:none}
+  .tabs{display:none}
+  [role="tabpanel"][hidden]{display:block!important}
+  #zones [role="tabpanel"]{border-top:1px solid var(--line);padding-top:3mm;margin-top:3mm}
+  h1,h2,h3,h4{break-after:avoid}
+  h2{break-before:auto;font-size:15pt;margin:0 0 2mm;padding-top:2mm;border-top:1.5pt solid var(--cob)}
+  .hero+h2,.band:first-of-type h2{border-top:0;padding-top:0}
+  h2.nobreak{border-top:0}
+  h3{font-size:10.6pt;margin:4mm 0 1.5mm}
+  h4{font-size:9.8pt;margin:3mm 0 1mm}
+  p{margin:0 0 2mm}
+  .lead{max-width:none}
+  .card{padding:3mm 3.5mm;border-radius:3mm}
+  .card,.rst li,tr,figure,.gal figure,.phr button{break-inside:avoid}
+  .tblwrap,.zone,.grid2,.grid3,.grid5,.gal{break-inside:auto}
+  .grid3{grid-template-columns:repeat(3,1fr);gap:3mm}
+  .grid4{grid-template-columns:repeat(4,1fr);gap:3mm}
+  .grid5{grid-template-columns:repeat(5,1fr);gap:2.5mm}
+  .grid2{grid-template-columns:1fr 1fr;gap:3mm}
+  .zone{display:block}
+  .zone>div+div{margin-top:3mm}
+  .gal{grid-template-columns:repeat(auto-fit,minmax(31mm,1fr));gap:3mm}
+  .gal img{aspect-ratio:4/3}
+  .gal figcaption{font-size:7.2pt;padding:1.5mm 2mm}
+  .gal .credit{font-size:6.6pt}
+  table{font-size:8.4pt}
+  th,td{padding:1.1mm 1.4mm}
+  th{font-size:7.8pt}
+  .big{font-size:14pt}
+  .kv{font-size:8.6pt}
+  .kv dd,.nw{white-space:normal}
+  table.tblkv,table.tk{font-size:8.6pt;margin-top:2mm;break-inside:avoid}
+  table.tblkv th,table.tblkv td,table.tk th,table.tk td{padding:1.1mm 0}
+  table.tblkv th{padding-right:2.4mm;font-size:7.8pt}
+  table.tk thead th{font-size:7.6pt;padding:.8mm 1.2mm}
+  table.tk td.c{padding-left:2mm}
+  table.tk td.dest small{white-space:normal}
+  table.tk thead th{white-space:normal}
+  table.tk td.dest small,table.tblkv td small{font-size:7.2pt}
+  .line-pill{white-space:normal;font-size:8pt;line-height:1.3;padding:.5mm 2mm;border-radius:2mm}
+  .sm{font-size:8.2pt}
+  .rst p{font-size:8.4pt}
+  .rst .nm{font-size:9.4pt}
+  .rst .addr{font-size:7.6pt}
+  .chip{font-size:7.2pt}
+  .times span{font-size:8.4pt;padding:.3mm 1.4mm}
+  .sched li{padding:1.2mm 0}
+  .sched b{font-size:8.8pt}
+  .sched span{font-size:9pt}
+  details{border:0;border-radius:0;padding:0;margin:2mm 0;break-inside:auto}
+  details>summary{display:block;font-weight:800;font-size:10pt;padding:1mm 0;border-bottom:1px solid var(--line)}
+  details>summary::after,details[open]>summary::after{content:""}
+  details .body{padding:1.5mm 0 0}
+  .alert{padding:2.5mm 3mm;margin:2.5mm 0;break-inside:avoid}
+  .phr{grid-template-columns:repeat(3,1fr);gap:2mm}
+  .phr button{padding:2mm 2.5mm}
+  .phr button .ko{font-size:7.4pt}
+  .phr button .tr{font-size:9.2pt}
+  .phr button .cp{display:none}
+  #copied{display:none}
+  a{color:inherit;text-decoration:none}
+  footer{background:#163f75!important;color:#fff!important;padding:5mm;break-inside:avoid}
+  .wk{min-width:0}
+  .scroll{overflow:visible}
+}
+
+/* ===== 최종판: 실제 지도 위 경로 ===== */
+.mapcard{background:#fff;color:#10213a;border-radius:18px 18px 0 0;overflow:hidden;margin-top:8px}
+.chips{display:flex;flex-wrap:wrap;gap:6px;padding:12px 12px 10px}
+.chip-r{font:inherit;font-size:14px;font-weight:700;min-height:40px;padding:0 13px 0 10px;border-radius:99px;border:1.5px solid #d6e0ec;
+  background:#fff;color:#10213a;display:inline-flex;align-items:center;gap:7px;cursor:pointer;white-space:nowrap}
+.chip-r .dot{width:13px;height:13px;border-radius:50%;background:var(--c);flex:none}
+.chip-r:hover{border-color:var(--c)}
+.chip-r[aria-pressed="true"]{background:var(--c);border-color:var(--c);color:#fff}
+.chip-r[aria-pressed="true"] .dot{background:#fff}
+.gmap{position:relative;width:100%;background:#a9d3ee;overflow:hidden;min-height:0}
+.gmap>svg{position:absolute;inset:0;width:100%;height:100%;display:block}
+.map .sea{fill:#a9d3ee}
+.map .land{fill:#f7f3ea;stroke:#88abc3;stroke-width:1}
+.map .wl{font:italic 600 13px "Noto Sans KR",sans-serif;fill:#3c78a3;letter-spacing:.12em}
+.map .ctx{fill:none;stroke:#9aa5b3;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.map .ctx.b1{stroke:#5b6b80;stroke-width:2.6}
+.map .ctx.t3{stroke:#0f8a8f;stroke-width:2.2;opacity:.75}
+.map .ctl{font:700 11px "Noto Sans KR",sans-serif;fill:#5b6b80;paint-order:stroke;stroke:#f7f3ea;stroke-width:3px;stroke-linejoin:round}
+.map .case{fill:none;stroke:#fff;stroke-linecap:round;stroke-linejoin:round;opacity:.92}
+.map .ln{fill:none;stroke-linecap:round;stroke-linejoin:round}
+.map .rt{transition:opacity .25s}
+.map .rt.dim{opacity:.12}
+.map .st{fill:#fff;stroke:#10213a;stroke-width:2}
+.map .st.xf{stroke-width:2.6}
+.map .st.air{fill:#10213a;stroke:#fff;stroke-width:1.5}
+.map .pin{fill:#e30a17;stroke:#fff;stroke-width:2.5}
+.map .nb{fill:#10213a;stroke:#fff;stroke-width:2}
+.map .zn{fill:#fff;stroke:#1d4f91;stroke-width:2.4}
+.map .nt{font:800 11.5px "Noto Sans KR",sans-serif;fill:#fff}
+.map .nt.zt{fill:#1d4f91}
+.map .lb{font:800 14px "Noto Sans KR",sans-serif;fill:#10213a;paint-order:stroke;stroke:#fff;stroke-width:4px;stroke-linejoin:round}
+.map .lb.big{font-size:16px}
+.map .lb.small{font-size:12px;font-weight:700}
+.map .lb2{font:500 11.5px "Noto Sans KR",sans-serif;fill:#3d4d63;paint-order:stroke;stroke:#fff;stroke-width:3.5px;stroke-linejoin:round}
+.map .sl{font:800 12px "Noto Sans KR",sans-serif;paint-order:stroke;stroke:#fff;stroke-width:3.5px;stroke-linejoin:round}
+.map .edge{font:700 12px "Noto Sans KR",sans-serif;fill:#10213a;paint-order:stroke;stroke:#fff;stroke-width:3.5px;stroke-linejoin:round}
+.map .scale path{fill:none;stroke:#10213a;stroke-width:1.6}
+.map .scale text,.map .north text{font:700 11px "Noto Sans KR",sans-serif;fill:#10213a;paint-order:stroke;stroke:#fff;stroke-width:3px}
+.map .north path{fill:#10213a}
+.map a{cursor:pointer}
+.map a:hover .lb,.map a:focus .lb{fill:#1a56b8;text-decoration:underline}
+.map a:focus-visible circle{stroke:#0f8a8f;stroke-width:3.5}
+.mapfoot{display:flex;flex-wrap:wrap;gap:6px 16px;align-items:center;padding:10px 14px;font-size:13px;color:#4f5f75;border-top:1px solid #e3e9f1}
+.mapfoot .k{display:inline-flex;align-items:center;gap:6px;white-space:nowrap}
+.mapfoot svg{width:30px;height:10px;flex:none}
+.rdetail{padding:4px 14px 6px}
+[data-rpanel][hidden]{display:none!important}
+.rdp{display:grid;gap:8px 14px;grid-template-columns:minmax(0,1fr) auto;align-items:center;border-left:5px solid var(--c);background:#f4f7fb;
+  border-radius:0 12px 12px 0;padding:10px 12px;color:#10213a}
+.rdp p{margin:0;font-size:15px}
+.rdp .btns{display:flex;flex-wrap:wrap;gap:6px}
+.gbtn{display:inline-flex;align-items:center;gap:6px;min-height:40px;padding:0 13px;border-radius:10px;background:#1a73e8;color:#fff!important;
+  font-weight:700;font-size:14px;text-decoration:none!important;white-space:nowrap;border:1.5px solid #1a73e8}
+.gbtn.ghost{background:#fff;color:#1a56b8!important;border-color:#c9d8ee}
+.gbtn:hover{filter:brightness(1.06)}
+.gbtn svg{width:15px;height:15px;flex:none}
+.mbtn{font:inherit;font-size:13.5px;font-weight:700;min-height:40px;padding:0 12px;border-radius:10px;border:1.5px solid var(--line);background:var(--pan);color:var(--ink);cursor:pointer}
+@media(max-width:640px){.rdp{grid-template-columns:minmax(0,1fr)}}
+/* 시간 막대 */
+.tl{padding:8px 14px 16px;color:#10213a}
+.tl h3{font-size:16px;margin:4px 0 10px}
+.tl h3 span{font-weight:500;font-size:13px;color:#4f5f75}
+.tl-row{display:grid;grid-template-columns:10rem minmax(0,1fr);gap:10px;align-items:center;padding:5px 4px;cursor:pointer;border-radius:8px}
+.tl-row:hover{background:#f4f7fb}
+.tl-row.on{background:#eef3fa}
+.tl-row.off{opacity:.35}
+.tl-name{font-size:14px;font-weight:800;line-height:1.25}
+.tl-name i{display:inline-block;width:11px;height:11px;border-radius:50%;background:var(--c);margin-right:6px}
+.tl-name small{display:block;font-size:12.5px;font-weight:500;color:#4f5f75;font-variant-numeric:tabular-nums}
+.tl-track{position:relative;height:16px;border-radius:6px;
+  background:repeating-linear-gradient(90deg,#eef2f7 0 calc(12.5% - 1px),#d9e1eb calc(12.5% - 1px) 12.5%)}
+.tl-bar{position:absolute;top:2px;bottom:2px;border-radius:5px;background:var(--c)}
+.tl-bar.fade{background:linear-gradient(90deg,var(--c) 62%,color-mix(in srgb,var(--c) 15%,transparent))}
+.tl-nine{position:absolute;top:-3px;bottom:-3px;width:0;border-left:2px dashed #e30a17;left:62.5%}
+.tl-axis{display:grid;grid-template-columns:10rem minmax(0,1fr);gap:10px;font-size:11.5px;color:#4f5f75;padding:0 4px}
+.tl-axis>div{position:relative;height:16px}
+.tl-axis span{position:absolute;transform:translateX(-50%);font-variant-numeric:tabular-nums;white-space:nowrap}
+.tl-axis span.r{color:#e30a17;font-weight:800}
+.tl-note{font-size:12.5px;color:#4f5f75;margin:8px 4px 0}
+@media(max-width:560px){.tl-axis .hm{display:none}.tl-row,.tl-axis{grid-template-columns:7.6rem minmax(0,1fr)}.tl-name{font-size:13px}}
+/* 색 노선표 */
+.rtable td{vertical-align:top}
+.rtable .swd,.swd{display:inline-block;width:13px;height:13px;border-radius:50%;background:var(--c);vertical-align:-1px;margin-right:6px;flex:none}
+.rtable .rname{font-weight:800}
+.rtable tr.on td{background:color-mix(in srgb,var(--c) 9%,transparent)}
+.rtable .act{display:flex;flex-wrap:wrap;gap:6px}
+@media(min-width:641px){.rtable td:first-child{min-width:10.5em}.rtable td:nth-child(2){min-width:15em}}
+.destg{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,255px),1fr));gap:12px;margin-top:10px}
+.destg .card{display:flex;flex-direction:column;gap:6px}
+.destg h4{font-size:17px;margin:0}
+.destg ul{margin:0;padding:0;list-style:none;display:grid;gap:7px;font-size:14.5px}
+.destg li{display:grid;grid-template-columns:14px minmax(0,1fr);gap:8px;align-items:start}
+.destg li .swd{margin:5px 0 0}
+.destg .no{font-size:12.5px;color:var(--mut);margin:2px 0 4px}
+.destg .gbtn{align-self:flex-start;margin-top:auto}
+/* 확대 지도 */
+.mapfig{margin:0 0 16px;background:#fff;border:1px solid var(--line);border-radius:16px;overflow:hidden;color:#10213a}
+.mapfig .chips{padding:10px}
+.maplist{list-style:none;margin:0;padding:12px 14px 14px;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));
+  gap:10px 20px;font-size:14px;border-top:1px solid #e3e9f1}
+.maplist li{display:grid;grid-template-columns:34px minmax(0,1fr);gap:8px;align-items:start}
+.maplist .mnum{width:24px;height:24px;border-radius:50%;background:#10213a;color:#fff;font-weight:800;font-size:12.5px;display:grid;place-items:center}
+.maplist .mnum.z{background:#fff;color:#1d4f91;border:2px solid #1d4f91}
+.maplist .mnum.pin{background:#e30a17}
+.maplist .mnum.wide{width:34px;border-radius:12px;font-size:10.5px}
+.maplist a{font-weight:700;color:#1a56b8;text-decoration:none;white-space:nowrap}
+.maplist a:hover{text-decoration:underline}
+.maplist small{color:#4f5f75;font-size:12.5px}
+.maplist .swd{width:11px;height:11px;margin:0 2px 0 4px}
+@media(max-width:640px){.rtable tbody tr{border-left:5px solid var(--c)}}
+@media(max-width:420px){.tl-axis .hm{display:none}.tl-axis span{font-size:10.5px}}
+@media(max-width:620px){
+  .chips[data-chips]{flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none;-webkit-mask-image:linear-gradient(90deg,#000 86%,transparent);mask-image:linear-gradient(90deg,#000 86%,transparent);padding-right:28px}
+  .chips[data-chips]::-webkit-scrollbar{display:none}
+  .chip-r{flex:none;font-size:13.5px;min-height:38px}
+  .map .lb{font-size:12.5px}.map .lb.big{font-size:14px}.map .lb.small{font-size:11px}
+  .map .wl{font-size:11px}
+}
+@media print{
+  .chips,.gbtn,.mbtn{display:none!important}
+  .hero .gmap{height:auto!important;margin-top:0;border-radius:0}
+  .mapcard{border-radius:0}
+  .tl-row.off{opacity:1}
+  .mapfig{break-inside:avoid}
+}
+
+.gmap{border:0;margin:0}
+</style>
+<noscript><style>[role="tabpanel"][hidden]{display:block!important}nav.toc .tools{display:none}</style></noscript>
+</head>
+<body>
+
+<header class="hero band">
+ <div class="wrap">
+  <div>
+   <p class="eyebrow">이레네 게스트하우스 &amp; 레스토랑 · İzmit Alikahya · 2026년 11월</p>
+   <h1>İzmit에서 İstanbul까지,<br><span class="nw">다섯 색으로 고르는 길</span></h1>
+   <p class="sub">가장 빨리 도착하는 길은 <b>🟢 초록선</b>입니다. Efe Tur·Asya Tur 버스로 Harem까지 가서 배 20분이면 Sirkeci에 닿습니다.
+     돌아올 때는 <b>Sirkeci 19:45 배 → Harem 20:30 버스</b>가 안전선입니다(Sirkeci 막배 21:00).</p>
+   <p class="sm" style="color:#bcd3f2;margin:8px 0 0">색 버튼을 누르면 지도에 그 길만 보이고, 정류장을 누르면 <b style="color:#fff">구글 지도</b>가 열립니다. 지명은 현지 표지판에서 그대로 찾을 수 있도록 <b style="color:#fff">터키어</b>로 적었습니다.</p>
+  </div>
+  <div class="mapcard" id="map">
+   <div class="chips" data-chips="all" role="group" aria-label="노선 고르기"></div>
+   <div class="gmap map" data-map="reg"><svg id="m-reg" role="img" aria-label="İzmit에서 İstanbul까지 실제 지도 위 다섯 가지 노선: 초록선 버스+배, 파란선 200번, 빨간선 YHT, 노란선 차량, 보라선 Ada Ekspresi"></svg></div>
+   <div class="mapfoot">
+    <span class="k"><svg viewBox="0 0 30 10" aria-hidden="true"><line x1="3" y1="5" x2="27" y2="5" stroke="#10213a" stroke-width="3.5" stroke-linecap="round"/></svg>버스·열차·차</span>
+    <span class="k"><svg viewBox="0 0 30 10" aria-hidden="true"><line x1="2" y1="5" x2="28" y2="5" stroke="#10213a" stroke-width="3.5" stroke-dasharray="7 5"/></svg>배 · 해저 터널</span>
+    <span class="k"><svg viewBox="0 0 30 10" aria-hidden="true"><line x1="3" y1="5" x2="27" y2="5" stroke="#10213a" stroke-width="4.5" stroke-dasharray="0.1 6.5" stroke-linecap="round"/></svg>갈아탄 뒤 지하철·Marmaray</span>
+    <span>지도 데이터 © OpenStreetMap 기여자 · 경로선은 대략적인 노선</span>
+   </div>
+   <div class="rdetail">
+    <div class="rdp" data-rpanel="" style="--c:#10213a"><p><b>색 버튼이나 아래 시간 막대를 누르면</b> 그 길만 진하게 보입니다. 정류장 이름을 누르면 구글 지도 앱에서 열립니다.</p><div class="btns"><a class="gbtn ghost" href="https://www.google.com/maps/d/viewer?mid=1ASIb3FRoV172hyWv2oLJACyfVQiwTcI" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 22s7-6.2 7-12a7 7 0 1 0-14 0c0 5.8 7 12 7 12z" fill="currentColor"/><circle cx="12" cy="10" r="2.6" fill="#fff"/></svg>다섯 노선 구글 지도(My Maps)</a></div></div>
+    <div class="rdp" data-rpanel="bus" style="--c:#0e9f6e" hidden><p><b>🟢 초록선 · 버스+배 ★ 가장 빨리</b> 06:15 택시 → 06:40까지 <b>Efe Tur 시내 영업소</b>(무료 셔틀) → <b>Efetur Yenidoğan</b> 07:00 버스 → Harem → İDO 배 20분 → <b>Sirkeci 09:00</b> · 버스 100~250 TL + 배 54,33 TL · <b>Otogar에서 타지 않습니다</b></p><div class="btns"><a class="gbtn" href="https://maps.app.goo.gl/NDZSHwDCVAhvokFWA" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 22s7-6.2 7-12a7 7 0 1 0-14 0c0 5.8 7 12 7 12z" fill="currentColor"/><circle cx="12" cy="10" r="2.6" fill="#fff"/></svg>버스 타는 곳 Efetur Yenidoğan</a><a class="gbtn ghost" href="https://maps.app.goo.gl/7pcge3LCTxmLVRte6" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 22s7-6.2 7-12a7 7 0 1 0-14 0c0 5.8 7 12 7 12z" fill="currentColor"/><circle cx="12" cy="10" r="2.6" fill="#fff"/></svg>셔틀 타는 영업소</a></div></div>
+    <div class="rdp" data-rpanel="b200" style="--c:#1d5fd1" hidden><p><b>🔵 파란선 · 200번 ★ 가장 저렴</b> 04:15~04:20 택시 → 04:40 <b>İzmit Otogarı</b> 첫차 → Kartal → M4 → Ayrılık Çeşmesi → Marmaray → <b>Sirkeci 07:45~08:00</b> · 180 TL + 약 128 TL · 현금 불가(Kocaelikart·비접촉 카드)</p><div class="btns"><a class="gbtn" href="https://www.google.com/maps/dir/?api=1&amp;destination=%C4%B0zmit%20Otogar%C4%B1%20Kocaeli&amp;travelmode=driving" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 22s7-6.2 7-12a7 7 0 1 0-14 0c0 5.8 7 12 7 12z" fill="currentColor"/><circle cx="12" cy="10" r="2.6" fill="#fff"/></svg>Otogar 택시 경로</a><a class="gbtn ghost" href="https://www.google.com/maps/dir/?api=1&amp;origin=Kartal%20Metro%20%C4%B0stasyonu%20M4&amp;destination=Sirkeci%20Marmaray%20%C4%B0stasyonu&amp;travelmode=transit" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 22s7-6.2 7-12a7 7 0 1 0-14 0c0 5.8 7 12 7 12z" fill="currentColor"/><circle cx="12" cy="10" r="2.6" fill="#fff"/></svg>Kartal → Sirkeci</a></div></div>
+    <div class="rdp" data-rpanel="yht" style="--c:#e11d2e" hidden><p><b>🔴 빨간선 · YHT ★ 가장 편함</b> 08:15~08:25 트램(택시면 08:50) → 09:27 <b>İzmit Garı</b> YHT 첫차 → Söğütlüçeşme → 같은 역 Marmaray → <b>Sirkeci 11:00</b> · 240 TL + 37,40 TL · 여권번호로 2~3일 전 예매</p><div class="btns"><a class="gbtn" href="https://www.google.com/maps/dir/?api=1&amp;destination=%C4%B0zmit%20Gar%C4%B1&amp;travelmode=driving" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 22s7-6.2 7-12a7 7 0 1 0-14 0c0 5.8 7 12 7 12z" fill="currentColor"/><circle cx="12" cy="10" r="2.6" fill="#fff"/></svg>İzmit Garı 택시 경로</a><a class="gbtn ghost" href="https://www.google.com/maps/dir/?api=1&amp;origin=S%C3%B6%C4%9F%C3%BCtl%C3%BC%C3%A7e%C5%9Fme%20YHT%20Gar%C4%B1&amp;destination=Sirkeci%20Marmaray%20%C4%B0stasyonu&amp;travelmode=transit" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 22s7-6.2 7-12a7 7 0 1 0-14 0c0 5.8 7 12 7 12z" fill="currentColor"/><circle cx="12" cy="10" r="2.6" fill="#fff"/></svg>Söğütlüçeşme → Sirkeci</a></div></div>
+    <div class="rdp" data-rpanel="car" style="--c:#d48a00" hidden><p><b>🟡 노란선 · 차량 ★ 짐 많을 때</b> 07:15 문 앞 출발 → O-4(TEM) 또는 D-100 → 대교·Avrasya Tüneli → <b>Sirkeci</b> · 1시간 15분~2시간 · 07:30~09:30·17:30~20:00 정체 · HGS 통행료·주차 별도</p><div class="btns"><a class="gbtn" href="https://www.google.com/maps/dir/?api=1&amp;destination=Sirkeci%20%C4%B0stanbul&amp;travelmode=driving" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 22s7-6.2 7-12a7 7 0 1 0-14 0c0 5.8 7 12 7 12z" fill="currentColor"/><circle cx="12" cy="10" r="2.6" fill="#fff"/></svg>Sirkeci 운전 경로</a></div></div>
+    <div class="rdp" data-rpanel="ada" style="--c:#7c3aed" hidden><p><b>🟣 보라선 · Ada Ekspresi ★ YHT 매진 시</b> 06:25 택시 → 06:56 <b>İzmit Garı</b> → 07:31 Gebze → 같은 역 Marmaray 약 75분 → <b>Sirkeci 09:00쯤</b> · 하루 6편 · 트램 첫차로는 여유가 13분뿐이라 택시 권장</p><div class="btns"><a class="gbtn" href="https://www.google.com/maps/dir/?api=1&amp;destination=%C4%B0zmit%20Gar%C4%B1&amp;travelmode=driving" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 22s7-6.2 7-12a7 7 0 1 0-14 0c0 5.8 7 12 7 12z" fill="currentColor"/><circle cx="12" cy="10" r="2.6" fill="#fff"/></svg>İzmit Garı 택시 경로</a><a class="gbtn ghost" href="https://www.google.com/maps/dir/?api=1&amp;origin=Gebze%20Gar%C4%B1&amp;destination=Sirkeci%20Marmaray%20%C4%B0stasyonu&amp;travelmode=transit" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 22s7-6.2 7-12a7 7 0 1 0-14 0c0 5.8 7 12 7 12z" fill="currentColor"/><circle cx="12" cy="10" r="2.6" fill="#fff"/></svg>Gebze → Sirkeci</a></div></div>
+   </div>
+   <div class="tl" id="tl">
+    <h3>몇 시에 나서면 몇 시에 Sirkeci? <span>숙소 문 → Sirkeci · 막대를 누르면 지도에 표시</span></h3>
+    <div class="tl-axis"><div></div><div><span style="left:0%">04시</span><span class="hm" style="left:25%">06시</span><span style="left:50%">08시</span><span class="r" style="left:62.5%">9시</span><span class="hm" style="left:75%">10시</span><span style="left:100%">12시</span></div></div>
+    <div class="tl-row" data-r="b200" role="button" tabindex="0" aria-label="파란선 200번 경로 보기"><div class="tl-name"><i style="--c:#1d5fd1"></i>파란선 200번<small>04:15 → 07:45</small></div><div class="tl-track"><div class="tl-bar" style="left:3.12%;width:43.76%;--c:#1d5fd1"></div><span class="tl-nine"></span></div></div>
+    <div class="tl-row" data-r="bus" role="button" tabindex="0" aria-label="초록선 버스+배 경로 보기"><div class="tl-name"><i style="--c:#0e9f6e"></i>초록선 버스+배<small>06:15 → 09:00</small></div><div class="tl-track"><div class="tl-bar" style="left:28.12%;width:34.38%;--c:#0e9f6e"></div><span class="tl-nine"></span></div></div>
+    <div class="tl-row" data-r="ada" role="button" tabindex="0" aria-label="보라선 Ada 경로 보기"><div class="tl-name"><i style="--c:#7c3aed"></i>보라선 Ada<small>06:25 → 09:00</small></div><div class="tl-track"><div class="tl-bar" style="left:30.21%;width:32.29%;--c:#7c3aed"></div><span class="tl-nine"></span></div></div>
+    <div class="tl-row" data-r="car" role="button" tabindex="0" aria-label="노란선 차량 경로 보기"><div class="tl-name"><i style="--c:#d48a00"></i>노란선 차량<small>07:15 → 08:30~09:15</small></div><div class="tl-track"><div class="tl-bar fade" style="left:40.62%;width:25.0%;--c:#d48a00"></div><span class="tl-nine"></span></div></div>
+    <div class="tl-row" data-r="yht" role="button" tabindex="0" aria-label="빨간선 YHT 경로 보기"><div class="tl-name"><i style="--c:#e11d2e"></i>빨간선 YHT<small>08:20 → 11:00</small></div><div class="tl-track"><div class="tl-bar" style="left:54.17%;width:33.33%;--c:#e11d2e"></div><span class="tl-nine"></span></div></div>
+    <p class="tl-note">빨간 점선이 9시입니다. 🔴 YHT는 첫차가 09:27이라 9시 도착이 안 됩니다. 🟡 차량은 출근 정체에 따라 달라집니다.</p>
+   </div>
+  </div>
+ </div>
+</header>
+
+<nav class="toc" aria-label="목차">
+ <div class="links">
+  <a href="#map">경로 지도</a>
+  <a href="#routes">5가지 노선</a>
+  <a href="#start">출발점</a>
+  <a href="#railmap">시내 노선도</a>
+  <a href="#home">밤 귀가</a>
+  <a href="#closed">요일별 휴관</a>
+  <a href="#zones">다섯 구역</a>
+  <a href="#courses">하루 코스</a>
+  <a href="#money">비용</a>
+  <a href="#talk">터키어</a>
+  <a href="#check">출발 전 확인</a>
+ </div>
+ <div class="tools">
+  <button type="button" id="themeBtn" aria-label="라이트·다크 모드 바꾸기" title="라이트·다크 모드">
+   <svg class="ico moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.5A8.5 8.5 0 0 1 9.5 4a8.5 8.5 0 1 0 10.5 10.5z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg>
+   <svg class="ico sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4.6" fill="currentColor"/><g stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M12 2.6v2.2M12 19.2v2.2M2.6 12h2.2M19.2 12h2.2M5.3 5.3l1.6 1.6M17.1 17.1l1.6 1.6M18.7 5.3l-1.6 1.6M6.9 17.1l-1.6 1.6"/></g></svg>
+   <span class="txt">테마</span></button>
+  <button type="button" id="printBtn" aria-label="인쇄하기" title="인쇄">
+   <svg class="ico" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9V3h12v6"/><path d="M6 18H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2"/><rect x="6" y="14" width="12" height="7" rx="1"/></svg>
+   <span class="txt">인쇄</span></button>
+ </div>
+</nav>
+
+<!-- ================= 다섯 가지 노선 (색상별 구분) ================= -->
+<section class="band" id="routes"><div class="wrap">
+ <h2 class="nobreak">다섯 가지 이동 노선: 색상으로 한눈에 고르기</h2>
+ <p class="mut lead">숙소 문을 나서서 <b>Sirkeci(구시가지)</b>에 도착할 때까지를 기준으로 적었습니다. 먼저 🟢 초록·🔵 파랑·🔴 빨강 <b>세 가지</b>를 보고, 상황이 다르면 🟡 노랑·🟣 보라를 보세요. 색마다 다른 길입니다.</p>
+ <div class="tblwrap scroll"><table class="stack rtable">
+  <thead><tr><th>노선</th><th>출발 → 주요 경유지 → 도착</th><th>걸리는 시간</th><th>나서는 시각 · 귀가 막차</th><th>편도 요금</th><th>이런 분께 · 팁</th><th>지도</th></tr></thead>
+  <tbody>
+<tr data-r="bus" style="--c:#0e9f6e"><td data-l="노선"><span class="swd"></span><span class="rname">초록선 ★</span><br><span class="sm mut">Efe Tur·Asya Tur + İDO 배</span></td><td data-l="경로">Efe Tur 시내 영업소 → 무료 셔틀 → <b>Efetur Yenidoğan</b> → 버스 → <b>Harem</b> → 배 20분 → <b>Sirkeci</b></td><td data-l="시간"><b>약 2시간 45분</b><br><span class="sm mut">버스 약 1시간 + 배 20분</span></td><td data-l="나서는 시각·막차"><b>06:15</b> 택시로<br>귀가: Harem 20:30·22:00</td><td data-l="편도">버스 100~250 TL<br>+ 배 54,33 TL</td><td data-l="팁">구시가지 아침 관광. <b>Otogar에서 타지 않습니다.</b> 표에 “Kuruçeşme”로 나와도 타는 곳은 Efetur Yenidoğan.</td><td data-l="지도"><div class="act"><button type="button" class="mbtn" data-show="bus">지도에서 보기</button><a class="gbtn" href="https://maps.app.goo.gl/NDZSHwDCVAhvokFWA" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 22s7-6.2 7-12a7 7 0 1 0-14 0c0 5.8 7 12 7 12z" fill="currentColor"/><circle cx="12" cy="10" r="2.6" fill="#fff"/></svg>타는 곳</a></div></td></tr>
+<tr data-r="b200" style="--c:#1d5fd1"><td data-l="노선"><span class="swd"></span><span class="rname">파란선</span><br><span class="sm mut">광역버스 200번 + M4·Marmaray</span></td><td data-l="경로"><b>İzmit Otogarı</b> → 200번 → <b>Kartal</b> → M4 → Ayrılık Çeşmesi → Marmaray → <b>Sirkeci</b></td><td data-l="시간"><b>약 3시간 30분</b><br><span class="sm mut">07:45~08:00 도착</span></td><td data-l="나서는 시각·막차"><b>04:15~04:20</b> 택시로<br>귀가: Kartal 23:45</td><td data-l="편도">180 TL<br>+ 시내 약 128 TL</td><td data-l="팁">가장 일찍, 가장 싸게. Sabiha Gökçen 공항도 이 길. <b>현금 불가</b> — Kocaelikart·비접촉 신용카드.</td><td data-l="지도"><div class="act"><button type="button" class="mbtn" data-show="b200">지도에서 보기</button><a class="gbtn" href="https://www.google.com/maps/dir/?api=1&amp;destination=%C4%B0zmit%20Otogar%C4%B1%20Kocaeli&amp;travelmode=driving" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 22s7-6.2 7-12a7 7 0 1 0-14 0c0 5.8 7 12 7 12z" fill="currentColor"/><circle cx="12" cy="10" r="2.6" fill="#fff"/></svg>Otogar</a></div></td></tr>
+<tr data-r="yht" style="--c:#e11d2e"><td data-l="노선"><span class="swd"></span><span class="rname">빨간선</span><br><span class="sm mut">고속열차 YHT + Marmaray</span></td><td data-l="경로"><b>İzmit Garı</b> → YHT → <b>Söğütlüçeşme</b> → 같은 역 Marmaray → <b>Sirkeci</b></td><td data-l="시간"><b>약 2시간 40분</b><br><span class="sm mut">택시로 가면 2시간 10분</span></td><td data-l="나서는 시각·막차"><b>08:15~08:25</b> 트램으로<br>귀가: Söğütlüçeşme 22:47</td><td data-l="편도">240 TL<br>+ 37,40 TL</td><td data-l="팁">가장 편합니다. 첫차 09:27이라 도착 11:00. 주말 매진이 잦으니 2~3일 전 여권번호로 예매.</td><td data-l="지도"><div class="act"><button type="button" class="mbtn" data-show="yht">지도에서 보기</button><a class="gbtn" href="https://www.google.com/maps/dir/?api=1&amp;destination=%C4%B0zmit%20Gar%C4%B1&amp;travelmode=driving" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 22s7-6.2 7-12a7 7 0 1 0-14 0c0 5.8 7 12 7 12z" fill="currentColor"/><circle cx="12" cy="10" r="2.6" fill="#fff"/></svg>İzmit Garı</a></div></td></tr>
+<tr data-r="car" style="--c:#d48a00"><td data-l="노선"><span class="swd"></span><span class="rname">노란선</span><br><span class="sm mut">렌터카 · 대절 셔틀</span></td><td data-l="경로">숙소 문 앞 → <b>O-4(TEM)</b> 또는 D-100 → 대교·<b>Avrasya Tüneli</b> → <b>Sirkeci</b></td><td data-l="시간"><b>1시간 15분~2시간</b><br><span class="sm mut">정체에 따라 편차 큼</span></td><td data-l="나서는 시각·막차"><b>07:15</b> 문 앞<br>귀가: 시간 제약 없음</td><td data-l="편도">유류비·통행료(HGS)<br>·주차 별도</td><td data-l="팁">출장자·단체, 짐 많은 이동. 07:30~09:30·17:30~20:00과 주말 오후 대교 정체.</td><td data-l="지도"><div class="act"><button type="button" class="mbtn" data-show="car">지도에서 보기</button><a class="gbtn" href="https://www.google.com/maps/dir/?api=1&amp;destination=Sirkeci%20%C4%B0stanbul&amp;travelmode=driving" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 22s7-6.2 7-12a7 7 0 1 0-14 0c0 5.8 7 12 7 12z" fill="currentColor"/><circle cx="12" cy="10" r="2.6" fill="#fff"/></svg>운전 경로</a></div></td></tr>
+<tr data-r="ada" style="--c:#7c3aed"><td data-l="노선"><span class="swd"></span><span class="rname">보라선</span><br><span class="sm mut">완행열차 Ada Ekspresi + Marmaray</span></td><td data-l="경로"><b>İzmit Garı</b> → Ada Ekspresi → <b>Gebze</b> → 같은 역 Marmaray → <b>Sirkeci</b></td><td data-l="시간"><b>약 2시간 35분</b><br><span class="sm mut">09:00쯤 도착</span></td><td data-l="나서는 시각·막차"><b>06:25</b> 택시로<br>귀가: 저녁 시간대 종료</td><td data-l="편도">145 TL<br>+ Marmaray 거리 요금</td><td data-l="팁">YHT 표가 다 팔렸을 때 철도 대안. 하루 6편뿐이라 TCDD 앱에서 그날 시각 확인.</td><td data-l="지도"><div class="act"><button type="button" class="mbtn" data-show="ada">지도에서 보기</button><a class="gbtn" href="https://www.google.com/maps/dir/?api=1&amp;destination=%C4%B0zmit%20Gar%C4%B1&amp;travelmode=driving" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 22s7-6.2 7-12a7 7 0 1 0-14 0c0 5.8 7 12 7 12z" fill="currentColor"/><circle cx="12" cy="10" r="2.6" fill="#fff"/></svg>İzmit Garı</a></div></td></tr>
+  </tbody>
+ </table></div>
+ <p class="sm mut" style="margin:8px 0 0">“지도에서 보기”를 누르면 맨 위 지도에 그 길만 표시되고, 파란 버튼은 구글 지도 길찾기를 엽니다.</p>
+ <h3 style="margin-top:24px">목적지별 추천 길</h3>
+ <div class="destg">
+  <div class="card pan"><h4>A 구시가지 (Sultanahmet·Sirkeci)</h4><ul>
+   <li><span class="swd" style="--c:#0e9f6e"></span><span><b>아침</b> 초록선 — Harem에서 배 20분이면 Sirkeci</span></li>
+   <li><span class="swd" style="--c:#7c3aed"></span><span><b>아침</b> 보라선 — Gebze에서 Marmaray 그대로 Sirkeci</span></li>
+   <li><span class="swd" style="--c:#e11d2e"></span><span><b>낮</b> 빨간선 — Söğütlüçeşme <b>같은 역</b> Marmaray → Sirkeci 8분</span></li>
+  </ul><p class="no">Metrobüs는 구시가지로 가지 않습니다.</p><a class="gbtn ghost" href="https://www.google.com/maps/dir/?api=1&amp;origin=S%C3%B6%C4%9F%C3%BCtl%C3%BC%C3%A7e%C5%9Fme%20YHT%20Gar%C4%B1&amp;destination=Sultanahmet%20Meydan%C4%B1&amp;travelmode=transit" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 22s7-6.2 7-12a7 7 0 1 0-14 0c0 5.8 7 12 7 12z" fill="currentColor"/><circle cx="12" cy="10" r="2.6" fill="#fff"/></svg>Söğütlüçeşme → Sultanahmet</a></div>
+  <div class="card pan"><h4>B 신시가지 (Taksim·Galata)</h4><ul>
+   <li><span class="swd" style="--c:#e11d2e"></span><span>YHT → Marmaray → <b>Yenikapı에서 M2</b> → Taksim (약 30분)</span></li>
+   <li><span class="swd" style="--c:#0e9f6e"></span><span>배로 왔다면 Sirkeci → T1 Kabataş → <b>F1 푸니쿨라 3분</b> → Taksim</span></li>
+  </ul><a class="gbtn ghost" href="https://www.google.com/maps/dir/?api=1&amp;origin=Sirkeci%20Marmaray%20%C4%B0stasyonu&amp;destination=Taksim%20Meydan%C4%B1&amp;travelmode=transit" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 22s7-6.2 7-12a7 7 0 1 0-14 0c0 5.8 7 12 7 12z" fill="currentColor"/><circle cx="12" cy="10" r="2.6" fill="#fff"/></svg>Sirkeci → Taksim</a></div>
+  <div class="card pan"><h4>✈ Sabiha Gökçen 공항 (SAW)</h4><ul>
+   <li><span class="swd" style="--c:#1d5fd1"></span><span>200번 → 종점 <b>Kartal</b> → M4 공항 방면 7정거장 (약 12분)</span></li>
+   <li><span class="swd" style="--c:#d48a00"></span><span>짐이 많으면 차량(택시·렌터카)</span></li>
+  </ul><p class="no">Havabus로 갈아탈 필요가 없습니다.</p><a class="gbtn ghost" href="https://www.google.com/maps/dir/?api=1&amp;origin=Kartal%20Metro%20%C4%B0stasyonu%20M4&amp;destination=Sabiha%20G%C3%B6k%C3%A7en%20Havaliman%C4%B1&amp;travelmode=transit" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 22s7-6.2 7-12a7 7 0 1 0-14 0c0 5.8 7 12 7 12z" fill="currentColor"/><circle cx="12" cy="10" r="2.6" fill="#fff"/></svg>Kartal → SAW</a></div>
+  <div class="card pan"><h4>✈ İstanbul 공항 (IST)</h4><ul>
+   <li><span class="swd" style="--c:#9aa7b8"></span><span>İzmit Otogarı → <b>공항 직행 시외버스</b> (약 700 TL, 1시간 45분~2시간 45분)</span></li>
+   <li><span class="swd" style="--c:#7c3aed"></span><span>열차 → Marmaray <b>Halkalı</b> → <b>M11</b> (2026년 6월 개통)</span></li>
+   <li><span class="swd" style="--c:#d48a00"></span><span>차량(택시·렌터카)</span></li>
+  </ul><a class="gbtn ghost" href="https://www.google.com/maps/dir/?api=1&amp;origin=Halkal%C4%B1%20Marmaray&amp;destination=%C4%B0stanbul%20Havaliman%C4%B1&amp;travelmode=transit" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 22s7-6.2 7-12a7 7 0 1 0-14 0c0 5.8 7 12 7 12z" fill="currentColor"/><circle cx="12" cy="10" r="2.6" fill="#fff"/></svg>Halkalı → IST</a></div>
+ </div>
+ <h3 style="margin-top:30px">다섯 노선 자세히</h3>
+
+
+ <!-- 핵심 3대 노선 카드 -->
+ <div class="grid3">
+  <div class="card pick bd-green">
+   <span class="line-pill line-green"><i class="dot"></i>초록선 · 시외버스 + Harem 배 (추천)</span>
+   <h3>Efe Tur·Asya Tur 버스 + 배</h3>
+   <p class="path1 g"><b>이레네 게스트하우스 → Efe Tur 시내 영업소 → 무료 셔틀버스 → Efetur Yenidoğan → 버스(Efe Tur·Asya Tur) → Harem → İDO 배 20분 → Sirkeci</b></p>
+   <div class="big">06:15 <small>숙소에서 나서는 시각 · 택시로 (약 15분)</small></div>
+   <table class="tblkv">
+    <tbody>
+     <tr><th scope="row">버스 타는 시각</th><td>07:00 <b>Efetur Yenidoğan</b> <span class="sm mut">(영업소에 06:40까지 → 무료 셔틀버스)</span></td></tr>
+     <tr><th scope="row">숙소 → Sirkeci 총 시간</th><td>약 <b>2시간 45분</b> — 09:00 도착</td></tr>
+     <tr><th scope="row">편도 비용</th><td>버스 100~250 TL + 배 54,33 TL</td></tr>
+     <tr><th scope="row">돌아올 때 막차</th><td>Harem 20:30(Asya Tur) · 22:00(Efe Tur)</td></tr>
+    </tbody>
+   </table>
+   <p class="sm mut note"><b>왜 택시인가요?</b> 07:00 버스를 타려면 <b>06:40까지 Efe Tur 시내 영업소</b>(Şahabettin Bilgisu Cd. No:108)에 닿아야 합니다. 그런데 트램 첫차가 숙소 앞 Kocaelispor 정류장에서 <b>06:05</b>에 출발해 Fevziye 정류장에 <b>06:41</b>에 도착합니다. 1분 늦어서 셔틀버스를 놓칩니다. 그래서 07:00 버스는 <b>택시로만</b> 탈 수 있습니다(숙소 <b>06:15~06:20</b> 출발, 영업소까지 약 15분).<br><b>트램으로 가려면 08:00 버스</b>를 타세요. 숙소 <b>06:45</b> 출발 → Kocaelispor <b>06:53</b> 트램(일요일은 06:45) → Fevziye 07:29 → 영업소 07:30 → 셔틀 07:42 → <b>08:00 버스</b> → Sirkeci 10:00 도착.<br>영업소는 <b>Fevziye 트램 정류장에서 걸어서 1분</b>이고, 영업소에서 버스 타는 곳 Efetur Yenidoğan까지는 셔틀로 15~25분 걸립니다.</p>
+   <p class="sm mut note" style="margin-top:6px">📍 <a href="https://maps.app.goo.gl/NDZSHwDCVAhvokFWA" target="_blank" rel="noopener"><b>실제 버스 탑승지 — Efetur Yenidoğan</b></a> · 📍 <a href="https://maps.app.goo.gl/7pcge3LCTxmLVRte6" target="_blank" rel="noopener">무료 셔틀버스 타는 곳 — Efe Tur Kuruçeşme (출발 20분 전)</a> · 📍 <a href="https://maps.app.goo.gl/d14QY98jtmEBVtzJA" target="_blank" rel="noopener">근처 트램 정류장 — Fevziye</a><br><b>Efe Tur와 Asya Tur 두 회사 모두 같은 타는 곳·무료 셔틀버스·트램 정류장</b>을 씁니다.</p>
+  </div>
+
+  <div class="card bd-blue">
+   <span class="line-pill line-blue"><i class="dot"></i>파란선 · 광역버스 200번 + 지하철</span>
+   <h3>200번 시내버스 + M4·Marmaray</h3>
+   <p class="path1 b"><b>이레네 게스트하우스 → Otogar → 200번 → Kartal → M4 → Ayrılık Çeşmesi → Marmaray → Sirkeci</b></p>
+   <div class="big">04:15~04:20 <small>숙소에서 나서는 시각 · 택시로 (약 15분)</small></div>
+   <table class="tblkv">
+    <tbody>
+     <tr><th scope="row">버스 타는 시각</th><td>04:40 İzmit Otogar (첫차)</td></tr>
+     <tr><th scope="row">숙소 → Sirkeci 총 시간</th><td>약 3시간 30분 — 07:45~08:00 도착</td></tr>
+     <tr><th scope="row">편도 비용</th><td>200번 180 TL + 시내 약 128 TL</td></tr>
+     <tr><th scope="row">돌아올 때 막차</th><td>Kartal 23:45</td></tr>
+    </tbody>
+   </table>
+   <p class="sm mut note">버스 안에서 현금을 받지 않습니다. <b>Kocaelikart</b>나 <b>비접촉 신용카드</b>로만 탑니다. 04:40 첫차는 트램이 아직 안 다녀서 <b>택시로 약 15분</b>입니다(트램 첫차 06:05). 낮에 Otogar로 갈 때는 걸어서 6분 + 트램 14분 = <b>약 25분</b>입니다.</p>
+  </div>
+
+  <div class="card bd-red">
+   <span class="line-pill line-red"><i class="dot"></i>빨간선 · 고속열차 YHT + Marmaray</span>
+   <h3>고속열차 YHT + Marmaray</h3>
+   <p class="path1 r"><b>이레네 게스트하우스 → İzmit Gar → YHT → Söğütlüçeşme → Marmaray → Sirkeci</b></p>
+   <div class="big">08:15~08:25 <small>숙소에서 나서는 시각 · 트램으로 (택시면 08:50)</small></div>
+   <table class="tblkv">
+    <tbody>
+     <tr><th scope="row">열차 타는 시각</th><td>09:27 İzmit Gar (첫차)</td></tr>
+     <tr><th scope="row">숙소 → Sirkeci 총 시간</th><td>약 2시간 40분 <span class="sm mut">(트램으로) · 택시면 2시간 10분</span> — 11:00 도착</td></tr>
+     <tr><th scope="row">편도 비용</th><td>YHT 240 TL + Marmaray 37,40 TL</td></tr>
+     <tr><th scope="row">돌아올 때 막차</th><td>Söğütlüçeşme 22:47 (Ankara Ekspresi)</td></tr>
+    </tbody>
+   </table>
+   <p class="sm mut note">가장 편하지만 주말에는 표가 빨리 팝니다. <b>2~3일 전에 여권번호로 미리 예매</b>하세요(탈 때 여권도 보여 줘야 합니다). 숙소에서 İzmit Gar까지는 걸어서 6분 + 트램 38분 + 기다리는 시간으로 <b>약 1시간</b>이 걸리므로, 열차 1시간 전(08:15~08:25)에 나서야 합니다.</p>
+  </div>
+ </div>
+
+ <!-- 보조 2개 노선 카드 (노란선 & 보라선) -->
+ <div class="grid2" style="margin-top:14px">
+  <div class="card bd-yellow">
+   <span class="line-pill line-yellow"><i class="dot"></i>노란선 · 차량 이동 (렌터카 · 대절 셔틀)</span>
+   <h3>O-4 고속도로(TEM) / D-100 국도 이용</h3>
+   <p class="path1 y"><b>이레네 게스트하우스 → O-4 고속도로(또는 D-100) → Boğaz köprüsü·tüneli → Sirkeci</b></p>
+   <div class="big">07:15 <small>숙소 문 앞에서 출발 (09:00 도착 기준)</small></div>
+   <table class="tblkv">
+    <tbody>
+     <tr><th scope="row">가는 길</th><td>İzmit → O-4 고속도로(유료) 또는 D-100 국도 → <b>İstanbul Boğazı 횡단</b> (7월 15일 순교자 대교 / FSM 대교 / 유라시아 터널)</td></tr>
+     <tr><th scope="row">소요 시간</th><td>약 1시간 15분 ~ 2시간 (교통 상황에 따라 편차 큼)</td></tr>
+     <tr><th scope="row">이럴 때 좋아요</th><td>출장자 단체 투어, 짐이 많거나 도어투도어 이동이 필요한 경우</td></tr>
+     <tr><th scope="row">조심하세요</th><td>출퇴근 시간대(07:30 ~ 09:30, 17:30 ~ 20:00) 및 주말 오후 대교 진입 정체 극심, HGS 통행료·주차난 발생</td></tr>
+    </tbody>
+   </table>
+  </div>
+
+  <div class="card bd-purple">
+   <span class="line-pill line-purple"><i class="dot"></i>보라선 · 완행열차 Ada Ekspresi</span>
+   <h3>Ada Ekspresi + Gebze에서 갈아타기</h3>
+   <p class="path1 p"><b>이레네 게스트하우스 → İzmit Gar → Ada Ekspresi → Gebze → Marmaray → Sirkeci</b></p>
+   <div class="big">06:25 <small>숙소에서 나서는 시각 · 택시로 기차역까지 (약 15분)</small></div>
+   <table class="tblkv">
+    <tbody>
+     <tr><th scope="row">열차 타는 시각</th><td>06:56 İzmit Gar (첫차)</td></tr>
+     <tr><th scope="row">가는 길</th><td>İzmit Gar → <b>Gebze</b>에서 내려 → 같은 역에서 <b>Marmaray(B1)</b>로 갈아타기 → Sirkeci</td></tr>
+     <tr><th scope="row">숙소 → Sirkeci 총 시간</th><td>약 <b>2시간 35분</b> — 09:00쯤 도착(갈아타며 기다린 시간 포함)</td></tr>
+     <tr><th scope="row">이런 때 쓰세요</th><td>주말에 <b>🔴 빨간선(YHT) 표가 다 팔렸을 때</b> 쓸 수 있는 철도 대안</td></tr>
+     <tr><th scope="row">조심하세요</th><td>Adapazarı–Gebze 구간은 하루 6번만 다닙니다. 타기 전에 TCDD 앱에서 그날 시각을 확인하세요.</td></tr>
+    </tbody>
+   </table>
+   <p class="sm mut note" style="margin-top:8px">트램 첫차(06:05)를 타면 <b>İzmit Gar에 06:43</b>에 닿아 여유가 13분뿐입니다. 표를 사거나 화장실에 들르면 놓치고, 다음 열차는 <b>10:41</b>이라 하루가 거의 날아갑니다. 그래서 <b>택시를 권합니다</b>.</p>
+  </div>
+ </div>
+
+ <div class="alert"><b>꼭 기억하세요 — 🟢 초록선 버스는 İzmit Otogar에서 타지 않습니다.</b><br>
+  · 버스를 타는 곳은 <b>Efetur Yenidoğan</b>(Yenidoğan, 41100 İzmit)입니다.<br>
+  · 예약 화면이나 표에 <b>“Kuruçeşme”</b>로 나와도 실제 버스 타는 곳은 <b>Efetur Yenidoğan</b>입니다.<br>
+  · 버스 출발 <b>20분 전</b>까지 <b>Efe Tur 시내 영업소 (무료 셔틀 타는 곳)</b>(<b>Fevziye</b> 트램 정류장에서 걸어서 1분)에 가면 <b>무료 셔틀버스</b>가 버스 타는 곳까지 데려다 줍니다. Efe Tur·Asya Tur 두 회사 모두 같은 곳을 씁니다.<br>
+  · 지도 링크: <a href="https://maps.app.goo.gl/NDZSHwDCVAhvokFWA" target="_blank" rel="noopener">버스 타는 곳(Efetur Yenidoğan)</a> · <a href="https://maps.app.goo.gl/7pcge3LCTxmLVRte6" target="_blank" rel="noopener">셔틀버스 타는 곳(Efe Tur 시내 영업소)</a> · <a href="https://maps.app.goo.gl/d14QY98jtmEBVtzJA" target="_blank" rel="noopener">Fevziye 트램 정류장</a></div>
+
+ <h3 style="margin-top:26px"><span class="line-pill line-green" style="vertical-align:middle;margin-right:6px"><i class="dot"></i>초록선</span> Efe Tur·Asya Tur 버스 출발 시각 (İzmit → Harem · 실제 타는 곳 Efetur Yenidoğan)</h3>
+ <div class="tblwrap scroll"><table class="stack tblbus">
+  <thead><tr><th>회사</th><th>İzmit 출발</th><th>소요·요금</th><th>예약·문의</th></tr></thead>
+  <tbody>
+   <tr>
+    <td data-l="회사"><b>Efe Tur</b><br><span class="sm mut">9편(Harem행) · 2+2 좌석</span></td>
+    <td data-l="출발"><div class="times"><span>07:00</span><span>08:00</span><span>09:00</span><span>10:00</span><span>12:00</span><span>14:00</span><span>16:00</span><span>18:30</span><span class="last">20:00</span></div></td>
+    <td data-l="소요·요금">약 1시간<br>약 200 TL <span class="sm mut">(10:00 편 140 TL인 날도)</span></td>
+    <td data-l="예약"><span class="sm"><a href="https://www.efetur.com.tr" target="_blank" rel="noopener">efetur.com.tr</a> · <a href="https://www.obilet.com" target="_blank" rel="noopener">obilet</a></span></td>
+   </tr>
+   <tr>
+    <td data-l="회사"><b>Asya Tur</b><br><span class="sm mut">9편 · 2+1 좌석</span></td>
+    <td data-l="출발"><div class="times"><span>08:00</span><span>09:00</span><span>10:00</span><span>11:00</span><span>12:05</span><span>14:00</span><span>15:00</span><span>16:00</span><span class="last">18:30</span></div></td>
+    <td data-l="소요·요금">약 1시간 15분<br>약 100 TL</td>
+    <td data-l="예약"><span class="sm"><a href="https://www.asyatur.com.tr" target="_blank" rel="noopener">asyatur.com.tr</a> · <a href="https://www.obilet.com" target="_blank" rel="noopener">obilet</a></span></td>
+   </tr>
+  </tbody>
+ </table></div>
+ <p class="sm mut">버스 시각은 회사와 날짜에 따라 조금씩 다릅니다. 평일에는 Efe Tur 06:00 편이 있는 날도 있습니다. <b>예약 화면에 뜬 시각이 가장 정확합니다.</b></p>
+
+ <h3 style="margin-top:26px"><span class="line-pill line-green" style="vertical-align:middle;margin-right:6px"><i class="dot"></i>예매</span> obilet으로 예매하기 — 영어 화면 그대로 3단계 <span class="sm mut">(화면은 ‘귀가편 İstanbul Harem → İzmit’ 예시)</span></h3>
+ <p class="sm mut" style="margin-top:-2px">터키어 없이 예약하는 가장 쉬운 길입니다. 아래 세 화면은 <b>귀가편 — İstanbul Harem → İzmit</b>을 예매한 실제 앱 캡처입니다. <b>갈 때(İzmit → Harem)는 방향이 반대</b>이므로 ①에서 <b>⇅</b>를 눌러 <b>FROM: Izmit · TO: Istanbul Anatolia</b>로 맞바꾸고, ②③ FILTER의 <b>By Station</b>에서 <b>From에는 İzmit 쪽 정류장</b>, <b>To에는 Harem Otogarı (Bus Station)</b>을 체크하세요.</p>
+ <div class="obilet">
+  <figure>
+   <div class="shot"><img src="images/obilet-1-search.jpg" loading="lazy" decoding="async" width="720" height="1082" alt="obilet 영어 화면: 오른쪽 위 미국 국기, 화면 아래 EN · TRY, FROM Istanbul Anatolia, TO Izmit, Tomorrow, SEARCH 버튼"></div>
+   <figcaption><span class="stepn">1</span><b>영어로 바꾸고 방향 확인.</b> 오른쪽 위 <b>🇺🇸 국기</b>, 화면 아래 <b>EN · TRY</b>가 영어·리라 설정입니다. <b>Bus</b> 탭에서 날짜를 고르고 <b>SEARCH</b>. 이 캡처는 <b>귀가편(FROM Istanbul Anatolia → TO Izmit)</b>입니다. <b>갈 때는 가운데 ⇅를 눌러 FROM에 Izmit, TO에 Istanbul Anatolia</b>가 되게 맞바꾸세요.</figcaption>
+  </figure>
+  <figure>
+   <div class="shot"><img src="images/obilet-2-harem.jpg" loading="lazy" decoding="async" width="720" height="1082" alt="obilet FILTER 화면: By Station 탭, From 선택, 목록에서 Harem Otogarı (Bus Station)만 켜져 있고 Dudullu·Ataşehir 항목은 꺼져 있음"></div>
+   <figcaption><span class="stepn">2</span><b>정류장으로 좁히기 — 귀가편은 From = Harem.</b> <b>FILTER</b> → <b>By Station</b>에서 이 캡처(귀가편)는 <b>From</b> 탭의 <b>Harem Otogarı (Bus Station)</b>만 켜고 <b>Dudullu·Ataşehir</b>는 모두 끕니다. <b>갈 때는 반대로 To 탭에서 Harem Otogarı (Bus Station)만</b> 켜세요. 위에 “Only Harem Otogarı (Bus Station) trips are shown”이 뜨면 맞습니다.</figcaption>
+  </figure>
+  <figure>
+   <div class="shot"><img src="images/obilet-3-izmit.jpg" loading="lazy" decoding="async" width="720" height="1082" alt="obilet FILTER 화면: By Station 탭, To 선택, İzmit Otogarı, Kocaeli Otogarı, Yenidoğan (İzmit) 세 항목이 켜져 있음"></div>
+   <figcaption><span class="stepn">3</span><b>İzmit 쪽 정류장 — 귀가편은 To, 갈 때는 From.</b> <b>İzmit Otogarı (Bus Station)</b> · <b>Kocaeli Otogarı (Bus Station)</b> · <b>Yenidoğan (İzmit) Otobüs Kalkış-Varış Noktası</b> 세 개만 켭니다. 귀가편은 <b>To</b> 탭, <b>갈 때는 From</b> 탭에서 켜세요. 초록선 실제 타는 곳 <b>Efetur Yenidoğan</b>이 이 Yenidoğan 정류장입니다.</figcaption>
+  </figure>
+ </div>
+ <p class="sm mut">목록에서 회사·출발 시각·요금을 보고 좌석을 고르면 됩니다. 결제는 카드로 하고, 예매한 표는 앱 <b>My Travels</b>에 남습니다 — 탑승할 때 화면을 보여 주세요. <b>갈 때는 FROM이 Izmit</b>인지, 표의 타는 곳이 <b>Kuruçeşme</b>(영업소 기준 표기)로 찍혔는지 확인하세요. 실제 타는 곳은 <b>Efetur Yenidoğan</b>입니다.</p>
+
+ <details>
+  <summary>두 회사 한눈 비교 · Harem 출발(귀가) 시각</summary>
+  <div class="tblwrap scroll"><table class="stack">
+   <thead><tr><th>항목</th><th>Asya Tur</th><th>Efe Tur</th></tr></thead>
+   <tbody>
+    <tr><td data-l="항목">구간</td><td data-l="Asya Tur">İzmit → Harem Otogarı<br><span class="sm mut">타는 곳 Efetur Yenidoğan</span></td><td data-l="Efe Tur">İzmit → Harem Otogarı<br><span class="sm mut">타는 곳 Efetur Yenidoğan</span></td></tr>
+    <tr><td data-l="항목">중간 정차</td><td data-l="Asya Tur">없음 (고속도로 직행)</td><td data-l="Efe Tur">없음</td></tr>
+    <tr><td data-l="항목">하루 편수</td><td data-l="Asya Tur">9편</td><td data-l="Efe Tur">9편(Harem행) · 1편은 Dudullu행</td></tr>
+    <tr><td data-l="항목">Harem 출발 (귀가)</td><td data-l="Asya Tur">10:00 · 11:00 · 12:00 · 14:00 · 16:00 · 17:00 · 18:00 · 19:00 · <b>20:30(막차)</b></td><td data-l="Efe Tur">08:00 · 09:00 · 10:00 · 12:00 · 13:45 · 14:00 · 16:00 · 18:00 · 19:00 · 20:30 · <b>22:00(막차)</b></td></tr>
+    <tr><td data-l="항목">시내 셔틀버스</td><td data-l="Asya Tur">있음</td><td data-l="Efe Tur">있음 (무료 셔틀버스)</td></tr>
+    <tr><td data-l="항목">좌석</td><td data-l="Asya Tur">2+1</td><td data-l="Efe Tur">2+2 (첫·막차 2+1)</td></tr>
+   </tbody>
+  </table></div>
+  <p class="sm mut">Harem 대신 Dudullu·Esenler로 가는 편은 450~500 TL이고 시내까지 40분 더 걸립니다. 표에는 반드시 <b>“Harem”</b>이 찍혀야 합니다.</p>
+ </details>
+
+ <details>
+  <summary>예매 방법 3가지 (앱·사이트·영업소)</summary>
+  <div class="tblwrap scroll"><table class="stack">
+   <thead><tr><th>방법</th><th>어떻게</th></tr></thead>
+   <tbody>
+    <tr><td data-l="방법"><b>obilet 앱·웹 (가장 쉬움)</b></td><td data-l="어떻게"><a href="https://www.obilet.com" target="_blank" rel="noopener">obilet.com</a> — Efe Tur·Asya Tur 시각·요금을 한 화면에서. <b>영어 화면(EN)</b>이 있어 터키어 없이 예매됩니다. 아래 <b>‘obilet으로 예매하기 3단계’</b> 참고.</td></tr>
+    <tr><td data-l="방법"><b>회사 사이트·앱</b></td><td data-l="어떻게">Efe Tur <a href="https://www.efetur.com.tr" target="_blank" rel="noopener">efetur.com.tr</a> · Asya Tur <a href="https://www.asyatur.com.tr" target="_blank" rel="noopener">asyatur.com.tr</a> (구글플레이 <b>“Asya Tur”</b> 앱)</td></tr>
+    <tr><td data-l="방법"><b>Efe Tur 시내 영업소(Kuruçeşme) 창구</b></td><td data-l="어떻게">Efe Tur 시내 영업소(Şahabettin Bilgisu Cd. No:108)에서 직접 발권. Otogar 매표소에서도 살 수 있지만 <b>타는 곳은 Efetur Yenidoğan</b>입니다. 터키어가 어려우면 이 안내서의 <b>‘터키어 한 줄’</b> 화면을 보여 주세요. <b>Asya Tur도 같은 타는 곳·무료 셔틀버스</b>입니다.</td></tr>
+   </tbody>
+  </table></div>
+  <p class="sm mut">예약 화면에서 İzmit 타는 곳이 <b>“Kuruçeşme”</b>로 보여도 실제 타는 곳은 <b>Efetur Yenidoğan</b>입니다. 영업소에서 무료 셔틀버스를 타려면 <b>“Servis nereden kalkıyor? Kaçta?”</b>(셔틀버스 어디서, 몇 시에?)라고 물으세요. <b>Efe Tur·Asya Tur 두 회사 모두 같은 타는 곳·무료 셔틀버스</b>입니다.</p>
+  <div class="tblwrap scroll" style="margin-top:10px"><table class="stack">
+   <thead><tr><th>회사</th><th>지점</th><th>주소</th></tr></thead>
+   <tbody>
+    <tr><td data-l="회사"><b>Efe Tur</b><br><span class="sm mut">· Asya Tur 공통</span></td><td data-l="지점"><b>무료 셔틀버스 타는 곳</b><br>Efe Tur Kuruçeşme (Halkevi)</td><td data-l="주소">Ömerağa, Şahabettin Bilgisu Cd. No:108 · <a href="https://maps.app.goo.gl/7pcge3LCTxmLVRte6" target="_blank" rel="noopener">지도</a></td></tr>
+    <tr><td data-l="회사"><b>Efe Tur</b><br><span class="sm mut">· Asya Tur 공통</span></td><td data-l="지점"><b>실제 버스 타는 곳</b><br>Efetur Yenidoğan</td><td data-l="주소">Yenidoğan, 41100 İzmit · <a href="https://maps.app.goo.gl/NDZSHwDCVAhvokFWA" target="_blank" rel="noopener">지도</a></td></tr>
+    <tr><td data-l="회사">Efe Tur</td><td data-l="지점">İzmit Otogar</td><td data-l="주소">Otogar No:29-30</td></tr>
+    <tr><td data-l="회사">Efe Tur</td><td data-l="지점">Çetin Emeç (D-100)</td><td data-l="주소">D-100 üzeri, Yenidoğan</td></tr>
+    <tr><td data-l="회사">Efe Tur</td><td data-l="지점">Kantar · Yahya Kaptan · 60 Evler</td><td data-l="주소">D-100 üzeri</td></tr>
+    <tr><td data-l="회사"><b>Asya Tur</b></td><td data-l="지점"><b>İzmit Halkevi</b></td><td data-l="주소">시내 (Halkevi)</td></tr>
+    <tr><td data-l="회사">Asya Tur</td><td data-l="지점">İzmit Otogar 1 / 2</td><td data-l="주소">Otogar</td></tr>
+    <tr><td data-l="회사">Asya Tur</td><td data-l="지점">Yenidoğan</td><td data-l="주소">D-100 üzeri</td></tr>
+    <tr><td data-l="회사">Asya Tur</td><td data-l="지점"><b>Harem</b> (도착지)</td><td data-l="주소">Harem Otogarı</td></tr>
+    <tr><td data-l="회사">Efe Tur</td><td data-l="지점"><b>Harem</b> (도착지)</td><td data-l="주소">Harem Otogarı</td></tr>
+   </tbody>
+  </table></div>
+ </details>
+
+ <div class="card" style="margin-top:14px">
+  <h3>🚌 초록선 버스를 타는 방법 — 한 가지만 기억하세요</h3>
+  <p style="margin:8px 0">버스 출발 <b>20분 전</b>까지 <b>Efe Tur 시내 영업소(Kuruçeşme)</b>(<b>Fevziye</b> 트램 정류장에서 걸어서 1분)에 가면 <b>무료 셔틀버스</b>가 실제 버스 타는 곳 <b>Efetur Yenidoğan</b>까지 데려다 줍니다. 영업소에서 표를 사고 직원에게 <b>“Servis?”</b>(셔틀버스요?)라고 하면 됩니다.</p>
+  <p style="margin:8px 0">영업소를 거치지 않고 <b>택시로 Efetur Yenidoğan까지 바로</b> 가서 버스를 타도 됩니다(숙소에서 12~15분). 셔틀버스를 기다리는 시간이 없어 아침에는 이쪽이 더 빠릅니다. 택시 기사에게 <a href="https://maps.app.goo.gl/NDZSHwDCVAhvokFWA" target="_blank" rel="noopener">버스 타는 곳 지도</a>를 보여 주세요.</p>
+  <p class="sm mut" style="margin:0"><b>Efe Tur와 Asya Tur 두 회사 모두 같은 셔틀버스와 같은 버스 타는 곳</b>을 씁니다.</p>
+ </div>
+
+ <details>
+  <summary>탑승 절차 6단계 · 실수 포인트 4가지</summary>
+  <div class="body">
+   <ol>
+    <li><b>하루 전까지 예약</b> (obilet 앱·웹 또는 회사 사이트). 타는 곳은 <b>Efetur Yenidoğan</b>(앱에는 Kuruçeşme로 보일 수 있음).</li>
+    <li>출발 <b>1시간 전</b>에 예매 앱(obilet)에서 <b>버스 시각과 타는 곳</b>을 한 번 더 확인합니다.</li>
+    <li>출발 <b>20분 전</b>까지 <b>Efe Tur 시내 영업소(Kuruçeşme)</b> 도착(Fevziye 트램 정류장에서 걸어서 1분) → 표 수령(모바일 표면 생략).</li>
+    <li><b>무료 셔틀버스</b> 탑승 → Efetur Yenidoğan 타는 곳까지 15~25분.</li>
+    <li>Efetur Yenidoğan에서 <b>버스</b> 탑승. 짐은 버스 옆 트렁크에.</li>
+    <li><b>Harem Otogarı</b> 도착(약 1시간~1시간 15분 뒤) → 건물 나와 <b>길만 건너 왼쪽 Harem 선착장</b>.</li>
+   </ol>
+   <ul>
+    <li>❌ <b>Otogar에서 기다리기</b> — Harem행 버스는 오지 않습니다. (표는 살 수 있지만 타는 곳은 Efetur Yenidoğan.)</li>
+    <li>❌ <b>셔틀버스 시간을 안 물어보고 5분 전에 도착</b> — 셔틀버스는 손님이 모이면 일찍 떠나기도 합니다.</li>
+    <li>❌ <b>Harem 대신 Dudullu·Esenler 표 사기</b> — 유럽쪽으로 가면 시내까지 40분 더. <b>“Harem”</b>이라고 또박또박.</li>
+    <li>✅ 표에 <b>“Harem”</b>, 타는 곳에 <b>“Kuruçeşme”</b>(=Efetur Yenidoğan 타는 곳)가 찍혔는지 확인.</li>
+   </ul>
+  </div>
+ </details>
+
+ <h3 style="margin-top:26px"><span class="line-pill line-green" style="vertical-align:middle;margin-right:6px"><i class="dot"></i>초록선 연계</span> Harem 도착 → Sirkeci 배 (구시가지 직행)</h3>
+ <div class="grid2">
+  <div class="card pan">
+   <ul style="margin:0;padding-left:1.1em">
+    <li>버스터미널 정문을 나와 <b>길만 건너면 Harem 선착장</b>.</li>
+    <li>İDO 카페리(Harem–Sirkeci)는 차와 사람 모두 탑니다. <b>약 20분</b>.</li>
+    <li>내리면 <b>T1 트램·Marmaray·Mısır Çarşısı</b>, Ayasofya 걸어서 10분.</li>
+    <li>고정 시간표 없이 15분 간격, 수시 출발.</li>
+   </ul>
+  </div>
+  <div class="card pan">
+   <table class="tblkv">
+    <tbody>
+     <tr><th scope="row">요금</th><td>İstanbulkart <b class="nw">54,33 TL</b> (갈아탈 때 41,43) · 종이 표 <span class="nw">110 TL</span></td></tr>
+     <tr><th scope="row">운항</th><td>평일·토 <span class="nw">06:00~21:00</span> · 일 <span class="nw">07:00~21:00</span></td></tr>
+     <tr><th scope="row">야간</th><td><b>없음.</b> “23:00까지”라는 안내도 있으나 공식은 21:00 종료 — 당일 부두에서 확인</td></tr>
+     <tr><th scope="row">21시 이후</th><td>Sirkeci → Marmaray 1정거장 → Üsküdar → <b>택시 5분</b> → Harem</td></tr>
+    </tbody>
+   </table>
+  </div>
+ </div>
+
+ <h3 style="margin-top:26px"><span class="line-pill line-blue" style="vertical-align:middle;margin-right:6px"><i class="dot"></i>파란선</span> 200번 버스 (Hat 200) — 가장 저렴, 아침에 강함</h3>
+ <div class="grid2">
+  <div class="card">
+   <table class="tblkv">
+    <tbody>
+     <tr><th scope="row">구간</th><td>İzmit Otogar → Derince → Körfez → Hereke → Dilovası → Gebze → Tuzla → Pendik → <b>Kartal 메트로</b></td></tr>
+     <tr><th scope="row">타는 곳</th><td>Otogar <b>1·2·3번 타는 자리</b></td></tr>
+     <tr><th scope="row">내리는 곳</th><td>Kartal 메트로 → <b>M4 지하철</b></td></tr>
+     <tr><th scope="row">요금</th><td><b class="nw">180 TL</b> · Kocaelikart 또는 비접촉 신용카드 (<b>현금 불가</b>)</td></tr>
+     <tr><th scope="row">걸리는 시간·몇 분마다</th><td>90~100분 · 20~45분마다</td></tr>
+    </tbody>
+   </table>
+  </div>
+  <div class="card">
+   <p class="sm mut" style="margin-top:0">첫차·막차</p>
+   <div class="tblwrap scroll"><table>
+    <thead><tr><th>방향</th><th>첫차</th><th>막차</th><th>심야</th></tr></thead>
+    <tbody>
+     <tr><td>Otogar → Kartal</td><td class="nw">04:40</td><td class="nw"><b>23:30</b></td><td class="sm">00:30·01:30·02:30·03:30</td></tr>
+     <tr><td>Kartal → Otogar</td><td class="nw">04:30</td><td class="nw"><b>23:45</b></td><td class="sm">00:30·01:30·02:30·03:30</td></tr>
+    </tbody>
+   </table></div>
+   <p class="sm mut" style="margin:10px 0 0">Kartal발 막차는 <b>23:45</b>. 그 뒤 심야차는 취소되는 날이 있어 <b>밤 11시 이전에 타기</b>를 원칙으로 하세요. Kocaelikart는 Otogar·시내 충전 부스에서 익명 카드로 구입, 앱 <i>KocaeliKart Cüzdan</i>·<i>e-komobil</i> QR 결제도 됩니다.</p>
+  </div>
+ </div>
+
+ <h3 style="margin-top:26px"><span class="line-pill line-red" style="vertical-align:middle;margin-right:6px"><i class="dot"></i>빨간선</span> 고속열차 YHT + Marmaray — 가장 편안</h3>
+ <p class="mut">İzmit Gar → Gebze → Pendik → Bostancı → <b>Söğütlüçeşme</b> → (일부) Halkalı. <b>여권번호로 예매하고 여권을 지참</b>해야 합니다(2026년 9월부터 전면 e-티켓).</p>
+ <div class="tblwrap scroll"><table class="stack">
+  <thead><tr><th>İzmit 출발</th><th>도착</th><th>열차</th><th class="num">요금</th></tr></thead>
+  <tbody>
+   <tr><td data-l="출발"><b>09:27 (첫차)</b></td><td data-l="도착">Söğütlüçeşme 10:51</td><td data-l="열차">YHT</td><td data-l="요금" class="num">240 TL</td></tr>
+   <tr><td data-l="출발">10:25</td><td data-l="도착">Söğütlüçeşme 12:01</td><td data-l="열차">YHT</td><td data-l="요금" class="num">240 TL</td></tr>
+   <tr><td data-l="출발">11:43</td><td data-l="도착">Söğütlüçeşme 13:16</td><td data-l="열차">YHT</td><td data-l="요금" class="num">240 TL</td></tr>
+   <tr><td data-l="출발">13:53</td><td data-l="도착">Söğütlüçeşme 15:21</td><td data-l="열차">YHT</td><td data-l="요금" class="num">240 TL</td></tr>
+   <tr><td data-l="출발">15:34</td><td data-l="도착">Söğütlüçeşme 17:06</td><td data-l="열차">YHT</td><td data-l="요금" class="num">240 TL</td></tr>
+   <tr><td data-l="출발">17:16</td><td data-l="도착">Söğütlüçeşme 18:42</td><td data-l="열차">YHT</td><td data-l="요금" class="num">240 TL</td></tr>
+   <tr><td data-l="출발">18:34</td><td data-l="도착">Söğütlüçeşme 20:01</td><td data-l="열차">YHT</td><td data-l="요금" class="num">240 TL</td></tr>
+   <tr><td data-l="출발">19:47</td><td data-l="도착">Halkalı 21:52</td><td data-l="열차">YHT</td><td data-l="요금" class="num">325 TL</td></tr>
+   <tr><td data-l="출발">21:33</td><td data-l="도착">Söğütlüçeşme 22:58</td><td data-l="열차">YHT</td><td data-l="요금" class="num">240 TL</td></tr>
+  </tbody>
+ </table></div>
+ <p class="sm mut" style="margin-top:10px">예매 <a href="https://ebilet.tcddtasimacilik.gov.tr" target="_blank" rel="noopener">ebilet.tcddtasimacilik.gov.tr</a> 또는 TCDD 앱. <b>주말은 만석이 잦으니 2~3일 전에.</b> Söğütlüçeşme 같은 역에서 <b>Marmaray</b>로 갈아타면 Sirkeci 8분·Yenikapı 12분입니다.</p>
+
+ <h3 style="margin-top:26px">다섯 가지 노선 한눈에 비교 (숙소 문에서 Sirkeci까지)</h3>
+ <div class="tblwrap scroll"><table class="stack">
+  <thead>
+   <tr>
+    <th>비교 항목</th>
+    <th><span class="line-pill line-green"><i class="dot"></i>초록선 (추천)</span><br><span class="sm">Efe Tur/Asya Tur + 배</span></th>
+    <th><span class="line-pill line-blue"><i class="dot"></i>파란선</span><br><span class="sm">200번 + M4·B1</span></th>
+    <th><span class="line-pill line-red"><i class="dot"></i>빨간선</span><br><span class="sm">YHT + Marmaray</span></th>
+    <th><span class="line-pill line-yellow"><i class="dot"></i>노란선</span><br><span class="sm">차량·렌터카·셔틀</span></th>
+    <th><span class="line-pill line-purple"><i class="dot"></i>보라선</span><br><span class="sm">Ada 완행열차</span></th>
+   </tr>
+  </thead>
+  <tbody>
+   <tr>
+    <td data-l="비교 항목"><b>나서는 시각</b><br><span class="sm mut">9시 Sirkeci 목표</span></td>
+    <td data-l="🟢 초록선"><b>06:15</b><br><span class="sm mut">택시로 (트램은 08:00 버스부터)</span></td>
+    <td data-l="🔵 파란선"><b>04:15~04:20</b><br><span class="sm mut">택시로</span></td>
+    <td data-l="🔴 빨간선"><b>08:15~08:25</b><br><span class="sm mut">트램으로 · 택시면 08:50</span></td>
+    <td data-l="🟡 노란선"><b>07:15</b> <span class="sm mut">(출근 시간이라 넉넉히)</span></td>
+    <td data-l="🟣 보라선"><b>06:25</b><br><span class="sm mut">택시로</span></td>
+   </tr>
+   <tr>
+    <td data-l="비교 항목"><b>숙소 → Sirkeci 총 시간</b></td>
+    <td data-l="🟢 초록선"><b>약 2시간 45분</b><br><span class="sm mut">08:00 버스면 약 3시간 15분</span></td>
+    <td data-l="🔵 파란선">약 3시간 30분</td>
+    <td data-l="🔴 빨간선"><b>약 2시간 40분</b><br><span class="sm mut">택시 2시간 10분</span></td>
+    <td data-l="🟡 노란선">약 1시간 15분 ~ 2시간</td>
+    <td data-l="🟣 보라선"><b>약 2시간 35분</b></td>
+   </tr>
+   <tr>
+    <td data-l="비교 항목"><b>편도 비용</b></td>
+    <td data-l="🟢 초록선">150~250 TL</td>
+    <td data-l="🔵 파란선">180 + 128 TL</td>
+    <td data-l="🔴 빨간선">240 + 37,40 TL</td>
+    <td data-l="🟡 노란선">유류비 + 통행료 + 주차</td>
+    <td data-l="🟣 보라선">145 TL + Marmaray 거리 요금</td>
+   </tr>
+   <tr>
+    <td data-l="비교 항목"><b>좌석·편의</b></td>
+    <td data-l="🟢 초록선">좌석 지정</td>
+    <td data-l="🔵 파란선">앉지 못할 수도</td>
+    <td data-l="🔴 빨간선">가장 편함</td>
+    <td data-l="🟡 노란선">문 앞에서 문 앞까지</td>
+    <td data-l="🟣 보라선">YHT 표 없을 때 대안</td>
+   </tr>
+   <tr>
+    <td data-l="비교 항목"><b>밤에 돌아올 때 마지막 차</b></td>
+    <td data-l="🟢 초록선">Harem 20:30·22:00</td>
+    <td data-l="🔵 파란선">Kartal 23:45</td>
+    <td data-l="🔴 빨간선">Söğütlüçeşme 22:47</td>
+    <td data-l="🟡 노란선">시간 제약 없음</td>
+    <td data-l="🟣 보라선">저녁 시간대 종료</td>
+   </tr>
+  </tbody>
+ </table></div>
+ <div class="alert tip"><b>맨 윗줄 ‘나서는 시각’만 먼저 보세요. 숙소 문을 나서는 시각입니다.</b>
+  · <b>트램을 타면</b> 숙소에서 Kocaelispor 정류장까지 걸어서 6분이고, 거기서 Otogar까지 14분 · Fevziye까지 36분 · İzmit Gar까지 38분 걸립니다. 기다리는 시간까지 넣으면 <b>Otogar 약 25분, 기차역 약 50분</b>입니다. 트램 첫차는 <b>06:05</b>입니다.
+  · <b>🟢 초록선 07:00</b> = Efetur Yenidoğan에서 버스가 떠나는 시각입니다. 영업소에 <b>06:40</b>까지 가야 셔틀버스를 타는데 트램 첫차는 06:41에 도착하므로 <b>트램으로는 못 탑니다. 택시로 06:15~06:20에 나서세요.</b> 트램으로 가려면 <b>08:00 버스</b>(숙소 06:45 출발)를 타면 됩니다.
+  · <b>🔵 파란선 04:40</b> = Otogar에서 200번 첫차가 떠나는 시각입니다. 새벽에는 트램이 없으니 <b>택시로 15분, 04:15~04:20에 나서세요</b>(트램 첫차 06:05).
+  · <b>🔴 빨간선 09:27</b> = YHT 첫차입니다. 트램으로 기차역까지 약 1시간이니 <b>08:15~08:25에 나서세요</b>(택시면 08:50). 첫차가 09:27이라 <b>9시 도착은 안 됩니다</b> — 11:00에 도착합니다.
+  · <b>🟣 보라선 06:56</b> = Ada Ekspresi가 İzmit Gar에서 떠나는 시각입니다. 트램으로는 06:43에 닿아 13분밖에 안 남으니 <b>택시로 06:25에 나서세요</b>.</div>
+</div></section>
+
+<!-- ================= 출발점 ================= -->
+<section class="band" id="start" style="background:var(--pan)"><div class="wrap">
+ <h2>게스트하우스에서 각 노선 출발점까지</h2>
+ <p class="mut lead">숙소에서 <b>Kocaelispor T3 트램 정류장</b>까지 걸어서 6분입니다. 트램을 타면 🔵 파란선이 타는 <b>Otogar</b>와 🔴·🟣 기차역 <b>İzmit Gar</b>까지 갈아타지 않고 한 번에 갑니다. 다만 🟢 초록선(하렘행 버스)은 Otogar에 서지 않으니, <b>Efe Tur 시내 영업소</b>(Fevziye 정류장)이나 버스 타는 곳 <b>Efetur Yenidoğan</b>으로 가야 합니다.</p>
+ <figure class="mapfig" aria-label="숙소에서 각 노선 출발점까지 지도">
+  <div class="chips" data-chips="bus,b200,yht,car,ada"></div>
+  <div class="gmap map" data-map="izm"><svg id="m-izm" role="img" aria-label="İzmit 시내 지도: 숙소, Efetur Yenidoğan 버스 타는 곳, İzmit Garı, Efe Tur 시내 영업소와 Fevziye 정류장, İzmit Otogarı, Kocaelispor 트램 정류장"></svg></div>
+  <ol class="maplist">
+   <li><span class="mnum">1</span><span><b>Efetur Yenidoğan</b> <span class="swd" style="--c:#0e9f6e"></span>Harem행 버스 <b>실제 타는 곳</b> · 택시 직행 12~15분 (11.5 km)<br><small>Otogar가 아닙니다. 기사님께 “Efetur Yenidoğan, lütfen.”</small><br><a href="https://maps.app.goo.gl/NDZSHwDCVAhvokFWA" target="_blank" rel="noopener">구글 지도</a> · <a href="https://www.google.com/maps/dir/?api=1&amp;destination=Efetur%20Yenido%C4%9Fan%20%C4%B0zmit&amp;travelmode=driving" target="_blank" rel="noopener">택시 경로</a></span></li>
+   <li><span class="mnum">2</span><span><b>İzmit Garı</b> <span class="swd" style="--c:#e11d2e"></span><span class="swd" style="--c:#7c3aed"></span>YHT · Ada Ekspresi · 택시 15분 (11 km, 막히면 20~25분) · 트램 38분<br><a href="https://www.google.com/maps/search/?api=1&amp;query=%C4%B0zmit%20Gar%C4%B1" target="_blank" rel="noopener">구글 지도</a> · <a href="https://www.google.com/maps/dir/?api=1&amp;destination=%C4%B0zmit%20Gar%C4%B1&amp;travelmode=driving" target="_blank" rel="noopener">택시 경로</a></span></li>
+   <li><span class="mnum">3</span><span><b>Efe Tur Kuruçeşme · Fevziye</b> <span class="swd" style="--c:#0e9f6e"></span>시내 영업소, <b>버스 출발 20분 전</b> 무료 셔틀 · Şahabettin Bilgisu Cd. No:108 · 택시 15분 (7.1 km) · 트램 Fevziye 36분, 걸어서 1분<br><a href="https://maps.app.goo.gl/7pcge3LCTxmLVRte6" target="_blank" rel="noopener">영업소</a> · <a href="https://maps.app.goo.gl/d14QY98jtmEBVtzJA" target="_blank" rel="noopener">Fevziye 정류장</a></span></li>
+   <li><span class="mnum">4</span><span><b>İzmit Otogarı</b> <span class="swd" style="--c:#1d5fd1"></span>200번 · 택시 5분 (2 km) · 트램 6정거장 14분<br><a href="https://www.google.com/maps/search/?api=1&amp;query=%C4%B0zmit%20Otogar%C4%B1%20Kocaeli" target="_blank" rel="noopener">구글 지도</a> · <a href="https://www.google.com/maps/dir/?api=1&amp;destination=%C4%B0zmit%20Otogar%C4%B1%20Kocaeli&amp;travelmode=driving" target="_blank" rel="noopener">택시 경로</a></span></li>
+   <li><span class="mnum">5</span><span><b>Kocaelispor (T3)</b> 숙소에서 걸어서 6분 · 첫차 06:05 · 16분마다 · 36 TL(Kocaelikart)<br><a href="https://www.google.com/maps/search/?api=1&amp;query=Kocaelispor%20Tramvay%20Dura%C4%9F%C4%B1%20%C4%B0zmit" target="_blank" rel="noopener">구글 지도</a></span></li>
+   <li><span class="mnum pin"></span><span><b>숙소</b> 이레네 게스트하우스 (Alikahya). 점선은 택시·셔틀이 가는 방향을 대략 그린 것입니다.<br></span></li>
+  </ol>
+ </figure>
+ <div class="grid3">
+  <div class="card">
+   <h3>🚋 Kocaelispor T3 트램 (걸어서 6분)</h3>
+   <p class="sm mut">Sandal Sk. 아래로 내려가 Bağımsızlık Cd. 좌회전 → 400 m, <b>Kocaelispor Tramvay Durağı</b>.</p>
+   <table class="tblkv">
+    <tbody>
+     <tr><th scope="row">🔵 Otogar</th><td>6정거장 · 14분 → <b>숙소에서 약 25분</b></td></tr>
+     <tr><th scope="row">🔴·🟣 İzmit Gar</th><td>15정거장 · 38분(Otogar를 지나갑니다) → <b>기다리는 시간까지 숙소에서 약 50분</b></td></tr>
+     <tr><th scope="row">🟢 Efe Tur 시내 영업소</th><td><b>Fevziye</b> 정류장 하차 → 영업소 걸어서 1분 · <a href="https://maps.app.goo.gl/d14QY98jtmEBVtzJA" target="_blank" rel="noopener">Fevziye 트램 정류장</a></td></tr>
+     <tr><th scope="row">요금</th><td>Kocaelikart <b>36 TL</b> (종이 표 45 TL)</td></tr>
+     <tr><th scope="row">첫차·막차</th><td><b>첫차 06:05</b> · 16분마다(일요일 20분) · <b>막차 23:45</b></td></tr>
+    </tbody>
+   </table>
+   <p class="sm mut" style="margin-top:8px">경유 정류장: Kocaelispor → Alikahya → Fatih → Cengiz Topel → Yıldız → Yuvam → Otogar → … → Fevziye → Tren Garı</p>
+  </div>
+  <div class="card">
+   <h3>🚕 택시 거리·시간</h3>
+   <table class="tk">
+    <thead><tr><th scope="col">목적지</th><th scope="col" class="c">걸리는 시간</th><th scope="col">거리</th></tr></thead>
+    <tbody>
+     <tr><td class="dest">🟢 Efe Tur 시내 영업소<small>무료 셔틀 타는 곳 · Fevziye 정류장</small></td><td class="c">약 15분</td><td class="c">7.1 km</td></tr>
+     <tr><td class="dest">🔵 Otogar<small>200번 버스 타는 곳</small></td><td class="c">약 5분</td><td class="c">2 km</td></tr>
+     <tr><td class="dest">🔴·🟣 İzmit Gar<small>기차역</small></td><td class="c">약 15분<small>막히면 20~25분</small></td><td class="c">11 km</td></tr>
+     <tr><td class="dest">🟢 버스 타는 곳 Efetur Yenidoğan<small>택시 직행 · <a href="https://maps.app.goo.gl/NDZSHwDCVAhvokFWA" target="_blank" rel="noopener">지도</a></small></td><td class="c">약 12~15분</td><td class="c">11.5 km</td></tr>
+    </tbody>
+   </table>
+   <p class="sm mut" style="margin-top:8px">새벽 🔵 200번 첫차(04:40)는 트램 첫차(06:05)보다 일러서 <b>택시로만</b> 갈 수 있습니다.</p>
+  </div>
+  <div class="card">
+   <h3>🟢 초록선 · 셔틀버스와 버스 타는 곳</h3>
+   <table class="tblkv">
+    <tbody>
+     <tr><th scope="row">무료 셔틀 타는 곳</th><td><b>Efe Tur 시내 영업소 (Kuruçeşme)</b> · Ömerağa, Şahabettin Bilgisu Cd. No:108 · <a href="https://maps.app.goo.gl/7pcge3LCTxmLVRte6" target="_blank" rel="noopener">지도</a></td></tr>
+     <tr><th scope="row">Asya Tur 영업소</th><td>Yenişehir, Araç Sk. No:29 (같은 타는 곳·같은 무료 셔틀버스)</td></tr>
+     <tr><th scope="row">버스 타는 곳</th><td><b>Efetur Yenidoğan</b> · <a href="https://maps.app.goo.gl/NDZSHwDCVAhvokFWA" target="_blank" rel="noopener">지도</a></td></tr>
+     <tr><th scope="row">트램 정류장</th><td><b>Fevziye</b> 하차 → 영업소 걸어서 1분 · <a href="https://maps.app.goo.gl/d14QY98jtmEBVtzJA" target="_blank" rel="noopener">지도</a></td></tr>
+    </tbody>
+   </table>
+   <div class="alert" style="margin:10px 0 0"><b>주의:</b> 두 회사 모두 Otogar가 아니라 <b>Efetur Yenidoğan</b>에서 탑니다. 가는 방법은 위 <b>‘초록선 버스를 타는 방법’</b>을 보세요.</div>
+  </div>
+ </div>
+ <div class="card" style="margin-top:16px">
+  <h3>🚕 택시 부르는 법 — BiTaksi 또는 Uber 앱으로 직접</h3>
+  <p class="sm mut" style="margin-top:-2px">🟢 초록선 07:00 버스, 🟣 보라선 06:56 기차처럼 <b>이른 새벽에 나설 때</b>는 앱으로 직접 부르면 됩니다.</p>
+  <ol style="margin:10px 0 8px;padding-left:1.2em">
+   <li><b>출발 전날</b>에 <b>BiTaksi</b>나 <b>Uber</b> 앱을 설치하고, 결제 카드를 미리 넣어 둡니다.</li>
+   <li>나설 <b>10~15분 전</b>에 앱을 엽니다. <b>출발지</b>는 지도에서 숙소 위치를 손가락으로 찍고, <b>도착지</b>에는 <b>Efetur Yenidoğan</b>(버스 타는 곳)이나 <b>Efe Tur Kuruçeşme</b>(영업소), 기차라면 <b>İzmit Gar</b>를 입력합니다.</li>
+   <li>지도에 뜬 핀을 옮겨 정확한 자리를 잡고 <b>택시 부르기</b>를 누릅니다. <b>차 번호·기사 이름·도착 시간</b>이 화면에 뜨고 요금도 미리 나옵니다.</li>
+   <li>차가 오면 <b>번호판을 확인</b>하고 탑니다. 요금은 <b>미터기</b>로 나오니 출발할 때 미터기가 켜졌는지 보세요. 카드가 되는 차가 많지만 <b>현금도 조금</b> 챙기세요.</li>
+  </ol>
+  <div class="alert" style="margin:10px 0 0"><b>새벽에는 여유 있게 부르세요.</b> 새벽 4~6시 알리카흐야 외곽은 차가 적어 <b>택시가 10~20분 늦게 오거나 아예 안 잡힐 수 있습니다.</b> 나설 시각보다 <b>10~15분 일찍</b> 부르고, 5분이 지나도 차가 안 잡히면 <b>다시 부르기</b>를 누르세요. 앱은 영어 화면이라 말이 안 통해도 됩니다.</div>
+  <div class="alert tip" style="margin:12px 0 0"><b>기사에게 이 화면을 그대로 보여 주세요.</b> <b>“Efetur Yenidoğan, lütfen.”</b>(에페투르 예니도안으로 가 주세요 · 버스 타는 곳) / <b>“Efe Tur Kuruçeşme, lütfen.”</b>(에페 투르 쿠루체슈메로 가 주세요 · 무료 셔틀버스 타는 영업소) / <b>“İzmit Gar, lütfen.”</b>(이즈미트 가르로 가 주세요 · 기차역). 숙소에서 시내까지 <b>택시로 약 15분</b>이고 요금은 미터기로 나옵니다.</div>
+ </div>
+ <p class="sm mut" style="margin-top:14px">Otogar 주소: Alikahya Fatih, Fatma Seher Hanım Cd. No:137 옆 대로 · İzmit Gar: Kozluk, İstasyon Cad.</p>
+</div></section>
+
+<!-- ================= 시내 노선도 ================= -->
+<section class="band" id="railmap"><div class="wrap">
+ <h2>İstanbul 시내 교통과 구역별 갈아타기</h2>
+ <p class="mut lead">İstanbul에서는 버스·지하철에서 <b>현금을 받지 않습니다.</b> 카드 한 장(İstanbulkart 또는 비접촉 신용카드)이면 지하철·트램·버스·배·Marmaray를 모두 탈 수 있습니다. 아래는 İzmit에서 고른 색(🟢·🔵·🔴·🟡·🟣)에 따라 시내 다섯 구역으로 가는 길입니다.</p>
+
+ <figure class="mapfig" aria-label="İstanbul 도착 지도">
+  <div class="chips" data-chips="bus,b200,yht,car,ada"></div>
+  <div class="gmap map" data-map="ist"><svg id="m-ist" role="img" aria-label="İstanbul 도착 지도: 노선별 색으로 표시한 T1 트램, M2·M4 지하철, B1 Marmaray, F1 푸니쿨라, YHT, Harem 배"></svg></div>
+  <div class="mapfoot"><span class="k"><svg viewBox="0 0 30 10" aria-hidden="true"><line x1="3" y1="5" x2="27" y2="5" stroke="#1d4ed8" stroke-width="4" stroke-linecap="round"/></svg>T1 트램</span><span class="k"><svg viewBox="0 0 30 10" aria-hidden="true"><line x1="3" y1="5" x2="27" y2="5" stroke="#16a34a" stroke-width="4" stroke-linecap="round"/></svg>M2 지하철</span><span class="k"><svg viewBox="0 0 30 10" aria-hidden="true"><line x1="3" y1="5" x2="27" y2="5" stroke="#db2777" stroke-width="4" stroke-linecap="round"/></svg>M4 지하철</span><span class="k"><svg viewBox="0 0 30 10" aria-hidden="true"><line x1="3" y1="5" x2="27" y2="5" stroke="#7c3aed" stroke-width="4" stroke-linecap="round"/></svg>B1 Marmaray</span><span class="k"><svg viewBox="0 0 30 10" aria-hidden="true"><line x1="3" y1="5" x2="27" y2="5" stroke="#f97316" stroke-width="4" stroke-linecap="round"/></svg>F1 푸니쿨라</span><span class="k"><svg viewBox="0 0 30 10" aria-hidden="true"><line x1="3" y1="5" x2="27" y2="5" stroke="#dc2626" stroke-width="4" stroke-linecap="round"/></svg>YHT 고속열차</span><span class="k"><svg viewBox="0 0 30 10" aria-hidden="true"><line x1="3" y1="5" x2="27" y2="5" stroke="#0891b2" stroke-width="4" stroke-dasharray="7 5" stroke-linecap="round"/></svg>Harem–Sirkeci 배</span><span class="k"><svg viewBox="0 0 30 10" aria-hidden="true"><line x1="3" y1="5" x2="27" y2="5" stroke="#0e9f6e" stroke-width="4" stroke-linecap="round"/></svg>Harem행 버스</span></div>
+  <ol class="maplist">
+   <li><span class="mnum">1</span><span><b>Sirkeci</b> Harem 배 선착장 · Marmaray역 · T1. Ayasofya까지 걸어서 10분<br><a href="https://www.google.com/maps/search/?api=1&amp;query=Sirkeci%20Harem%20Arabal%C4%B1%20Vapur%20%C4%B0skelesi" target="_blank" rel="noopener">선착장</a> · <a href="https://www.google.com/maps/search/?api=1&amp;query=Sirkeci%20Marmaray%20%C4%B0stasyonu" target="_blank" rel="noopener">Marmaray역</a></span></li>
+   <li><span class="mnum">2</span><span><b>Harem</b> <span class="swd" style="--c:#0e9f6e"></span>버스터미널 정문을 나와 길만 건너면 선착장<br><a href="https://www.google.com/maps/search/?api=1&amp;query=Harem%20Otogar%C4%B1" target="_blank" rel="noopener">구글 지도</a></span></li>
+   <li><span class="mnum">3</span><span><b>Üsküdar</b> Marmaray. 21시 이후 Harem으로 돌아갈 땐 여기서 택시 5분<br><a href="https://www.google.com/maps/search/?api=1&amp;query=%C3%9Csk%C3%BCdar%20Marmaray%20%C4%B0stasyonu" target="_blank" rel="noopener">구글 지도</a></span></li>
+   <li><span class="mnum">4</span><span><b>Ayrılık Çeşmesi</b> <span class="swd" style="--c:#1d5fd1"></span>M4에서 Marmaray로 갈아탑니다<br><a href="https://www.google.com/maps/search/?api=1&amp;query=Ayr%C4%B1l%C4%B1k%20%C3%87e%C5%9Fmesi%20%C4%B0stasyonu" target="_blank" rel="noopener">구글 지도</a></span></li>
+   <li><span class="mnum">5</span><span><b>Söğütlüçeşme</b> <span class="swd" style="--c:#e11d2e"></span>같은 역 Marmaray로 (Sirkeci 8분)<br><a href="https://www.google.com/maps/search/?api=1&amp;query=S%C3%B6%C4%9F%C3%BCtl%C3%BC%C3%A7e%C5%9Fme%20YHT%20Gar%C4%B1" target="_blank" rel="noopener">구글 지도</a></span></li>
+   <li><span class="mnum">6</span><span><b>Kabataş</b> T1 종점. F1 푸니쿨라로 Taksim 3분<br><a href="https://www.google.com/maps/search/?api=1&amp;query=Kabata%C5%9F%20%C4%B0skelesi" target="_blank" rel="noopener">구글 지도</a></span></li>
+   <li><span class="mnum">7</span><span><b>Yenikapı</b> Marmaray ↔ M2 (Taksim 방면)<br><a href="https://www.google.com/maps/search/?api=1&amp;query=Yenikap%C4%B1%20Aktarma%20Merkezi" target="_blank" rel="noopener">구글 지도</a></span></li>
+   <li><span class="mnum z wide">A~E</span><span><b>다섯 구역</b> <br><a href="https://www.google.com/maps/search/?api=1&amp;query=Sultanahmet%20Meydan%C4%B1" target="_blank" rel="noopener">A Sultanahmet</a> · <a href="https://www.google.com/maps/search/?api=1&amp;query=Taksim%20Meydan%C4%B1" target="_blank" rel="noopener">B Taksim</a> · <a href="https://www.google.com/maps/search/?api=1&amp;query=Be%C5%9Fikta%C5%9F%20%C4%B0skelesi" target="_blank" rel="noopener">C Beşiktaş</a> · <a href="https://www.google.com/maps/search/?api=1&amp;query=Ortak%C3%B6y%20Camii" target="_blank" rel="noopener">D Ortaköy</a> · <a href="https://www.google.com/maps/search/?api=1&amp;query=Kad%C4%B1k%C3%B6y%20%C4%B0skelesi" target="_blank" rel="noopener">E Kadıköy</a></span></li>
+  </ol>
+  <figcaption class="sm mut" style="padding:10px 14px"><b>실제 해안선과 실제 위경도로 그린 지도</b>입니다. 번호 일곱 곳만 보면 됩니다. Kadıköy는 B1 Marmaray → Ayrılık Çeşmesi → M4로 가거나, Eminönü·Karaköy 부두에서 <b>배</b>로도 건너갈 수 있습니다. 공식 전체 노선도는 <a href="https://www.metro.istanbul" target="_blank" rel="noopener">metro.istanbul</a>·<a href="https://www.sehirhatlari.istanbul" target="_blank" rel="noopener">sehirhatlari.istanbul</a>.</figcaption>
+ </figure>
+
+ <div class="gal" style="grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr))">
+  <figure><img src="images/tram-t1.jpg" loading="lazy" decoding="async" width="1200" height="900" alt="Kabataş의 T1 트램"><figcaption>T1 트램. Sultanahmet·Eminönü·Karaköy·Kabataş를 한 줄로 잇는 관광 중심축입니다.</figcaption></figure>
+  <figure><img src="images/marmaray.jpg" loading="lazy" decoding="async" width="1200" height="675" alt="Marmaray 전동차"><figcaption>Marmaray(B1). 아시아↔유럽을 바다 밑으로 잇습니다. 내릴 때도 꼭 태그하세요.</figcaption></figure>
+ </div>
+
+ <div class="grid2">
+  <div class="card">
+   <h3>İstanbulkart 사고 충전하기</h3>
+   <ul style="margin:0;padding-left:1.1em;font-size:15px">
+    <li><b>비레트마틱(Biletmatik)</b>은 표를 사고 충전하는 자동판매기입니다. 지하철·Marmaray역·트램 정류장·부두에 있고 <b>영어 화면</b>도 있습니다.</li>
+    <li><b>Kartal 메트로 역</b>에도 있어서 🔵 200번에서 내려 바로 살 수 있습니다.</li>
+    <li><b>카드값 165 TL</b>(환불 불가) + 충전 금액 별도.</li>
+    <li>오래된 노란 기계는 지폐만 받고 거스름돈을 주지 않습니다. 새 파란 기계는 신용카드도 됩니다.</li>
+   </ul>
+  </div>
+  <div class="card">
+   <h3>갈아타는 요령 5가지</h3>
+   <ol style="margin:0;padding-left:1.2em;font-size:15px">
+    <li><b>T1은 방향 확인.</b> Kabataş행과 Bağcılar행이 반대입니다.</li>
+    <li><b>Marmaray는 내릴 때도 카드를 대야 합니다.</b> 안 그러면 가장 비싼 요금이 나옵니다.</li>
+    <li><b>2시간 안에 갈아타면 할인.</b> 같은 카드로 갈아타면 34,40 TL이 됩니다.</li>
+    <li><b>버스는 앞문으로 탑니다.</b> 단말기에 카드를 대면 됩니다. 현금은 안 됩니다.</li>
+    <li><b>페리는 막배 확인.</b> Harem행은 21:00에 끊깁니다.</li>
+   </ol>
+  </div>
+ </div>
+
+ <h3 style="margin-top:26px">꼭 알아야 할 시내 노선 7개</h3>
+ <div class="tblwrap scroll"><table class="stack">
+  <thead><tr><th>노선</th><th>이름</th><th>어디에 쓰나</th><th>몇 분마다·운행 시간</th></tr></thead>
+  <tbody>
+   <tr><td data-l="노선"><b>T1</b></td><td data-l="이름">Kabataş–Bağcılar 트램</td><td data-l="용도"><b>관광 중심축.</b> Kabataş·Karaköy·Eminönü·Sirkeci·Sultanahmet·Beyazıt·Aksaray</td><td data-l="몇 분마다">5~10분 · 06:00~24:00</td></tr>
+   <tr><td data-l="노선"><b>M2</b></td><td data-l="이름">Yenikapı–Hacıosman</td><td data-l="용도">Taksim·Şişhane(Galata Kulesi)</td><td data-l="몇 분마다">5~10분 · 06:00~24:00</td></tr>
+   <tr><td data-l="노선"><b>B1</b></td><td data-l="이름">Marmaray</td><td data-l="용도">아시아↔유럽 (Gebze·Kartal·Söğütlüçeşme ↔ Sirkeci·Yenikapı·Üsküdar)</td><td data-l="몇 분마다">15분 · 05:58~23:28, 금·토 01:28까지</td></tr>
+   <tr><td data-l="노선"><b>M4</b></td><td data-l="이름">Kadıköy–Sabiha Gökçen</td><td data-l="용도">Kartal → Ayrılık Çeşmesi</td><td data-l="몇 분마다">5~10분</td></tr>
+   <tr><td data-l="노선"><b>F1</b></td><td data-l="이름">Kabataş–Taksim 언덕 전철</td><td data-l="용도">Kabataş↔Taksim <b>3분</b> (가파른 언덕을 지하로)</td><td data-l="몇 분마다">5분</td></tr>
+   <tr><td data-l="노선"><b>F2</b></td><td data-l="이름">Tünel (Karaköy–Beyoğlu)</td><td data-l="용도">Karaköy→İstiklal 위쪽, 1분</td><td data-l="몇 분마다">5분</td></tr>
+   <tr><td data-l="노선"><b>페리</b></td><td data-l="이름">Şehir Hatları</td><td data-l="용도">Harem↔Sirkeci(20분) — 하렘 버스터미널 앞 선착장</td><td data-l="몇 분마다">20~25분 간격</td></tr>
+  </tbody>
+ </table></div>
+
+ <h3 style="margin-top:26px">노선 색상별로 들어온 곳에서 다섯 구역으로 가는 길</h3>
+ <h4 style="margin-top:14px"><span class="line-pill line-green" style="margin-right:6px"><i class="dot"></i>초록선 입구</span> Harem 배로 들어왔을 때 (Sirkeci 선착장 도착)</h4>
+ <div class="tblwrap scroll"><table class="stack">
+  <thead><tr><th>가려는 곳</th><th>경로</th><th>시간</th></tr></thead>
+  <tbody>
+   <tr><td data-l="가려는 곳"><b>A 구시가지</b></td><td data-l="경로">걸어서 3분 → Ayasofya·Sultanahmet Camii·Topkapı</td><td data-l="시간"><b>5~12분</b></td></tr>
+   <tr><td data-l="가려는 곳"><b>B 신시가지</b></td><td data-l="경로">T1 Sirkeci→Karaköy (4정거장, 6분) → Galata Kulesi 걸어서 9분</td><td data-l="시간">20분</td></tr>
+   <tr><td data-l="가려는 곳"><b>C Beşiktaş</b></td><td data-l="경로">T1 Sirkeci→Kabataş (9분) → 걸어서 12분 / 22번</td><td data-l="시간">30분</td></tr>
+   <tr><td data-l="가려는 곳"><b>D Ortaköy</b></td><td data-l="경로">T1 → Kabataş → 22번 (또는 25E)</td><td data-l="시간">30분</td></tr>
+   <tr><td data-l="가려는 곳"><b>E 유람선</b></td><td data-l="경로">Eminönü 부두까지 걸어서 8분 (Mısır Çarşısı 옆)</td><td data-l="시간">10분</td></tr>
+  </tbody>
+ </table></div>
+
+ <h4 style="margin-top:18px"><span class="line-pill line-blue" style="margin-right:6px"><i class="dot"></i>파란선 입구</span> 200번으로 들어왔을 때 (Kartal 메트로 도착)</h4>
+ <div class="tblwrap scroll"><table class="stack">
+  <thead><tr><th>가려는 곳</th><th>경로</th><th>시간</th><th class="num">요금</th></tr></thead>
+  <tbody>
+   <tr><td data-l="가려는 곳"><b>A 구시가지</b></td><td data-l="경로">M4 Kartal→Ayrılık Çeşmesi(36분) → B1 → Sirkeci(8분) → T1 3정거장</td><td data-l="시간"><b>75분</b></td><td data-l="요금" class="num">128 TL</td></tr>
+   <tr><td data-l="가려는 곳"><b>B 신시가지</b></td><td data-l="경로">M4 → B1 → Yenikapı → M2 → Taksim</td><td data-l="시간">약 85분</td><td data-l="요금" class="num">128 TL</td></tr>
+   <tr><td data-l="가려는 곳"><b>C Beşiktaş</b></td><td data-l="경로">M4 → B1 Sirkeci → T1 → Kabataş → 걸어서 12분 / 22·25E</td><td data-l="시간">약 95분</td><td data-l="요금" class="num">160 TL</td></tr>
+   <tr><td data-l="가려는 곳"><b>D Ortaköy</b></td><td data-l="경로">M4 → B1 Sirkeci → T1 Kabataş → 22번 12분</td><td data-l="시간">약 100분</td><td data-l="요금" class="num">160 TL</td></tr>
+   <tr><td data-l="가려는 곳"><b>E Asya Yakası</b></td><td data-l="경로">M4 Kartal→Ayrılık Çeşmesi → B1 Üsküdar / M4 Kadıköy</td><td data-l="시간">30~40분</td><td data-l="요금" class="num">46~92 TL</td></tr>
+  </tbody>
+ </table></div>
+
+ <h4 style="margin-top:18px"><span class="line-pill line-red" style="margin-right:6px"><i class="dot"></i>빨간선</span> &amp; <span class="line-pill line-purple" style="margin:0 6px"><i class="dot"></i>보라선</span> 철도로 들어왔을 때 (Söğütlüçeşme / Gebze)</h4>
+ <div class="tblwrap scroll"><table class="stack">
+  <thead><tr><th>가려는 곳</th><th>경로 (🔴 YHT Söğütlüçeşme 기준 · 🟣 보라선은 Gebze에서 B1 탑승)</th><th>시간</th></tr></thead>
+  <tbody>
+   <tr><td data-l="가려는 곳"><b>A 구시가지</b></td><td data-l="경로">같은 역 <b>B1 Marmaray → Sirkeci</b> (Söğütlüçeşme에서 8분 / Gebze에서 약 75분)</td><td data-l="시간">15분 (🟣 약 80분)</td></tr>
+   <tr><td data-l="가려는 곳"><b>B 신시가지</b></td><td data-l="경로">B1 → Yenikapı → M2 → Taksim (또는 B1 Sirkeci → T1 Kabataş → F1)</td><td data-l="시간">30분</td></tr>
+   <tr><td data-l="가려는 곳"><b>C·D</b></td><td data-l="경로">B1 Sirkeci → T1 Kabataş → 22·25E·DT1 버스</td><td data-l="시간">40~50분</td></tr>
+   <tr><td data-l="가려는 곳"><b>E Asya Yakası</b></td><td data-l="경로">걸어서 또는 택시로 Kadıköy (M4) 또는 B1 Üsküdar</td><td data-l="시간">15~25분</td></tr>
+  </tbody>
+ </table></div>
+</div></section>
+
+<!-- ================= 밤 귀가 ================= -->
+<section class="band" id="home" style="background:var(--pan)"><div class="wrap">
+ <h2>밤 귀가표: 노선별 막차를 놓치지 마세요</h2>
+ <p class="mut lead">빨간색으로 표시한 시각이 그날 <b>마지막 차(막차)</b>입니다. Sirkeci에서 <b>19:45 전에 배</b>를 타면 Harem에서 🟢 초록선 <b>20:30 버스</b>를 탈 수 있습니다.</p>
+ <div class="grid4">
+  <div class="card bd-green">
+   <span class="line-pill line-green"><i class="dot"></i>초록선 · Efe Tur</span>
+   <h3 style="margin-top:8px">Harem 출발</h3>
+   <div class="times"><span>18:00</span><span>19:00</span><span>20:30</span><span class="last">22:00</span></div>
+   <p class="sm mut note">약 1시간 뒤 Efetur Yenidoğan 타는 곳, 숙소까지 택시 15~20분. 22:00이면 밤 11시 넘어 도착 — 택시를 미리 불러 두세요.</p>
+  </div>
+  <div class="card bd-green">
+   <span class="line-pill line-green"><i class="dot"></i>초록선 · Asya Tur</span>
+   <h3 style="margin-top:8px">Harem 출발</h3>
+   <div class="times"><span>17:00</span><span>18:00</span><span>19:00</span><span class="last">20:30</span></div>
+   <p class="sm mut note">약 1시간 15분 뒤 Efetur Yenidoğan 타는 곳. 20:30이 Asya Tur 막차입니다.</p>
+  </div>
+  <div class="card bd-red">
+   <span class="line-pill line-red"><i class="dot"></i>빨간선 · 기차</span>
+   <h3 style="margin-top:8px">Söğütlüçeşme 출발</h3>
+   <div class="times"><span>18:20</span><span>19:40</span><span class="last">22:47</span></div>
+   <p class="sm mut note">22:47 Ankara Ekspresi는 İzmit 00:15 도착, 190 TL. 지연이 잦습니다.</p>
+  </div>
+  <div class="card bd-blue">
+   <span class="line-pill line-blue"><i class="dot"></i>파란선 · 200번</span>
+   <h3 style="margin-top:8px">Kartal 출발</h3>
+   <div class="times"><span>21:00</span><span>22:00</span><span>23:00</span><span class="last">23:45</span></div>
+   <p class="sm mut note">약 1시간 30분. 00:30 이후 심야차는 취소되는 날이 있습니다.</p>
+  </div>
+ </div>
+
+ <div class="alert"><b>귀가 안전선 — Sirkeci 19:45 배.</b> 🟢 초록선 Harem <b>20:30</b> 버스를 타면 İzmit 21:30~21:45, 숙소 22:00 전후입니다. 배를 놓쳤으면 <b>Marmaray로 Üsküdar(1정거장) → 택시 5분 → Harem</b>. 그것도 늦으면 <b>🔴 22:47 기차</b>, 마지막 보루는 <b>🔵 Kartal 23:45 버스</b>.</div>
+
+ <div class="alert tip"><b>🔴 22:47 Ankara Ekspresi는 Sirkeci를 지나지 않습니다.</b> 경유: Halkalı 22:00 → Bakırköy 22:17 → <b>Söğütlüçeşme 22:47</b> → Bostancı 22:59 → Pendik 23:18 → Gebze 23:42 → <b>İzmit 00:15</b>. Sirkeci·Sultanahmet 쪽에 있다면 <b>Marmaray로 Söğütlüçeşme까지(약 15분)</b> 가서 타야 하니 <b>22:30까지</b> 도착하도록 움직이세요. İzmit Gar → 숙소 택시 15분(11 km).</div>
+
+ <div class="tblwrap scroll" style="margin-top:6px"><table class="stack">
+  <thead><tr><th>기차 (İstanbul → İzmit)</th><th>İzmit 도착</th><th>열차</th><th class="num">요금</th></tr></thead>
+  <tbody>
+   <tr><td data-l="출발">Söğütlüçeşme 18:20</td><td data-l="도착">19:43</td><td data-l="열차">🔴 YHT</td><td data-l="요금" class="num">240 TL</td></tr>
+   <tr><td data-l="출발">Söğütlüçeşme 19:40</td><td data-l="도착">21:02</td><td data-l="열차">🔴 YHT</td><td data-l="요금" class="num">240 TL</td></tr>
+   <tr><td data-l="출발"><b>Söğütlüçeşme 22:47</b></td><td data-l="도착"><b>00:15</b></td><td data-l="열차">🔴 Ankara Ekspresi (막차)</td><td data-l="요금" class="num">190 TL</td></tr>
+  </tbody>
+ </table></div>
+ <p class="sm mut" style="margin-top:10px">🔵 200번 Kartal 출발 상세: 20:40 · 21:00 · 21:20 · 21:40 · 22:00 · 22:30 · 23:00 · <b>23:45(막차)</b> · 00:30·01:30·02:30·03:30(심야, 운행 여부 당일 확인).</p>
+</div></section>
+
+<!-- ================= 요일별 휴관 ================= -->
+<section class="band" id="closed"><div class="wrap">
+ <h2>요일별 휴관: 월요일 Dolmabahçe, 화요일 Topkapı, 일요일 Kapalıçarşı</h2>
+ <p class="mut lead">가장 많이 실수하는 부분입니다. 아래 표에서 <b style="color:#e30a17">빨간 칸</b>을 피해 코스를 짜세요.</p>
+ <div class="scroll" style="border:1px solid var(--line);border-radius:14px;background:var(--card)">
+  <table class="wk">
+   <thead><tr><th>장소</th><th>월</th><th>화</th><th>수</th><th>목</th><th>금</th><th class="we">토</th><th class="we">일</th><th style="text-align:left">운영</th></tr></thead>
+   <tbody>
+    <tr><td><b>Topkapı Sarayı</b></td><td class="o">○</td><td class="x">휴관</td><td class="o">○</td><td class="o">○</td><td class="o">○</td><td class="o">○</td><td class="o">○</td><td class="sm" style="text-align:left">09:00~18:00 (매표 17:00)</td></tr>
+    <tr><td><b>Dolmabahçe Sarayı</b></td><td class="x">휴관</td><td class="o">○</td><td class="o">○</td><td class="o">○</td><td class="o">○</td><td class="o">○</td><td class="o">○</td><td class="sm" style="text-align:left">09:00~17:00</td></tr>
+    <tr><td>해군박물관</td><td class="x">휴관</td><td class="o">○</td><td class="o">○</td><td class="o">○</td><td class="o">○</td><td class="o">○</td><td class="o">○</td><td class="sm" style="text-align:left">09:00~17:00</td></tr>
+    <tr><td><b>Kapalıçarşı</b></td><td class="o">○</td><td class="o">○</td><td class="o">○</td><td class="o">○</td><td class="o">○</td><td class="o">○</td><td class="x">휴관</td><td class="sm" style="text-align:left">08:30~19:00</td></tr>
+    <tr><td>Mısır Çarşısı</td><td class="o">○</td><td class="o">○</td><td class="o">○</td><td class="o">○</td><td class="o">○</td><td class="o">○</td><td class="o">○</td><td class="sm" style="text-align:left">08:00~19:30 (일요일 영업)</td></tr>
+    <tr><td>Ayasofya</td><td class="o">○</td><td class="o">○</td><td class="o">○</td><td class="o">○</td><td class="o">○</td><td class="o">○</td><td class="o">○</td><td class="sm" style="text-align:left">09:00~17:00경 (예배 시간 제한)</td></tr>
+    <tr><td>Sultanahmet Camii</td><td class="o">○</td><td class="o">○</td><td class="o">○</td><td class="o">○</td><td class="o">○</td><td class="o">○</td><td class="o">○</td><td class="sm" style="text-align:left">08:30~17:00</td></tr>
+    <tr><td>Galata Kulesi</td><td class="o">○</td><td class="o">○</td><td class="o">○</td><td class="o">○</td><td class="o">○</td><td class="o">○</td><td class="o">○</td><td class="sm" style="text-align:left">낮 08:30~18:14 / 야간 18:30~22:00</td></tr>
+    <tr><td>Yerebatan Sarnıcı</td><td class="o">○</td><td class="o">○</td><td class="o">○</td><td class="o">○</td><td class="o">○</td><td class="o">○</td><td class="o">○</td><td class="sm" style="text-align:left">09:00~18:00 (겨울)</td></tr>
+   </tbody>
+  </table>
+ </div>
+ <p class="sm mut" style="margin-top:10px">모스크는 휴관일이 없지만 <b>예배 30분 전~15분 후</b>에는 관람이 막힙니다. 종교 휴일엔 Kapalıçarşı가 쉽니다. <b>월요일엔 Dolmabahçe·해군박물관이, 화요일엔 Topkapı가, 일요일엔 Kapalıçarşı가</b> 닫힙니다.</p>
+</div></section>
+
+<!-- ================= 다섯 구역 ================= -->
+<section class="band" id="zones" style="background:var(--pan)"><div class="wrap">
+ <h2>다섯 구역: Sirkeci 선착장에서 모두 30분 안</h2>
+ <p class="mut lead">A 구시가지 · B 신시가지 · C Beşiktaş · D Ortaköy · E 유람선 &amp; Asya Yakası, 다섯 구역입니다. 구역마다 <b>가는 법·사진·볼거리·맛집·반나절 코스</b>를 모았습니다. 식당 이름을 누르면 구글 지도가 열립니다.</p>
+ <div class="tblwrap scroll" style="margin-bottom:18px"><table class="stack">
+  <thead><tr><th>구역</th><th>무엇이 있나</th><th>하루 중 가장 좋은 때</th></tr></thead>
+  <tbody>
+   <tr><td data-l="구역"><span class="badge">A</span> <b>구시가지</b><br><span class="sm mut">Sultanahmet·Sirkeci·Eminönü</span></td><td data-l="볼거리">Ayasofya, Sultanahmet Camii, Topkapı, Yerebatan Sarnıcı, Kapalıçarşı, Mısır Çarşısı</td><td data-l="좋은 때"><b>아침 8~9시</b> (줄이 짧음)</td></tr>
+   <tr><td data-l="구역"><span class="badge">B</span> <b>신시가지</b><br><span class="sm mut">Taksim·İstiklal·Galata·Karaköy</span></td><td data-l="볼거리">Taksim 광장, İstiklal Caddesi, Galata Kulesi, Karaköy 카페</td><td data-l="좋은 때"><b>오후~해질녘</b></td></tr>
+   <tr><td data-l="구역"><span class="badge">C</span> <b>Beşiktaş</b></td><td data-l="볼거리">Dolmabahçe Sarayı, 아침식사 골목, 어시장·차르시</td><td data-l="좋은 때"><b>아침식사 시간</b></td></tr>
+   <tr><td data-l="구역"><span class="badge">D</span> <b>Ortaköy</b></td><td data-l="볼거리">Ortaköy 모스크, 대교 포토존, 쿰피르·와플 거리</td><td data-l="좋은 때"><b>오후·일몰</b></td></tr>
+   <tr><td data-l="구역"><span class="badge">E</span> <b>유람 &amp; Asya Yakası</b></td><td data-l="볼거리">Boğaz 유람선, Kadıköy 먹자골목, Üsküdar</td><td data-l="좋은 때"><b>돌아오기 전 마지막</b></td></tr>
+  </tbody>
+ </table></div>
+ <div class="tabs" role="tablist" aria-label="구역 선택" id="zTabs">
+  <button role="tab" id="ztab-a" aria-controls="zpanel-a" aria-selected="true">A 구시가지</button>
+  <button role="tab" id="ztab-b" aria-controls="zpanel-b" aria-selected="false">B 신시가지</button>
+  <button role="tab" id="ztab-c" aria-controls="zpanel-c" aria-selected="false">C Beşiktaş</button>
+  <button role="tab" id="ztab-d" aria-controls="zpanel-d" aria-selected="false">D Ortaköy</button>
+  <button role="tab" id="ztab-e" aria-controls="zpanel-e" aria-selected="false">E 유람 &amp; Asya Yakası</button>
+ </div>
+
+ <!-- ===== A 구시가지 ===== -->
+ <div role="tabpanel" id="zpanel-a" aria-labelledby="ztab-a">
+  <div class="zhead">
+   <p><b>가는 법</b> · Sirkeci 선착장에서 걸어서 5~12분. 시내 이동은 <b>T1 트램 하나</b>로 Sultanahmet–Sirkeci–Eminönü–Karaköy가 다 이어집니다.</p>
+   <p><b>좋은 때</b> · <b>아침 8~9시</b> (줄이 가장 짧음). Topkapı·Ayasofya는 9시 전 도착 권장.</p>
+  </div>
+  <div class="gal">
+   <figure><img src="images/hagia-sophia.jpg" loading="lazy" decoding="async" width="1200" height="900" alt="Sultanahmet Meydanı에서 본 Ayasofya"><figcaption>Sultanahmet Meydanı에서 본 Ayasofya. T1 ‘Sultanahmet’ 정류장 바로 앞.</figcaption></figure>
+   <figure><img src="images/grand-bazaar.jpg" loading="lazy" decoding="async" width="1200" height="801" alt="Kapalıçarşı 내부"><figcaption>Kapalıçarşı 내부. 4,000개가 넘는 가게가 미로처럼 이어집니다. 일요일 휴무.</figcaption></figure>
+   <figure><img src="images/spice-bazaar.jpg" loading="lazy" decoding="async" width="1200" height="800" alt="Mısır Çarşısı 향신료 가게"><figcaption>Mısır Çarşısı(미스르 차르슈). 향신료·로쿰·말린 과일이 천장까지.</figcaption></figure>
+   <figure><img src="images/kofte.jpg" loading="lazy" decoding="async" width="1200" height="1600" alt="숯불 쾨프테 꼬치"><figcaption>숯불 쾨프테. 점심은 Selim Usta에서 쾨프테+피야즈+아이란.</figcaption></figure>
+  </div>
+  <div class="zone">
+   <div>
+    <h3>볼거리와 요금·시간 (2026년 11월 기준)</h3>
+    <div class="tblwrap scroll"><table class="stack">
+     <thead><tr><th>장소</th><th>요금·시간</th><th>메모</th></tr></thead>
+     <tbody>
+      <tr><td data-l="장소"><b>Ayasofya</b></td><td data-l="요금"><b>관광객 2층 25 EUR</b><br><span class="sm">09:00~17:00경</span></td><td data-l="메모">관광객은 <b>2층 관람 동선만</b> 입장합니다. <b>1층은 예배자 전용</b> — “1층 무료”로 알고 가면 못 들어갑니다. 아침 9시 전이 한산.</td></tr>
+      <tr><td data-l="장소"><b>Sultanahmet Camii</b></td><td data-l="요금"><b>무료</b><br><span class="sm">08:30~17:00</span></td><td data-l="메모">휴관일 없음. 예배 30분 전~15분 후 폐쇄. 여성은 머리 가리개(현장 무료 제공).</td></tr>
+      <tr><td data-l="장소"><b>Topkapı Sarayı</b></td><td data-l="요금"><b>복합권 2,750 TL</b><br><span class="sm">09:00~18:00 (매표 17:00)</span></td><td data-l="메모"><b>화요일 휴관.</b> 복합권은 궁전+Harem+Aya İrini. Harem만 1,050 TL. 아침 9시 입장 권장.</td></tr>
+      <tr><td data-l="장소"><b>Yerebatan Sarnıcı (지하궁전)</b></td><td data-l="요금"><b>현장 확인</b><br><span class="sm">09:00~18:00 (11/15부터 겨울)</span></td><td data-l="메모">2026년 6월에 관리하는 곳이 바뀌어 공식 요금이 아직 없습니다. 마지막으로 알려진 요금은 1,950 TL입니다.</td></tr>
+      <tr><td data-l="장소"><b>Kapalıçarşı</b></td><td data-l="요금"><b>무료</b><br><span class="sm">08:30~19:00</span></td><td data-l="메모"><b>일요일·종교휴일 휴무.</b> T1 ‘Beyazıt–Kapalıçarşı’ 하차.</td></tr>
+      <tr><td data-l="장소"><b>Mısır Çarşısı</b></td><td data-l="요금"><b>무료</b><br><span class="sm">08:00~19:30</span></td><td data-l="메모">휴관일 없음, <b>일요일 영업</b>. Eminönü 배 부두 바로 옆.</td></tr>
+     </tbody>
+    </table></div>
+    <div class="alert" style="margin-top:12px"><b>참고:</b> Topkapı Sarayı 안의 <b>코니알르(Konyalı)</b> 식당은 <b>지금 문을 닫았습니다.</b> 궁전 안에서 식사는 기대하지 마세요.</div>
+
+    <h3 style="margin-top:20px">반나절 코스 (08:30~14:00)</h3>
+    <ul class="sched">
+     <li><b>08:30</b><span>Sultanahmet Camii (무료, 30분)</span></li>
+     <li><b>09:30</b><span>Ayasofya (2층 25 EUR, 1시간)</span></li>
+     <li><b>11:00</b><span>Topkapı Sarayı (화요일 휴관, 2,750 TL)</span></li>
+     <li><b>13:00</b><span>쾨프테 점심 (Selim Usta)</span></li>
+     <li><b>14:00</b><span>Yerebatan Sarnıcı → Kapalıçarşı 방향</span></li>
+    </ul>
+   </div>
+   <div>
+    <h3>먹을 곳 — 구시가지 7곳</h3>
+    <ul class="rst">
+     <li>
+      <div class="top"><span class="nm"><a href="https://maps.google.com/?cid=977764276566104906" target="_blank" rel="noopener">🍢 Tarihi Sultanahmet Köftecisi Selim Usta</a></span><span class="stars">★ 4.1 <em>(10,643)</em></span></div>
+      <p>1920년부터 이어온 쾨프테 전문점. <b>쾨프테(숯불 미트볼) + 흰콩 샐러드(piyaz) + 아이란</b>이 정석, 빵은 서비스.</p>
+      <div class="chips"><span class="chip">보통 가격</span><span class="chip">매일 10:30~22:30</span><span class="chip">Sultanahmet 걸어서 2분</span></div>
+      <p class="addr">📍 Alemdar, Divanyolu Cd. No:12, Fatih · ☎ +90 212 513 64 68 · <a href="https://maps.google.com/?cid=977764276566104906" target="_blank" rel="noopener">지도 열기</a></p>
+     </li>
+     <li>
+      <div class="top"><span class="nm"><a href="https://maps.google.com/?cid=13700543501955056985" target="_blank" rel="noopener">🦑 Tarihi Eminönü Derya Balıkçısı 1945</a></span><span class="stars">★ 4.4 <em>(3,230)</em></span></div>
+      <p>Galata Köprüsü 밑 발릭 에크멕(고등어 샌드위치). 배에서 바로 내린 고등어를 빵에, 옆에 투르슈(피클 즙) 한 잔.</p>
+      <div class="chips"><span class="chip">저렴</span><span class="chip">매일 영업</span><span class="chip">Eminönü 부두 옆</span></div>
+      <p class="addr">📍 Rüstem Paşa, Galata Köprüsü No:2/3, Eminönü · <a href="https://maps.google.com/?cid=13700543501955056985" target="_blank" rel="noopener">지도 열기</a></p>
+     </li>
+     <li>
+      <div class="top"><span class="nm"><a href="https://maps.google.com/?cid=4149031570589934905" target="_blank" rel="noopener">🐟 Yılmaz Usta Balık Dürüm</a></span><span class="stars">★ 4.5 <em>(2,668)</em></span></div>
+      <p>생선 두룀(랩)으로 유명. 고등어·청어 두룀에 양파·상추 — 발릭 에크멕보다 담백합니다.</p>
+      <div class="chips"><span class="chip">보통 가격</span></div>
+      <p class="addr">📍 Rüstem Paşa, Ragıp Gümüşpala Cd. No:13 · <a href="https://maps.google.com/?cid=4149031570589934905" target="_blank" rel="noopener">지도 열기</a></p>
+     </li>
+     <li>
+      <div class="top"><span class="nm"><a href="https://maps.google.com/?cid=14439014763428210842" target="_blank" rel="noopener">🍮 Hafız Mustafa 1864 (Sirkeci)</a></span><span class="stars">★ 4.7 <em>(50,376)</em></span></div>
+      <p>1864년부터의 디저트 명가. <b>바클라바·쾨네페·로쿰·터키 커피</b>. 선물용 상자 포장(진공 포장 요청) 가능.</p>
+      <div class="chips"><span class="chip">선물 1순위</span><span class="chip">Sirkeci 역 앞</span></div>
+      <p class="addr">📍 Hoca Paşa, Muradiye Cd. No:51, Fatih · <a href="https://maps.google.com/?cid=14439014763428210842" target="_blank" rel="noopener">지도 열기</a></p>
+     </li>
+     <li>
+      <div class="top"><span class="nm"><a href="https://maps.google.com/?cid=11651362765616290555" target="_blank" rel="noopener">🍽️ Pandeli</a></span><span class="stars">★ 4.2 <em>(2,546)</em></span></div>
+      <p>Mısır Çarşısı 2층, 1901년부터 이어온 터키 식당. 터키 가정식(에트리 에크멕·쿠주 카프르마). <b>점심만 영업</b>이니 12~14시에.</p>
+      <div class="chips"><span class="chip">점심만</span><span class="chip">Mısır Çarşısı 2층</span></div>
+      <p class="addr">📍 Mısır Çarşısı içi, Rüstem Paşa · <a href="https://maps.google.com/?cid=11651362765616290555" target="_blank" rel="noopener">지도 열기</a></p>
+     </li>
+     <li>
+      <div class="top"><span class="nm"><a href="https://maps.google.com/?cid=16412908812179226896" target="_blank" rel="noopener">🍢 Hamdi Restaurant</a></span><span class="stars">★ 3.9 <em>(8,385)</em></span></div>
+      <p>Eminönü, 케밥 + 금각만 뷰. Adana·우르파 케밥, 테라스에서 Galata Köprüsü 야경. 관광객 비중 높음.</p>
+      <div class="chips"><span class="chip">뷰 좋음</span><span class="chip">관광객 많음</span></div>
+      <p class="addr">📍 Tahmis Cd., Kalçın Sk. No:11, Eminönü · <a href="https://maps.google.com/?cid=16412908812179226896" target="_blank" rel="noopener">지도 열기</a></p>
+     </li>
+     <li>
+      <div class="top"><span class="nm"><a href="https://maps.google.com/?cid=5677292085010763661" target="_blank" rel="noopener">☕ Kurukahveci Mehmet Efendi</a></span><span class="stars">★ 4.5 <em>(3,691)</em></span></div>
+      <p>1871년부터의 터키 커피 원두. 갓 간 커피 100 g·250 g 포장 — <b>선물 1순위</b>.</p>
+      <div class="chips"><span class="chip">선물</span><span class="chip">원두</span></div>
+      <p class="addr">📍 Rüstem Paşa, Tahmis Sk. No:66 · <a href="https://maps.google.com/?cid=5677292085010763661" target="_blank" rel="noopener">지도 열기</a></p>
+     </li>
+    </ul>
+   </div>
+  </div>
+ </div>
+
+ <!-- ===== B 신시가지 ===== -->
+ <div role="tabpanel" id="zpanel-b" aria-labelledby="ztab-b" hidden>
+  <div class="zhead">
+   <p><b>가는 법</b> · T1 Sirkeci→Karaköy 4정거장(6분), Galata Kulesi까지 걸어서 9분. Kabataş에서는 <b>F1 언덕 전철로 Taksim 3분</b>. Kartal에서 M4+B1→Yenikapı→M2 Taksim 85분.</p>
+   <p><b>좋은 때</b> · <b>오후~해질녘</b>. Galata Kulesi는 낮 18:14 마지막 입장, 야간 18:30~22:00.</p>
+  </div>
+  <div class="gal">
+   <figure><img src="images/istiklal.jpg" loading="lazy" decoding="async" width="1200" height="900" alt="İstiklal Caddesi와 구식 트램"><figcaption>İstiklal Caddesi와 구식 트램. Taksim에서 Galata Kulesi까지 이어지는 보행 거리.</figcaption></figure>
+   <figure><img src="images/taksim.jpg" loading="lazy" decoding="async" width="1200" height="800" alt="Taksim 광장"><figcaption>Taksim 광장. 광장 한가운데 공화국 기념비.</figcaption></figure>
+   <figure><img src="images/galata-tower.jpg" loading="lazy" decoding="async" width="1200" height="800" alt="Karaköy에서 본 Galata Kulesi"><figcaption>Karaköy에서 본 Galata Kulesi. 해 질 무렵이 가장 예쁩니다.</figcaption></figure>
+   <figure><img src="images/baklava.jpg" loading="lazy" decoding="async" width="1200" height="1474" alt="바클라바"><figcaption>바클라바. 겹겹의 필로 반죽에 피스타치오와 시럽.</figcaption></figure>
+  </div>
+  <div class="zone">
+   <div>
+    <h3>볼거리</h3>
+    <div class="tblwrap scroll"><table class="stack">
+     <thead><tr><th>장소</th><th>시간·요금</th><th>메모</th></tr></thead>
+     <tbody>
+      <tr><td data-l="장소"><b>Taksim 광장</b></td><td data-l="시간">24시간 · 무료</td><td data-l="메모">광장 한가운데 공화국 기념비.</td></tr>
+      <tr><td data-l="장소"><b>İstiklal Caddesi</b></td><td data-l="시간">상점 10:00~22:00 · 무료</td><td data-l="메모"><b>구식 트램은 İstanbulkart로 46,20 TL</b> — 다른 시내 교통과 같은 일반 요금입니다.</td></tr>
+      <tr><td data-l="장소"><b>Galata Kulesi</b></td><td data-l="시간"><b>30 EUR</b><br><span class="sm">낮 08:30~18:14<br>야간 18:30~22:00</span></td><td data-l="메모">휴관일 없음. 마지막 입장 18:14·22:00. 탑 위 360° 뷰.</td></tr>
+      <tr><td data-l="장소"><b>Karaköy</b></td><td data-l="시간">– · 무료</td><td data-l="메모">Galata Köprüsü 아래 발릭 에크멕·카페.</td></tr>
+      <tr><td data-l="장소"><b>İstiklal 골목</b><br><span class="sm">Çiçek Pasajı·Nevizade</span></td><td data-l="시간">저녁~자정 · 무료</td><td data-l="메모">메이하네(술집) 골목.</td></tr>
+     </tbody>
+    </table></div>
+    <h3 style="margin-top:20px">반나절 코스 (14:00~19:30)</h3>
+    <ul class="sched">
+     <li><b>14:00</b><span>T1 Karaköy → Güllüoğlu에서 바클라바</span></li>
+     <li><b>14:40</b><span>Galata Kulesi (30 EUR, 40분)</span></li>
+     <li><b>15:40</b><span>İstiklal Caddesi 산책 → Taksim</span></li>
+     <li><b>17:00</b><span>F1로 Kabataş → 해질녘 Boğaz</span></li>
+     <li><b>19:00</b><span>Karaköy·Eminönü 저녁</span></li>
+    </ul>
+   </div>
+   <div>
+    <h3>먹을 곳 — 신시가지 8곳</h3>
+    <ul class="rst">
+     <li>
+      <div class="top"><span class="nm"><a href="https://maps.google.com/?cid=17311290756710144728" target="_blank" rel="noopener">🍮 Karaköy Güllüoğlu (Nadir Güllü)</a></span><span class="stars">★ 4.4 <em>(29,684)</em></span></div>
+      <p>1949년, İstanbul 바클라바의 기준. <b>피스타치오 바클라바 + 카이막(물소 크림)</b> 조합. 100 g 단위로도 살 수 있어요.</p>
+      <div class="chips"><span class="chip">바클라바</span><span class="chip">100g 단위</span></div>
+      <p class="addr">📍 Kemankeş Cd. No:67, Karaköy · <a href="https://maps.google.com/?cid=17311290756710144728" target="_blank" rel="noopener">지도 열기</a></p>
+     </li>
+     <li>
+      <div class="top"><span class="nm"><a href="https://maps.google.com/?cid=17430811847889632008" target="_blank" rel="noopener">🥐 Namlı Gurme</a></span><span class="stars">★ 4.1 <em>(6,596)</em></span></div>
+      <p>Karaköy <b>파스트르마(육포)·수주크·치즈 델리</b> 진열장과 <b>아침식사(카흐발트)</b>로 유명한 곳. 주말엔 줄이 깁니다.</p>
+      <div class="chips"><span class="chip">보통 가격</span><span class="chip">델리·아침식사</span></div>
+      <p class="addr">📍 Mumhane Cd. No:6, Karaköy · <a href="https://maps.google.com/?cid=17430811847889632008" target="_blank" rel="noopener">지도 열기</a></p>
+     </li>
+     <li>
+      <div class="top"><span class="nm"><a href="https://maps.google.com/?cid=2652406567992973017" target="_blank" rel="noopener">🍽️ Karaköy Lokantası</a></span><span class="stars">★ 4.3 <em>(3,194)</em></span></div>
+      <p>터키 가정식과 해산물을 내는 세련된 식당. <b>점심 코스</b>가 저녁보다 합리적입니다. 예약 권장.</p>
+      <div class="chips"><span class="chip hot">매우 비쌈</span><span class="chip">예약 권장</span></div>
+      <p class="addr">📍 Kemankeş Cd. No:57, Karaköy · <a href="https://maps.google.com/?cid=2652406567992973017" target="_blank" rel="noopener">지도 열기</a></p>
+     </li>
+     <li>
+      <div class="top"><span class="nm"><a href="https://maps.google.com/?cid=5404342657256811147" target="_blank" rel="noopener">🥩 Zübeyir Ocakbaşı</a></span><span class="stars">★ 4.2 <em>(4,648)</em></span></div>
+      <p>Taksim의 숯불 케밥 오자크바슈. Adana·치으 케밥, 양꼬치. 밤 9시 이후 줄.</p>
+      <div class="chips"><span class="chip hot">매우 비쌈</span><span class="chip">밤에 붐빔</span></div>
+      <p class="addr">📍 Bekar Sk. No:28, Beyoğlu · <a href="https://maps.google.com/?cid=5404342657256811147" target="_blank" rel="noopener">지도 열기</a></p>
+     </li>
+     <li>
+      <div class="top"><span class="nm"><a href="https://maps.google.com/?cid=12002282656642935360" target="_blank" rel="noopener">🍔 Kızılkayalar</a></span><span class="stars">★ 3.9 <em>(4,261)</em></span></div>
+      <p>Taksim 명물 ‘이슬락 함부르거’(젖은 버거). 마늘 소스에 적신 번+패티 — 밤늦게 한 개.</p>
+      <div class="chips"><span class="chip">저렴</span><span class="chip">야식</span></div>
+      <p class="addr">📍 Sıraselviler Cd. No:2/C, Taksim · <a href="https://maps.google.com/?cid=12002282656642935360" target="_blank" rel="noopener">지도 열기</a></p>
+     </li>
+     <li>
+      <div class="top"><span class="nm"><a href="https://maps.google.com/?cid=963643904441469343" target="_blank" rel="noopener">🍰 Hafız Mustafa 1864 İstiklal</a></span><span class="stars">★ 4.8 <em>(15,322)</em></span></div>
+      <p>İstiklal Caddesi의 디저트. 바클라바·쾨네페·로쿰, 앉아서 차 한 잔.</p>
+      <div class="chips"><span class="chip">디저트</span><span class="chip">İstiklal</span></div>
+      <p class="addr">📍 İstiklal Cd. No:37, Beyoğlu · <a href="https://maps.google.com/?cid=963643904441469343" target="_blank" rel="noopener">지도 열기</a></p>
+     </li>
+     <li>
+      <div class="top"><span class="nm"><a href="https://maps.google.com/?cid=4864892144111865237" target="_blank" rel="noopener">☕ Galata Konak Cafe</a></span><span class="stars">★ 4.1 <em>(4,351)</em></span></div>
+      <p>Galata Kulesi 바로 옆 루프탑. 탑을 올려다보는 테라스 — 커피 한 잔 값에 뷰.</p>
+      <div class="chips"><span class="chip hot">비쌈</span><span class="chip">루프탑</span></div>
+      <p class="addr">📍 Hacı Ali Sk. No:2, Beyoğlu · <a href="https://maps.google.com/?cid=4864892144111865237" target="_blank" rel="noopener">지도 열기</a></p>
+     </li>
+     <li>
+      <div class="top"><span class="nm"><a href="https://maps.google.com/?cid=14223355833025401770" target="_blank" rel="noopener">☕ Karabatak</a></span><span class="stars">★ 3.6 <em>(2,817)</em></span></div>
+      <p>Karaköy 로스터리. 직접 볶은 원두로 내리는 커피.</p>
+      <div class="chips"><span class="chip">보통 가격</span><span class="chip">로스터리</span></div>
+      <p class="addr">📍 Karaali Kaptan Sk. No:7, Karaköy · <a href="https://maps.google.com/?cid=14223355833025401770" target="_blank" rel="noopener">지도 열기</a></p>
+     </li>
+    </ul>
+   </div>
+  </div>
+ </div>
+
+ <!-- ===== C Beşiktaş ===== -->
+ <div role="tabpanel" id="zpanel-c" aria-labelledby="ztab-c" hidden>
+  <div class="zhead">
+   <p><b>가는 법</b> · Kabataş에서 걸어서 12분(0.9 km) 또는 <b>22·25E·40T 버스 4분</b>.</p>
+   <p><b>좋은 때</b> · <b>아침식사 시간</b>. Çelebioğlu 골목은 07:00~15:00경, Dolmabahçe는 11시 전 입장 권장(2시간).</p>
+  </div>
+  <div class="gal">
+   <figure><img src="images/dolmabahce.jpg" loading="lazy" decoding="async" width="1200" height="615" alt="Beşiktaş 해안에서 본 Dolmabahçe Sarayı와 Boğaz Köprüsü"><figcaption>Beşiktaş 해안에서 본 Dolmabahçe Sarayı와 Boğaz Köprüsü.</figcaption></figure>
+   <figure><img src="images/dolmabahce-palace.jpg" loading="lazy" decoding="async" width="1200" height="800" alt="Dolmabahçe Sarayı 정문의 시계탑"><figcaption>Dolmabahçe Sarayı 정문의 시계탑. 궁전은 <b>월요일 휴관</b>.</figcaption></figure>
+   <figure><img src="images/breakfast.jpg" loading="lazy" decoding="async" width="1200" height="800" alt="터키식 아침상"><figcaption>터키식 아침(카흐발트). 치즈·올리브·달걀·빵·잼이 한 상에.</figcaption></figure>
+  </div>
+  <div class="zone">
+   <div>
+    <h3>가는 법 (노선별)</h3>
+    <div class="tblwrap scroll"><table class="stack">
+     <thead><tr><th>출발</th><th>경로</th><th>시간</th></tr></thead>
+     <tbody>
+      <tr><td data-l="출발">Kabataş</td><td data-l="경로">걸어서 12분(0.9 km) 또는 <b>22·25E·40T 버스 4분</b></td><td data-l="시간">5~12분</td></tr>
+      <tr><td data-l="출발">Ortaköy</td><td data-l="경로"><b>40T·DT1 버스 4분</b> / 걸어서 26분(1.9 km)</td><td data-l="시간">5~26분</td></tr>
+      <tr><td data-l="출발">Sirkeci</td><td data-l="경로">T1 → Kabataş → 걸어서 또는 버스</td><td data-l="시간">30분</td></tr>
+     </tbody>
+    </table></div>
+    <h3 style="margin-top:20px">볼거리</h3>
+    <div class="tblwrap scroll"><table class="stack">
+     <thead><tr><th>장소</th><th>시간·요금</th><th>메모</th></tr></thead>
+     <tbody>
+      <tr><td data-l="장소"><b>Dolmabahçe Sarayı</b></td><td data-l="시간"><b>2,000 TL</b><br><span class="sm">09:00~17:00 (매표 17:00)</span></td><td data-l="메모"><b>월요일 휴관.</b> 셀람르크+Harem+회화관. 19세기 오스만 최후의 궁전, 크리스탈 계단. 2시간.</td></tr>
+      <tr><td data-l="장소">Dolmabahçe 시계탑</td><td data-l="시간">24시간(외관) · 무료</td><td data-l="메모">궁전 정문 옆.</td></tr>
+      <tr><td data-l="장소"><b>아침식사 골목</b><br><span class="sm">Çelebioğlu Sk.</span></td><td data-l="시간">07:00~15:00경</td><td data-l="메모">‘Kahvaltıcılar Sokak’로 불리는 골목.</td></tr>
+      <tr><td data-l="장소">Beşiktaş 차르시·어시장</td><td data-l="시간">08:00~20:00 · 무료</td><td data-l="메모">응원가로 유명한 축구팀 거리. 미디예 돌마(홍합밥) 노점.</td></tr>
+      <tr><td data-l="장소">İstanbul 해군박물관</td><td data-l="시간">09:00~17:00 · 요금 현장 확인</td><td data-l="메모"><b>월요일 휴관.</b> 관심 있으면 1시간.</td></tr>
+     </tbody>
+    </table></div>
+    <h3 style="margin-top:20px">반나절 코스 (08:30~13:30)</h3>
+    <ul class="sched">
+     <li><b>08:30</b><span>Çelebioğlu 골목에서 아침 (Çakmak 또는 Bi Kahvaltı)</span></li>
+     <li><b>10:00</b><span>차르시·어시장 산책</span></li>
+     <li><b>11:00</b><span>Dolmabahçe Sarayı (월요일 휴관, 2,000 TL, 2시간)</span></li>
+     <li><b>13:00</b><span>해안 산책 → Ortaköy 방향</span></li>
+    </ul>
+   </div>
+   <div>
+    <h3>먹을 곳 — Beşiktaş 4곳 + 노점</h3>
+    <ul class="rst">
+     <li>
+      <div class="top"><span class="nm"><a href="https://maps.google.com/?cid=12888755565559462528" target="_blank" rel="noopener">🍳 Çakmak Kahvaltı Salonu</a></span><span class="stars">★ 4.4 <em>(1,891)</em></span></div>
+      <p>아침 골목의 원조 격. <b>세르프메 카흐발트</b>(상째로 나오는 아침 정식) + 무제한 차. 2인이면 1인분 추가가 적당.</p>
+      <div class="chips"><span class="chip">보통 가격</span><span class="chip">아침 정식</span></div>
+      <p class="addr">📍 Sinanpaşa, Çelebioğlu Sk. No:6 · <a href="https://maps.google.com/?cid=12888755565559462528" target="_blank" rel="noopener">지도 열기</a></p>
+     </li>
+     <li>
+      <div class="top"><span class="nm"><a href="https://maps.google.com/?cid=10944340673878050408" target="_blank" rel="noopener">🍳 Bi Kahvaltı</a></span><span class="stars">★ 4.7 <em>(3,547)</em></span></div>
+      <p>같은 골목, 리뷰 최다. <b>카이막·발리 카이막·멤멘</b>. 주말 09:00 이후 대기 20분 각오.</p>
+      <div class="chips"><span class="chip">보통 가격</span><span class="chip">주말 대기</span></div>
+      <p class="addr">📍 Çelebioğlu Sk. No:21-23 · <a href="https://maps.google.com/?cid=10944340673878050408" target="_blank" rel="noopener">지도 열기</a></p>
+     </li>
+     <li>
+      <div class="top"><span class="nm"><a href="https://maps.google.com/?cid=3735398499441331054" target="_blank" rel="noopener">🍢 Şöhretler Beşiktaş Köftecisi</a></span><span class="stars">★ 4.5 <em>(1,072)</em></span></div>
+      <p>1950년대부터의 동네 쾨프테. 쾨프테 + 피야즈 + 아이란. 관광객보다 현지 손님.</p>
+      <div class="chips"><span class="chip">보통 가격</span><span class="chip">현지인 단골</span></div>
+      <p class="addr">📍 Sinanpaşa, Şair Leyla Sk. 5/C · <a href="https://maps.google.com/?cid=3735398499441331054" target="_blank" rel="noopener">지도 열기</a></p>
+     </li>
+     <li>
+      <div class="top"><span class="nm"><a href="https://maps.google.com/?cid=2279308828917504960" target="_blank" rel="noopener">🍢 Meşhur Beşiktaş Köftecisi</a></span><span class="stars">★ 4.3 <em>(520)</em></span></div>
+      <p>차르시 안쪽의 쾨프테. 사람이 적을 때 빠른 한 끼.</p>
+      <div class="chips"><span class="chip">보통 가격</span><span class="chip">차르시 안</span></div>
+      <p class="addr">📍 Şair Leyla Sk. No:1/A · <a href="https://maps.google.com/?cid=2279308828917504960" target="_blank" rel="noopener">지도 열기</a></p>
+     </li>
+     <li>
+      <div class="top"><span class="nm">🦐 Beşiktaş 어시장(Çarşı) 노점</span><span class="stars">20~30 TL대</span></div>
+      <p><b>미디예 돌마</b>(홍합에 밥 채운 것) 길거리 간식으로 최고.</p>
+      <div class="chips"><span class="chip">저렴</span><span class="chip">길거리</span></div>
+     </li>
+    </ul>
+   </div>
+  </div>
+ </div>
+
+ <!-- ===== D Ortaköy ===== -->
+ <div role="tabpanel" id="zpanel-d" aria-labelledby="ztab-d" hidden>
+  <div class="zhead">
+   <p><b>가는 법</b> · Beşiktaş에서 <b>DT1·40T 4분</b>, Kabataş에서 <b>22번 8분</b>. 주말 낮엔 해안길 걸어서(26분·1.9 km)가 버스보다 빠를 때가 많습니다.</p>
+   <p><b>좋은 때</b> · <b>오후·일몰 30분 전</b>. 쿰피르·와플 거리는 10:00~23:00경.</p>
+  </div>
+  <div class="gal">
+   <figure><img src="images/ortakoy-mosque.jpg" loading="lazy" decoding="async" width="1200" height="800" alt="Boğaz에서 본 Ortaköy 모스크"><figcaption>Boğaz에서 본 Ortaköy 모스크(뷔위크 메지디예). 배경은 7월 15일 순교자 대교.</figcaption></figure>
+   <figure><img src="images/ortakoy-square.jpg" loading="lazy" decoding="async" width="1200" height="800" alt="Ortaköy 광장과 모스크"><figcaption>Ortaköy 광장과 모스크. 주말엔 쿰피르 가게 줄이 길게 늘어섭니다.</figcaption></figure>
+   <figure><img src="images/kumpir.jpg" loading="lazy" decoding="async" width="1200" height="900" alt="쿰피르"><figcaption>쿰피르. 구운 감자를 반 갈라 버터·치즈·소시지·올리브·콘을 채운 길거리 음식.</figcaption></figure>
+  </div>
+  <div class="zone">
+   <div>
+    <h3>버스 노선 (실측)</h3>
+    <div class="tblwrap scroll"><table class="stack">
+     <thead><tr><th>출발</th><th>노선</th><th>시간</th><th class="num">요금</th></tr></thead>
+     <tbody>
+      <tr><td data-l="출발"><b>Beşiktaş</b></td><td data-l="노선"><b>DT1</b> (Ortaköy–Taksim을 도는 버스) · Beşiktaş → Ortaköy-Kabataş Erkek Lisesi</td><td data-l="시간"><b>4분</b></td><td data-l="요금" class="num">46,20 TL</td></tr>
+      <tr><td data-l="출발"><b>Beşiktaş</b></td><td data-l="노선"><b>40T</b> (İstinye 데레이치–Taksim을 도는 버스) · Beşiktaş Meydan → Ortaköy</td><td data-l="시간">4분</td><td data-l="요금" class="num">46,20 TL</td></tr>
+      <tr><td data-l="출발"><b>Kabataş</b></td><td data-l="노선"><b>22</b> (Kabataş–İstinye) · Fındıklı → Ortaköy</td><td data-l="시간"><b>8분</b></td><td data-l="요금" class="num">46,20 TL</td></tr>
+      <tr><td data-l="출발"><b>Kabataş</b></td><td data-l="노선"><b>25E</b> (Kabataş–Sarıyer) · Ortaköy 경유</td><td data-l="시간">약 10분</td><td data-l="요금" class="num">46,20 TL</td></tr>
+      <tr><td data-l="출발"><b>Taksim</b></td><td data-l="노선"><b>DT1</b> (같은 길을 도는 버스) · Taksim → Ortaköy</td><td data-l="시간">9분(총 16분)</td><td data-l="요금" class="num">46,20 TL</td></tr>
+      <tr><td data-l="출발">Sirkeci</td><td data-l="노선">T1 + <b>22</b> · Sirkeci→Fındıklı→Ortaköy</td><td data-l="시간">31분</td><td data-l="요금" class="num">92,40 TL</td></tr>
+      <tr><td data-l="출발">걸어서</td><td data-l="노선">Beşiktaş 해안길 · Beşiktaş → Ortaköy</td><td data-l="시간"><b>26분</b> (1.9 km)</td><td data-l="요금" class="num">무료</td></tr>
+     </tbody>
+    </table></div>
+    <div class="alert tip" style="margin-top:12px"><b>주말 정체 팁:</b> 일요일 낮 <b>Çırağan Cd.</b>는 차가 거의 서행합니다. <b>Beşiktaş→Ortaköy 구간은 걸어서(26분)가 버스보다 빠른 날도 많습니다.</b> 해안길은 그늘은 적지만 경치가 좋습니다.</div>
+    <div class="alert"><b>DT1·40T는 둘 다 같은 길을 빙 도는 버스입니다.</b> DT1은 일부 시간대에 <b>Ortaköy에 들어가지 않고</b> 우회합니다(시간표에 B 표시). 타기 전 <b>İETT 앱·정류장 안내판</b>으로 확인하세요.</div>
+
+    <h3 style="margin-top:20px">볼거리</h3>
+    <div class="tblwrap scroll"><table class="stack">
+     <thead><tr><th>장소</th><th>시간·요금</th><th>메모</th></tr></thead>
+     <tbody>
+      <tr><td data-l="장소"><b>Ortaköy 모스크</b><br><span class="sm">Büyük Mecidiye Camii</span></td><td data-l="시간">매일(예배 외) · 무료</td><td data-l="메모">1856년, Boğaz Köprüsü가 배경인 <b>사진 명소</b>.</td></tr>
+      <tr><td data-l="장소">광장·해변 산책로</td><td data-l="시간">24시간 · 무료</td><td data-l="메모">일몰 30분 전이 최고.</td></tr>
+      <tr><td data-l="장소">쿰피르·와플 거리<br><span class="sm">Mecidiye Köprüsü Sk.</span></td><td data-l="시간">10:00~23:00경</td><td data-l="메모">가게마다 토핑 수십 가지.</td></tr>
+      <tr><td data-l="장소">Boğaz Köprüsü 아래 카페</td><td data-l="시간">09:00~24:00</td><td data-l="메모">차 한 잔에 다리 뷰.</td></tr>
+     </tbody>
+    </table></div>
+    <h3 style="margin-top:20px">Ortaköy 코스 (16:00~19:30)</h3>
+    <ul class="sched">
+     <li><b>16:00</b><span>Beşiktaş에서 DT1·40T (또는 걸어서 26분)</span></li>
+     <li><b>16:30</b><span>모스크 + 대교 포토존</span></li>
+     <li><b>17:30</b><span>쿰피르·와플</span></li>
+     <li><b>18:30</b><span>해변 산책, 일몰</span></li>
+     <li><b>19:30</b><span>22번으로 Kabataş → T1 Sirkeci</span></li>
+    </ul>
+   </div>
+   <div>
+    <h3>먹을 곳 — Ortaköy 4곳</h3>
+    <ul class="rst">
+     <li>
+      <div class="top"><span class="nm"><a href="https://maps.google.com/?cid=16319003334926271630" target="_blank" rel="noopener">🥔 Ortaköy Kumpir 14</a></span><span class="stars">★ 4.2 <em>(2,568)</em></span></div>
+      <p>광장 정면, 가장 큰 가게. 기본 쿰피르 + 토핑 골라 담기. <b>2인 1개</b>로 충분합니다.</p>
+      <div class="chips"><span class="chip">보통 가격</span><span class="chip">2인 1개</span></div>
+      <p class="addr">📍 Ortaköy Sahil No:14 · <a href="https://maps.google.com/?cid=16319003334926271630" target="_blank" rel="noopener">지도 열기</a></p>
+     </li>
+     <li>
+      <div class="top"><span class="nm"><a href="https://maps.google.com/?cid=16429743364899489940" target="_blank" rel="noopener">🥔 Anadolu Kumpir</a></span><span class="stars">★ 4.7 <em>(702)</em></span></div>
+      <p>줄이 짧고 맛 평가가 좋은 집. 광장 큰 가게가 복잡하면 여기.</p>
+      <div class="chips"><span class="chip">저렴</span><span class="chip">줄 짧음</span></div>
+      <p class="addr">📍 Mecidiye Köprüsü Sk. · <a href="https://maps.google.com/?cid=16429743364899489940" target="_blank" rel="noopener">지도 열기</a></p>
+     </li>
+     <li>
+      <div class="top"><span class="nm"><a href="https://maps.google.com/?cid=10997171929008964504" target="_blank" rel="noopener">🥔 Tarihi Ortaköy Kumpircisi</a></span><span class="stars">★ 4.7 <em>(188)</em></span></div>
+      <p>‘원조’ 간판. 오래된 가게 특유의 불맛.</p>
+      <div class="chips"><span class="chip">보통 가격</span></div>
+      <p class="addr">📍 Mecidiye, Değirmen Sk. · <a href="https://maps.google.com/?cid=10997171929008964504" target="_blank" rel="noopener">지도 열기</a></p>
+     </li>
+     <li>
+      <div class="top"><span class="nm"><a href="https://maps.google.com/?cid=5564318819867199419" target="_blank" rel="noopener">🧇 Tarihi Ortaköy Waffle</a></span><span class="stars">★ 4.7 <em>(127)</em></span></div>
+      <p>쿰피르 옆 와플. 초콜릿·과일·피스타치오 토핑 — 쿰피르와 반씩 나눠 드세요.</p>
+      <div class="chips"><span class="chip">저렴</span><span class="chip">디저트</span></div>
+      <p class="addr">📍 Mecidiye, Ortaköy · <a href="https://maps.google.com/?cid=5564318819867199419" target="_blank" rel="noopener">지도 열기</a></p>
+     </li>
+    </ul>
+   </div>
+  </div>
+ </div>
+
+ <!-- ===== E 유람 & Asya Yakası ===== -->
+ <div role="tabpanel" id="zpanel-e" aria-labelledby="ztab-e" hidden>
+  <div class="zhead">
+   <p><b>가는 법</b> · Eminönü 부두는 Sirkeci에서 <b>걸어서 8분</b>(Mısır Çarşısı 옆). Kadıköy는 <b>B1 Marmaray → M4</b>로 가거나, Eminönü 부두에서 <b>배</b>로 건너갈 수 있습니다.</p>
+   <p><b>좋은 때</b> · <b>돌아오기 전 마지막</b>. 짧은 유람은 <b>Eminönü 14:40</b> 하루 한 편(겨울)입니다.</p>
+  </div>
+  <div class="gal">
+   <figure><img src="images/bosphorus-ferry.jpg" loading="lazy" decoding="async" width="1200" height="839" alt="Boğaz의 페리"><figcaption>Boğaz의 페리. İstanbulkart 한 장으로 탑니다.</figcaption></figure>
+   <figure><img src="images/kebab.jpg" loading="lazy" decoding="async" width="1200" height="548" alt="Adana 케밥과 불구르"><figcaption>Adana 케밥과 불구르. Kadıköy 저녁에 한 접시.</figcaption></figure>
+   <figure><img src="images/lokum.jpg" loading="lazy" decoding="async" width="1200" height="900" alt="İstanbul 로쿰 가게"><figcaption>İstanbul 로쿰 가게. 무게로 사서 선물하면 좋습니다.</figcaption></figure>
+  </div>
+  <div class="zone">
+   <div>
+    <h3>Boğaz 유람선 (Şehir Hatları)</h3>
+    <div class="tblwrap scroll"><table class="stack">
+     <thead><tr><th>코스</th><th>출발</th><th>시간</th><th class="num">요금(외국인)</th></tr></thead>
+     <tbody>
+      <tr><td data-l="코스"><b>짧은 Boğaz 유람</b><br><span class="sm">Kısa Boğaz Turu</span></td><td data-l="출발"><b>Eminönü 14:40</b><br><span class="sm">Üsküdar 14:55 · Ortaköy 15:10에서 손님을 태움</span></td><td data-l="시간">약 <b>2시간</b><br><span class="sm">Ortaköy 이후 정차 없음</span></td><td data-l="요금" class="num"><b>340 TL</b><br><span class="sm">터키 시민 170 TL</span></td></tr>
+      <tr><td data-l="코스"><b>긴 Boğaz 유람</b><br><span class="sm">Uzun Boğaz Turu</span></td><td data-l="출발">Eminönü <b>10:35</b> → 16:40 귀항</td><td data-l="시간">약 6시간</td><td data-l="요금" class="num"><b>640 TL</b> 왕복</td></tr>
+     </tbody>
+    </table></div>
+    <p class="sm mut" style="margin-top:10px">겨울에는 짧은 유람이 <b>하루 한 편(14:40)</b>뿐입니다. 여름·공휴일에는 16:45 추가편이 있습니다(공휴일만). 표는 Eminönü 매표소나 <a href="https://www.sehirhatlari.istanbul" target="_blank" rel="noopener">sehirhatlari.istanbul</a>에서 삽니다. <b>İstanbulkart로는 안 됩니다</b>(따로 표를 사야 합니다). 파도가 높으면 배가 안 뜨니 당일 아침에 한 번 더 확인하세요.</p>
+    <div class="alert"><b>Ortaköy에서 내릴 수 있는지는 공식 안내에 없습니다.</b> 공식 시간표상 이 배는 Eminönü 14:40 → Üsküdar 14:55 → <b>Ortaköy 15:10에서 손님을 태운 뒤</b> 정차 없이 돌아 <b>Eminönü로 귀항(16:40경)</b>합니다. Ortaköy에서 내리는 코스를 원하면 <b>매표소에서 미리 확인</b>하세요 — 안 되면 16:40 Eminönü에서 내려 <b>T1·22번으로 Ortaköy(약 30분)</b>로 가면 됩니다.</div>
+
+    <h3 style="margin-top:20px">Asya Yakası — 돌아오기 전 한 끼</h3>
+    <div class="tblwrap scroll"><table class="stack">
+     <thead><tr><th>장소</th><th>무엇</th><th>가는 법</th></tr></thead>
+     <tbody>
+      <tr><td data-l="장소"><b>Kadıköy 먹자골목</b><br><span class="sm">Çarşı</span></td><td data-l="무엇">Çiya Sofrası·Baylan</td><td data-l="가는 법">B1 Marmaray → Ayrılık Çeşmesi → <b>M4</b> Kadıköy</td></tr>
+      <tr><td data-l="장소"><b>Üsküdar 선착장</b></td><td data-l="무엇">Kanaat Lokantası</td><td data-l="가는 법">페리 또는 B1 Üsküdar</td></tr>
+      <tr><td data-l="장소"><b>Harem (귀가)</b></td><td data-l="무엇">🟢 초록선 Efe Tur·Asya Tur 터미널</td><td data-l="가는 법">Üsküdar에서 <b>택시 5분</b></td></tr>
+     </tbody>
+    </table></div>
+    <p class="sm mut" style="margin-top:10px">Kadıköy·Üsküdar 모두 <b>18~19시에 들러 저녁을 먹고 Harem으로 넘어가면</b> 귀가가 편합니다. <b>21:00 이후에는 Sirkeci–Harem 배가 없으므로</b> Üsküdar 쪽으로 나와야 합니다.</p>
+   </div>
+   <div>
+    <h3>먹을 곳 — Asya Yakası 3곳</h3>
+    <ul class="rst">
+     <li>
+      <div class="top"><span class="nm">🍲 Çiya Sofrası</span><span class="stars">★ 4.0 <em>(14,227)</em></span></div>
+      <p>Kadıköy, Anadolu 향토음식. 지역별 가정식을 작은 접시로 골라 먹습니다.</p>
+      <div class="chips"><span class="chip">향토음식</span><span class="chip">Kadıköy</span></div>
+      <p class="addr">📍 Caferağa, Kadıköy (Çarşı 안) · <a href="https://www.google.com/maps/search/%C3%87iya+Sofras%C4%B1+Kad%C4%B1k%C3%B6y" target="_blank" rel="noopener">지도에서 찾기</a></p>
+     </li>
+     <li>
+      <div class="top"><span class="nm">☕ Baylan</span><span class="stars">★ 4.2 <em>(4,689)</em></span></div>
+      <p>Kadıköy, 1961년 카페. 푸딩·커피, 오래된 실내.</p>
+      <div class="chips"><span class="chip">1961년</span><span class="chip">카페</span></div>
+      <p class="addr">📍 Caferağa, Kadıköy · <a href="https://www.google.com/maps/search/Baylan+Kad%C4%B1k%C3%B6y" target="_blank" rel="noopener">지도에서 찾기</a></p>
+     </li>
+     <li>
+      <div class="top"><span class="nm">🍽️ Kanaat Lokantası</span><span class="stars">★ 3.7 <em>(7,234)</em></span></div>
+      <p>Üsküdar, 1933년부터의 가정식. Kadıköy·Eminönü에서는 B1 Marmaray로 이동.</p>
+      <div class="chips"><span class="chip">1933년</span><span class="chip">가정식</span></div>
+      <p class="addr">📍 Mimar Sinan, Üsküdar · <a href="https://www.google.com/maps/search/Kanaat+Lokantas%C4%B1+%C3%9Csk%C3%BCdar" target="_blank" rel="noopener">지도에서 찾기</a></p>
+     </li>
+    </ul>
+   </div>
+  </div>
+ </div>
+</div></section>
+
+<!-- ================= 하루 코스 ================= -->
+<section class="band" id="courses"><div class="wrap">
+ <h2>하루 코스 세 가지</h2>
+ <p class="mut lead">어느 노선으로 들어와서 어디를 볼지 묶은 하루 일정입니다. 위의 탭을 눌러 바꿔 볼 수 있습니다. 시각은 <b>Sirkeci에 도착한 때</b>를 기준으로 적었습니다.</p>
+ <div class="tabs" role="tablist" aria-label="하루 코스 선택" id="cTabs">
+  <button role="tab" id="ctab-a" aria-controls="cpanel-a" aria-selected="true">A 구시가지 집중 (토)</button>
+  <button role="tab" id="ctab-b" aria-controls="cpanel-b" aria-selected="false">B 신시가지+Beşiktaş (일)</button>
+  <button role="tab" id="ctab-c" aria-controls="cpanel-c" aria-selected="false">C 유람선+Asya Yakası (일)</button>
+ </div>
+
+ <div role="tabpanel" id="cpanel-a" aria-labelledby="ctab-a">
+  <div class="card">
+   <ul class="sched">
+    <li><b>04:20</b><span>게스트하우스 → Otogar (택시 약 15분) <span class="sm mut">· 트램 첫차가 06:05라 이 시간엔 택시</span></span></li>
+    <li><b>04:40</b><span><b>🔵 파란선 200번 버스 첫차</b> (Otogar 출발 · 막차 23:30) — 90~100분</span></li>
+    <li><b>06:15</b><span>Kartal 도착 → İstanbulkart 구입</span></li>
+    <li><b>06:30</b><span>M4 → Ayrılık Çeşmesi → <b>B1 → Sirkeci</b> (75분)</span></li>
+    <li><b>07:45</b><span>Sultanahmet 도착 → 아침 산책·조식 <span class="sm mut">· Sultanahmet Camii 08:30 개장</span></span></li>
+    <li><b>08:30</b><span>Sultanahmet Camii (무료)</span></li>
+    <li><b>09:30</b><span>Ayasofya (2층 25 EUR, 1층은 예배자 전용)</span></li>
+    <li><b>11:00</b><span>Topkapı Sarayı (2,750 TL, 화 휴관)</span></li>
+    <li><b>13:00</b><span>쾨프테 점심 (Selim Usta)</span></li>
+    <li><b>14:00</b><span>Yerebatan Sarnıcı (요금 현장 확인)</span></li>
+    <li><b>15:30</b><span>Kapalıçarşı (일 휴무 · 19:00 폐장)</span></li>
+    <li><b>17:00</b><span>Mısır Çarşısı → Eminönü</span></li>
+    <li><b>18:00</b><span>T1 Karaköy → Galata Kulesi·바클라바</span></li>
+    <li><b>19:15</b><span>저녁 → T1 Sirkeci 선착장</span></li>
+    <li><b>19:45</b><span><b>🟢 초록선 Sirkeci → Harem 배</b> (20분 · Harem 20:05) <span class="sm mut">· Sirkeci 막배 21:00</span></span></li>
+    <li><b>20:30</b><span><b>🟢 초록선 Efe Tur·Asya Tur 20:30 차</b> → İzmit 21:30 <span class="sm mut">· Asya Tur는 이게 막차, Efe Tur는 22:00 막차도</span></span></li>
+    <li><b>21:50</b><span>Efetur Yenidoğan 타는 곳 → 숙소 (택시 15~20분)</span></li>
+   </ul>
+   <div class="alert tip" style="margin-bottom:0"><b>🔵 파란선 대신 🟢 초록선(버스+배)으로 가려면:</b> 숙소 <b>06:15 택시</b> → Efe Tur 시내 영업소 06:40 → 무료 셔틀버스 → Efetur Yenidoğan <b>07:00 버스</b> → Harem → 배 → <b>Sirkeci 09:00</b>. 파란선보다 1시간 40분 늦게 시작하지만 그만큼 더 잘 수 있습니다.</div>
+   <div class="alert" style="margin-bottom:0"><b>귀가 안전선:</b> Sirkeci에서 <b>19:45 이전</b> 배를 타면 Harem <b>20:30 차</b>를 탑니다. 그보다 늦으면 Efe Tur <b>22:00</b> 차(İzmit 23:00). <b>Sirkeci 막배는 21:00</b>이므로 그 뒤에는 Üsküdar 우회로.</div>
+  </div>
+ </div>
+
+ <div role="tabpanel" id="cpanel-b" aria-labelledby="ctab-b" hidden>
+  <div class="card">
+   <ul class="sched">
+    <li><b>06:15</b><span>숙소에서 <b>택시</b>로 출발 → Efe Tur 시내 영업소 06:30 → 무료 셔틀버스 → Efetur Yenidoğan <span class="sm mut">· 트램 첫차가 06:05라 07:00 버스에는 택시가 필요합니다</span></span></li>
+    <li><b>07:00</b><span><b>🟢 초록선 Efe Tur·Asya Tur</b> → Harem (약 1시간) → 배 20분 → <b>Sirkeci 09:00</b></span></li>
+    <li><b>09:30</b><span>T1 Kabataş → Beşiktaş 아침 골목 (10:00)</span></li>
+    <li><b>11:30</b><span>Dolmabahçe Sarayı (일요일 정상 운영, 2,000 TL, 2시간)</span></li>
+    <li><b>14:00</b><span>DT1 Ortaköy → 쿰피르 점심</span></li>
+    <li><b>16:00</b><span>T1·F1 Taksim → İstiklal → Galata Kulesi</span></li>
+    <li><b>18:00</b><span>Karaköy 해질녘</span></li>
+    <li><b>20:00</b><span>Sirkeci → Harem 배 → 🟢 22:00 버스</span></li>
+   </ul>
+   <p class="sm mut">이 코스는 <b>일요일</b>에 맞춘 것입니다. 월요일에는 Dolmabahçe가 문을 닫습니다.</p>
+  </div>
+ </div>
+
+ <div role="tabpanel" id="cpanel-c" aria-labelledby="ctab-c" hidden>
+  <div class="card">
+   <ul class="sched">
+    <li><b>07:00</b><span><b>🟢 초록선 Efe Tur·Asya Tur</b> → Harem → 배 → Sirkeci 09:00</span></li>
+    <li><b>09:00</b><span>Sirkeci 도착 → Mısır Çarşısı</span></li>
+    <li><b>11:00</b><span>Eminönü → Sirkeci <b>B1</b> → Ayrılık Çeşmesi <b>M4</b> → Kadıköy (점심 Çiya)</span></li>
+    <li><b>13:20</b><span>Kadıköy → <b>M4</b> Ayrılık Çeşmesi → <b>B1</b> Sirkeci → Eminönü (14:20까지 표를 사고 배에 오릅니다)</span></li>
+    <li><b>14:40</b><span><b>짧은 Boğaz 유람선</b> (340 TL, 2시간 · Ortaköy에서 손님을 태우고 정차 없이 돌아옵니다)</span></li>
+    <li><b>16:40경</b><span><b>Eminönü 귀항</b> → T1 Kabataş → 22번 Ortaköy (약 30분)</span></li>
+    <li><b>17:30</b><span>Ortaköy 산책·와플·일몰</span></li>
+    <li><b>19:00</b><span>22번 Kabataş → T1 Sirkeci</span></li>
+    <li><b>19:45</b><span><b>🟢 Sirkeci → Harem 배 → 20:30 버스</b> (배를 놓치면 Efe Tur 22:00)</span></li>
+   </ul>
+   <p class="sm mut">유람선에서 <b>Ortaköy 하차가 되는지는 공식 안내에 없습니다.</b> 매표소에서 먼저 물어보고, 안 되면 위처럼 Eminönü로 돌아와 T1·22번으로 Ortaköy에 가면 됩니다. 풍랑이 심하면 결항합니다.</p>
+   <p class="sm mut" style="margin-bottom:0">돌아오는 배를 놓쳤다면 <b>Marmaray로 Üsküdar(1정거장) → 택시 5분 → Harem</b>.</p>
+  </div>
+ </div>
+</div></section>
+
+<!-- ================= 비용 ================= -->
+<section class="band" id="money" style="background:var(--pan)"><div class="wrap">
+ <h2>하루 비용: 궁전 하나와 탑까지 넣으면 1인 약 4,000~5,500 TL + 55 EUR</h2>
+ <p class="mut lead">유로로 적힌 입장료(Ayasofya·Galata Kulesi)는 카드로 내면 됩니다. 청구서에는 원화로 찍힙니다.</p>
+ <div class="zone">
+  <div>
+   <h3>하루 비용 (1인, 2026년 11월)</h3>
+   <div class="tblwrap"><table>
+    <tbody>
+     <tr><td>🟢 Harem행 버스 왕복 (Efe Tur/Asya Tur)</td><td class="num nw"><b>200~400 TL</b></td></tr>
+     <tr><td>🟢 Harem↔Sirkeci 배 왕복</td><td class="num nw">약 110 TL</td></tr>
+     <tr><td>İstanbulkart + 충전</td><td class="num nw">165 + 약 250 TL</td></tr>
+     <tr><td>Ayasofya 2층 (외국인)</td><td class="num nw">25 EUR</td></tr>
+     <tr><td>Topkapı 복합권</td><td class="num nw">2,750 TL</td></tr>
+     <tr><td>Dolmabahçe</td><td class="num nw">2,000 TL</td></tr>
+     <tr><td>Galata Kulesi</td><td class="num nw">30 EUR</td></tr>
+     <tr><td>짧은 Boğaz 유람</td><td class="num nw">340 TL</td></tr>
+     <tr><td>점심·저녁 (2끼)</td><td class="num nw">600~1,200 TL</td></tr>
+     <tr><td><b>합계 (궁전은 둘 중 하나만 + 탑 포함)</b></td><td class="num"><b>약 4,000~5,500 TL + 55 EUR</b></td></tr>
+    </tbody>
+   </table></div>
+   <p class="sm mut" style="margin:8px 0 0">궁전을 <b>두 곳 다</b> 가면 2,000~2,750 TL가 더 듭니다. 점심을 싸게 먹으면 그만큼 줄어듭니다.</p>
+  </div>
+  <div>
+   <div class="card">
+    <h3>İstanbulkart, 사야 할까?</h3>
+    <p style="margin:0">카드값은 <b class="nw">165 TL</b>(환불 불가). 비접촉 신용카드로 바로 타면 <span class="nw">65,00 TL</span>, İstanbulkart로 타면 <span class="nw">46,20 TL</span>이라 한 번에 <b class="nw">18,80 TL</b>을 아낍니다. 즉 <b>165 ÷ 18,80 ≈ 8.8 → 약 9번</b>을 타야 카드값이 본전입니다. 갈아탈 때 할인(1차 <span class="nw">34,40 TL</span>, 2차 <span class="nw">26,42 TL</span>)이 붙는 구간이 많으면 <b>5~7번</b>으로 줄어듭니다.</p>
+    <p class="sm mut" style="margin:10px 0 0">→ 하루 주말 나들이(3~5번 타기)로는 본전을 못 뽑습니다. 다음에 또 쓸 게 아니면 비접촉 신용카드가 간단합니다. 며칠 묶으며 여러 번 탈 때만 카드가 유리합니다. Harem 배를 왕복하고 트램·버스를 몇 번 타면 대개 넘습니다.</p>
+   </div>
+   <div class="alert" style="margin-top:12px"><b>Marmaray 주의:</b> 탈 때 가장 비싼 요금이 먼저 빠지고, <b>내릴 때도 카드를 대야</b> 차액이 돌아옵니다.</div>
+   <div class="card" style="margin-top:12px">
+    <h3>교통 요금표 (2026년 7월 20일)</h3>
+    <div class="tblwrap"><table>
+     <tbody>
+      <tr><td>İstanbulkart 1회 (지하철·트램·버스)</td><td class="num nw"><b>46,20 TL</b></td></tr>
+      <tr><td>첫 번째 갈아타기 (2시간 안)</td><td class="num nw">34,40 TL</td></tr>
+      <tr><td>두 번째 갈아타기</td><td class="num nw">26,42 TL</td></tr>
+      <tr><td>비접촉 신용카드 바로 타기</td><td class="num">65,00 TL <span class="sm mut">(갈아탈 때 할인 없음)</span></td></tr>
+      <tr><td>Marmaray (거리별)</td><td class="num nw">37,40 ~ 82,17 TL</td></tr>
+      <tr><td>페리 Harem↔Sirkeci</td><td class="num nw">54,33 TL</td></tr>
+     </tbody>
+    </table></div>
+   </div>
+  </div>
+ </div>
+</div></section>
+
+<!-- ================= 터키어 ================= -->
+<section class="band" id="talk"><div class="wrap">
+ <h2>터키어 한 줄 — 누르면 복사됩니다</h2>
+ <p class="mut lead">택시 기사님·매표소·식당에서 이 화면을 그대로 보여 주면 됩니다. 눌러서 복사한 뒤 메모장에 붙여 넣어도 됩니다.</p>
+ <div class="phr" id="phr">
+  <button type="button" data-tr="Harem'e iki kişi"><span class="ko">Harem까지 두 명이요</span><span class="tr">Harem'e iki kişi</span><span class="cp">눌러서 복사</span></button>
+  <button type="button" data-tr="Bu otobüs Harem'e gidiyor mu?"><span class="ko">Harem 가는 버스인가요?</span><span class="tr">Bu otobüs Harem'e gidiyor mu?</span><span class="cp">눌러서 복사</span></button>
+  <button type="button" data-tr="Servis nereden kalkıyor?"><span class="ko">무료 셔틀버스는 어디서 출발하나요?</span><span class="tr">Servis nereden kalkıyor?</span><span class="cp">눌러서 복사</span></button>
+  <button type="button" data-tr="Saat kaçta kalkıyor?"><span class="ko">몇 시에 출발하나요?</span><span class="tr">Saat kaçta kalkıyor?</span><span class="cp">눌러서 복사</span></button>
+  <button type="button" data-tr="Bilet almak istiyorum"><span class="ko">표를 사고 싶어요</span><span class="tr">Bilet almak istiyorum</span><span class="cp">눌러서 복사</span></button>
+  <button type="button" data-tr="Servis nereden kalkıyor?"><span class="ko">무료 셔틀버스는 어디서 출발하나요?</span><span class="tr">Servis nereden kalkıyor?</span><span class="cp">눌러서 복사</span></button>
+  <button type="button" data-tr="Kartal Metro'ya iki kişi"><span class="ko">Kartal 메트로까지 두 명이요</span><span class="tr">Kartal Metro'ya iki kişi</span><span class="cp">눌러서 복사</span></button>
+  <button type="button" data-tr="İzmit Otogar'a gidelim"><span class="ko">İzmit Otogar까지 가 주세요</span><span class="tr">İzmit Otogar'a gidelim</span><span class="cp">눌러서 복사</span></button>
+  <button type="button" data-tr="Efetur Yenidoğan'a gidelim"><span class="ko"><b>Efetur Yenidoğan</b> 타는 곳으로 가 주세요</span><span class="tr">Efetur Yenidoğan'a gidelim</span><span class="cp">눌러서 복사</span></button>
+  <button type="button" data-tr="İstanbul değil, İzmit'teki Efe Tur Kuruçeşme"><span class="ko"><b>İstanbul이 아니라 İzmit</b>의 Efe Tur Kuruçeşme입니다</span><span class="tr">İstanbul değil, İzmit'teki Efe Tur Kuruçeşme</span><span class="cp">눌러서 복사</span></button>
+  <button type="button" data-tr="Bu otobüs Kartal'a gidiyor mu?"><span class="ko">이 버스 Kartal에 가나요?</span><span class="tr">Bu otobüs Kartal'a gidiyor mu?</span><span class="cp">눌러서 복사</span></button>
+  <button type="button" data-tr="Bir İstanbulkart lütfen"><span class="ko">İstanbulkart 하나 주세요</span><span class="tr">Bir İstanbulkart lütfen</span><span class="cp">눌러서 복사</span></button>
+  <button type="button" data-tr="Yükleme yapabilir misiniz?"><span class="ko">충전해 주세요</span><span class="tr">Yükleme yapabilir misiniz?</span><span class="cp">눌러서 복사</span></button>
+  <button type="button" data-tr="Bir porsiyon köfte lütfen"><span class="ko"><b>쾨프테 한 접시</b> 주세요</span><span class="tr">Bir porsiyon köfte lütfen</span><span class="cp">눌러서 복사</span></button>
+  <button type="button" data-tr="Bir kumpir, her şeyden olsun"><span class="ko"><b>쿰피르 하나, 토핑은 다</b> 넣어 주세요</span><span class="tr">Bir kumpir, her şeyden olsun</span><span class="cp">눌러서 복사</span></button>
+  <button type="button" data-tr="Kaymak var mı?"><span class="ko">카이막 있어요?</span><span class="tr">Kaymak var mı?</span><span class="cp">눌러서 복사</span></button>
+  <button type="button" data-tr="Hesap lütfen"><span class="ko">계산해 주세요</span><span class="tr">Hesap lütfen</span><span class="cp">눌러서 복사</span></button>
+  <button type="button" data-tr="Bu ne kadar?"><span class="ko">이거 얼마예요?</span><span class="tr">Bu ne kadar?</span><span class="cp">눌러서 복사</span></button>
+  <button type="button" data-tr="Tuvalet nerede?"><span class="ko">화장실이 어디예요?</span><span class="tr">Tuvalet nerede?</span><span class="cp">눌러서 복사</span></button>
+  <button type="button" data-tr="Yardımınız için teşekkürler"><span class="ko">도와주셔서 감사합니다</span><span class="tr">Yardımınız için teşekkürler</span><span class="cp">눌러서 복사</span></button>
+ </div>
+ <p class="sm" id="copied" aria-live="polite" style="color:var(--tea);font-weight:700"></p>
+</div></section>
+
+<!-- ================= 출발 전 확인 ================= -->
+<section class="band" id="check" style="background:var(--pan)"><div class="wrap">
+ <h2>출발 전 확인: 요금과 시각은 자주 바뀝니다</h2>
+ <div class="grid3">
+  <div class="card">
+   <h3>현장에서 다시 볼 것</h3>
+   <ol class="sm" style="padding-left:1.2em;margin:0">
+    <li><b>🟢 Efe Tur·Asya Tur 요금·시각</b> — 예약 화면에 뜬 값이 가장 정확합니다.</li>
+    <li><b>🔵 200번 요금</b> — 2026년 5월에 올라 180 TL입니다. 탈 때 단말기에 뜨는 금액을 보세요.</li>
+    <li><b>🔵 200번 심야차(00:30~03:30)</b> — 날마다 다를 수 있습니다.</li>
+    <li><b>Yerebatan Sarnıcı 요금</b> — 관리하는 곳이 바뀌어 공식 요금이 아직 안 나왔습니다.</li>
+    <li><b>Dolmabahçe·Topkapı 요금</b> — 궁전을 관리하는 곳이 1년에 2~3번 값을 올립니다.</li>
+    <li><b>Boğaz 유람선</b> — 계절·요일·파도에 따라 운항을 취소합니다.</li>
+    <li><b>🔴·🟣 기차표</b> — 주말에는 일찍 팔립니다. 2~3일 전에 예매하세요.</li>
+    <li><b>🔴 22:47 Ankara Ekspresi İzmit 구간 요금</b> — 전체 구간 요금만 공개되어 있습니다. 역에서 확인하세요.</li>
+    <li><b>İstanbulkart 요금·카드값</b> — 7월 20일 인상분. 연말·연초에 또 오를 수 있음.</li>
+    <li><b>Sirkeci↔Harem 배 막시간</b> — 공식 21:00, 23:00까지라는 안내도 있어 당일 부두에서 확인.</li>
+    <li><b>DT1·40T 버스 노선</b> — 둘 다 같은 길을 도는 버스. DT1은 일부 시간대 Ortaköy 미경유(시간표 B).</li>
+   </ol>
+  </div>
+  <div class="card">
+   <h3>공식 사이트 · 앱</h3>
+   <ul style="margin:0;padding-left:1.1em;font-size:15px">
+    <li>🟢 Efe Tur <a href="https://www.efetur.com.tr" target="_blank" rel="noopener">efetur.com.tr</a></li>
+    <li>🟢 Asya Tur <a href="https://www.asyatur.com.tr" target="_blank" rel="noopener">asyatur.com.tr</a></li>
+    <li>버스 비교·예매 <a href="https://www.obilet.com" target="_blank" rel="noopener">obilet.com</a> (영어)</li>
+    <li>🔴·🟣 기차 <a href="https://ebilet.tcddtasimacilik.gov.tr" target="_blank" rel="noopener">ebilet.tcddtasimacilik.gov.tr</a> (여권 필요)</li>
+    <li>배·유람선 <a href="https://www.sehirhatlari.istanbul" target="_blank" rel="noopener">sehirhatlari.istanbul</a></li>
+    <li>노선도 <a href="https://www.metro.istanbul" target="_blank" rel="noopener">metro.istanbul</a></li>
+   </ul>
+  </div>
+  <div class="card">
+   <h3>손님이 자주 하는 실수 5가지</h3>
+   <ol class="sm" style="margin:0;padding-left:1.2em">
+    <li><b>Otogar에서 초록선 버스를 기다림</b> — 오지 않습니다. 타는 곳은 <b>Efetur Yenidoğan</b>입니다.</li>
+    <li><b>트램으로 07:00 버스를 타려 함</b> — 첫차가 06:05라 늦습니다. <b>택시</b>로 가세요.</li>
+    <li><b>Marmaray에서 내릴 때 카드를 안 댐</b> — 최대 요금이 나옵니다. 내릴 때도 꼭 대세요.</li>
+    <li><b>Sirkeci 배 시간을 놓침</b> — 마지막 배는 <b>21:00</b>입니다. 19:45 배를 기준으로 움직이세요.</li>
+    <li><b>YHT 표를 당일에 삼</b> — 주말은 일찍 팔립니다. <b>2~3일 전에 여권번호로</b> 예매하세요.</li>
+   </ol>
+  </div>
+ </div>
+</div></section>
+
+<!-- ================= 사진 출처 ================= -->
+<footer class="band"><div class="wrap">
+ <p style="margin:0"><b>이레네 게스트하우스 &amp; 레스토랑</b> · 알리카흐야, 이즈미트</p>
+ <p style="margin:6px 0 0"><a href="../index.html" style="font-weight:700">← 이레네 게스트하우스 홈으로</a></p>
+ <p style="margin:4px 0 0" class="sm mut">경로 지도: 지도 데이터 © <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">OpenStreetMap 기여자</a> (ODbL), 경로선은 대략적인 노선입니다. 즐거운 여행 되세요. 요금·시간표는 바뀔 수 있으니 예약 화면과 현장 안내를 한 번 더 확인해 주세요.</p>
+</div></footer>
+
+<script>
+(function(){
+  "use strict";
+  var root=document.documentElement;
+
+  /* ---------- 라이트 / 다크 ---------- */
+  var tb=document.getElementById('themeBtn');
+  function stored(){ try{return localStorage.getItem('ireneTheme');}catch(e){return null;} }
+  function save(v){ try{localStorage.setItem('ireneTheme',v);}catch(e){} }
+  function current(){ return root.getAttribute('data-theme') || (matchMedia('(prefers-color-scheme:dark)').matches?'dark':'light'); }
+  function paint(){ var d=current()==='dark'; tb.setAttribute('aria-label', d?'라이트 모드로 바꾸기':'다크 모드로 바꾸기'); }
+  var st=stored(); root.setAttribute('data-theme', (st==='light'||st==='dark')?st:(matchMedia('(prefers-color-scheme:dark)').matches?'dark':'light'));
+  paint();
+  tb.addEventListener('click',function(){ var n=current()==='dark'?'light':'dark'; root.setAttribute('data-theme',n); save(n); paint(); });
+
+  /* ---------- 인쇄 ---------- */
+  if(/[?&]print/.test(location.search)){ document.querySelectorAll('details').forEach(function(d){ d.open=true; }); }
+  document.getElementById('printBtn').addEventListener('click',function(){ window.print(); });
+  var opened=[];
+  window.addEventListener('beforeprint',function(){
+    opened=[];
+    document.querySelectorAll('details:not([open])').forEach(function(d){ opened.push(d); d.open=true; });
+  });
+  window.addEventListener('afterprint',function(){ opened.forEach(function(d){ d.open=false; }); opened=[]; });
+
+  /* ---------- 탭 ---------- */
+  function initTabs(barId){
+    var bar=document.getElementById(barId); if(!bar) return;
+    var btns=[].slice.call(bar.querySelectorAll('[role=tab]'));
+    function show(i){
+      btns.forEach(function(b,j){
+        var on=j===i;
+        b.setAttribute('aria-selected', on?'true':'false');
+        b.tabIndex = on?0:-1;
+        var p=document.getElementById(b.getAttribute('aria-controls'));
+        if(p){ if(on) p.removeAttribute('hidden'); else p.setAttribute('hidden',''); }
+      });
+    }
+    bar.addEventListener('click',function(e){
+      var b=e.target.closest('[role=tab]'); if(!b) return;
+      show(btns.indexOf(b));
+    });
+    bar.addEventListener('keydown',function(e){
+      var i=btns.indexOf(document.activeElement); if(i<0) return;
+      var n=i;
+      if(e.key==='ArrowRight') n=(i+1)%btns.length;
+      else if(e.key==='ArrowLeft') n=(i-1+btns.length)%btns.length;
+      else if(e.key==='Home') n=0;
+      else if(e.key==='End') n=btns.length-1;
+      else return;
+      e.preventDefault(); show(n); btns[n].focus();
+    });
+    show(0);
+  }
+  initTabs('zTabs'); initTabs('cTabs');
+
+  /* ---------- 터키어 복사 ---------- */
+  var out=document.getElementById('copied');
+  function flash(msg){ out.textContent=msg; clearTimeout(flash.t); flash.t=setTimeout(function(){ out.textContent=''; },4000); }
+  function copyText(t){
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      return navigator.clipboard.writeText(t);
+    }
+    return new Promise(function(res,rej){
+      var ta=document.createElement('textarea'); ta.value=t; ta.setAttribute('readonly',''); ta.style.position='fixed'; ta.style.top='-1000px';
+      document.body.appendChild(ta); ta.select();
+      try{ var ok=document.execCommand('copy'); ta.remove(); ok?res():rej(new Error('execCommand')); }
+      catch(err){ ta.remove(); rej(err); }
+    });
+  }
+  var phr=document.getElementById('phr');
+  if(phr){
+    phr.addEventListener('click',function(e){
+      var b=e.target.closest('button[data-tr]'); if(!b) return;
+      var t=b.getAttribute('data-tr');
+      copyText(t).then(function(){ flash('복사했어요: '+t); })
+        .catch(function(){ flash('복사가 안 되면 화면을 그대로 보여 주세요: '+t); });
+    });
+  }
+
+  /* ---------- 목차 현재 위치 ---------- */
+  var links=[].slice.call(document.querySelectorAll('nav.toc .links a'));
+  if('IntersectionObserver' in window && links.length){
+    var map={};
+    links.forEach(function(a){ var el=document.querySelector(a.getAttribute('href')); if(el) map[el.id]=a; });
+    var io=new IntersectionObserver(function(es){
+      es.forEach(function(en){
+        if(en.isIntersecting){
+          links.forEach(function(a){ a.classList.remove('on'); });
+          var a=map[en.target.id];
+          if(a){ a.classList.add('on');
+            var box=document.querySelector('nav.toc .links');
+            if(box && box.scrollWidth>box.clientWidth){
+              if(a.offsetLeft<box.scrollLeft || a.offsetLeft+a.offsetWidth>box.scrollLeft+box.clientWidth){
+                box.scrollLeft=Math.max(0,a.offsetLeft-70);
+              }
+            }
+          }
+        }
+      });
+    },{rootMargin:'-45% 0px -50% 0px'});
+    Object.keys(map).forEach(function(id){ io.observe(document.getElementById(id)); });
+  }
+})();
+</script>
+<!-- 사진 출처(내부 기록용, 화면·인쇄에 나오지 않음): tram-t1.jpg: AlphaBetaGamma · CC BY 4.0 | marmaray.jpg: Iett guy · CC BY 4.0 | bosphorus-ferry.jpg: Acediscovery · CC BY 4.0 | hagia-sophia.jpg: Radosław Botev · CC BY 3.0 pl | galata-tower.jpg: Hamdigumus · CC0 | istiklal.jpg: David Berkowitz from New York, NY, USA · CC BY 2.0 | dolmabahce.jpg: ArildV · CC BY 3.0 | dolmabahce-palace.jpg: Mostafameraji · CC0 | ortakoy-mosque.jpg: flowcomm · CC BY 2.0 | grand-bazaar.jpg: Nicolas Vigier · CC0 | spice-bazaar.jpg: Joseolgon · CC BY 4.0 | kofte.jpg: Strawberrypotato · CC BY 4.0 | kebab.jpg: Sandstein · CC BY 3.0 | baklava.jpg: Missvain · CC BY 4.0 | kumpir.jpg: Zorro2212 · CC BY 3.0 | lokum.jpg: l0da_ralta · CC BY 2.0 | taksim.jpg: Joseolgon · CC BY 4.0 | breakfast.jpg: Jorge Franganillo · CC BY 2.0 | ortakoy-square.jpg: flowcomm · CC BY 2.0 | istanbul-rail-map.svg: 이레네 게스트하우스 & 레스토랑 · 자체 제작 (Self-made) -->
+<script>
+{
+const GEO={"reg":{"w":1400,"h":750,"mpp":72.7,"land":"M334.0,390.3L331.7,394.3L337.7,399.7L337.7,392.7ZM333.3,356.3L330.7,358.0L322.7,358.0L320.3,360.3L313.0,356.3L311.3,357.3L312.3,360.3L307.0,360.3L305.7,355.7L304.0,355.3L303.0,358.7L305.0,362.0L301.0,366.7L301.7,374.7L299.0,378.0L297.3,390.7L301.3,397.3L300.7,399.0L305.3,399.7L306.3,401.3L301.0,406.3L297.0,406.7L299.3,411.3L305.3,411.3L306.7,409.3L312.0,410.0L311.3,405.3L313.7,401.7L312.7,386.7L321.3,376.7L328.7,363.7L332.3,361.7ZM282.3,345.0L278.0,342.0L272.0,345.0L272.7,348.7L269.7,356.3L261.0,359.0L256.3,358.3L256.0,366.0L262.3,367.7L263.0,364.0L266.7,360.3L271.3,365.3L281.7,364.3L286.0,357.0ZM233.3,340.3L235.3,345.0L231.7,347.7L230.0,353.3L234.0,353.3L236.0,356.3L239.7,357.7L244.7,357.3L249.3,351.7L247.0,346.7L247.3,342.3ZM228.0,298.0L224.0,297.3L215.0,300.0L217.3,307.3L221.7,311.0L221.0,314.7L229.0,313.7L233.7,310.0L231.7,302.7ZM170.3,124.3L179.7,139.0L179.3,152.3L181.7,154.0L177.3,156.3L179.3,158.3L183.0,158.3L183.7,161.3L181.0,163.0L186.7,165.0L189.3,171.3L195.3,173.0L193.3,177.7L185.3,178.0L181.3,183.0L188.7,183.0L191.3,187.3L193.0,197.3L203.0,195.7L207.7,193.0L214.0,201.7L211.7,210.7L209.3,211.7L207.0,210.3L205.0,212.7L205.7,215.7L212.3,213.3L216.7,217.3L220.3,212.0L224.0,211.7L237.3,222.7L246.3,222.0L250.7,229.3L254.0,231.7L257.0,231.3L263.0,236.7L268.3,234.0L273.3,239.3L275.7,236.3L277.7,239.7L282.7,242.3L286.3,250.3L293.0,254.0L292.3,260.7L298.0,269.0L301.0,269.7L300.0,285.0L305.7,283.7L309.3,289.3L315.3,289.3L321.7,296.3L326.7,307.7L330.7,310.0L334.3,316.3L349.7,318.0L352.3,321.3L366.0,329.7L369.0,334.0L369.3,339.3L381.7,341.3L386.3,339.0L387.3,341.3L391.3,340.0L400.0,344.7L405.0,343.0L407.0,346.3L414.0,350.3L417.7,350.0L423.0,355.3L426.7,356.0L430.0,363.3L439.0,363.0L442.0,357.0L447.7,358.0L464.0,367.3L466.3,372.3L474.7,379.3L468.3,384.3L468.7,386.7L476.0,388.3L477.7,385.3L485.0,383.3L488.0,386.7L493.7,386.0L497.0,388.7L499.7,387.3L507.3,402.0L503.3,405.7L499.7,404.7L496.7,407.7L497.0,412.0L493.3,418.7L487.7,420.0L481.0,413.7L478.0,407.7L480.7,402.0L480.7,397.0L477.7,397.3L472.7,410.7L479.7,414.0L476.7,418.7L483.3,423.0L490.3,424.0L496.3,422.0L500.0,416.7L504.7,418.0L506.0,419.7L504.7,430.3L500.0,433.0L492.7,430.7L487.7,436.7L487.7,439.7L480.3,442.3L480.0,445.7L476.7,449.7L470.0,447.3L464.3,450.0L468.0,459.7L466.3,466.3L473.3,462.7L471.0,457.7L475.0,454.0L484.0,452.7L488.7,449.7L495.7,452.7L499.7,450.7L507.7,451.7L509.3,447.0L515.7,446.7L518.0,451.3L521.7,451.0L527.0,453.7L533.3,448.0L536.7,450.0L537.0,445.0L541.7,445.7L545.0,444.0L553.7,450.0L556.3,454.3L561.7,455.7L565.0,458.7L571.3,471.3L568.3,476.3L573.0,478.7L571.7,485.7L566.7,487.3L559.3,483.0L556.0,492.3L562.7,493.7L566.3,490.3L571.0,493.7L575.0,501.7L577.3,517.7L574.0,519.7L573.3,522.3L576.0,525.7L578.3,539.3L589.0,535.7L595.3,538.0L597.7,541.7L602.7,540.0L606.7,541.7L608.7,539.3L618.0,542.7L620.3,542.3L621.3,540.0L626.7,541.7L627.3,538.7L636.0,532.0L648.7,524.7L657.7,523.3L663.3,517.3L671.0,519.7L680.0,516.7L683.3,519.0L690.0,519.7L704.0,514.0L710.0,514.7L714.0,510.0L728.0,505.7L738.7,499.3L743.7,503.7L747.7,501.7L752.0,503.3L755.3,508.7L758.7,510.3L758.0,513.0L760.7,513.7L760.3,516.3L763.7,519.7L769.7,520.7L772.7,518.7L774.7,523.0L779.0,522.7L781.0,527.7L785.3,526.3L787.0,523.0L791.7,524.3L789.3,521.7L792.7,518.3L798.0,518.7L807.0,513.0L813.3,515.0L814.7,520.3L817.3,517.0L819.3,521.3L834.7,521.7L839.3,519.0L846.0,521.0L845.7,517.3L848.7,511.7L851.3,512.0L854.7,508.7L858.7,508.0L862.7,503.7L868.7,503.3L873.7,498.3L884.3,497.0L891.3,499.0L906.0,509.7L908.7,507.3L910.7,508.7L915.3,507.3L917.7,504.7L921.7,506.7L928.7,506.7L933.7,503.7L940.7,503.0L945.3,504.0L947.0,506.7L957.7,505.0L959.7,506.3L959.7,510.7L979.7,510.7L985.0,506.0L987.0,510.3L992.0,509.7L1001.7,516.7L1016.0,514.7L1029.7,521.0L1034.3,527.0L1029.0,529.3L1028.3,531.7L1030.7,534.0L1038.0,532.3L1042.3,538.3L1046.0,539.7L1047.7,548.3L1059.7,558.7L1076.7,561.3L1081.7,554.7L1090.0,557.7L1097.0,551.0L1106.3,548.0L1120.7,548.0L1125.0,552.3L1129.7,552.7L1138.7,545.0L1138.0,549.0L1141.0,551.7L1143.3,550.3L1144.3,545.0L1149.7,547.7L1156.0,547.7L1159.0,544.0L1168.0,540.7L1171.7,535.3L1182.0,536.7L1186.3,533.3L1210.0,535.7L1233.3,529.3L1255.0,540.7L1259.3,551.3L1256.7,555.3L1257.0,560.7L1259.0,563.0L1259.0,568.0L1256.7,571.0L1258.3,572.7L1257.0,574.7L1258.3,580.3L1251.3,597.3L1245.7,597.0L1238.7,600.3L1234.7,599.0L1230.3,603.7L1225.0,602.3L1215.7,604.0L1208.7,598.3L1204.0,599.0L1198.7,602.7L1194.3,602.3L1189.0,599.0L1184.7,598.7L1183.3,600.7L1178.3,599.7L1178.0,596.0L1181.3,594.7L1174.3,595.0L1179.0,589.3L1173.7,582.3L1166.7,582.0L1163.0,583.7L1148.3,581.7L1131.0,591.7L1122.0,589.0L1117.0,585.0L1111.3,585.3L1111.0,588.7L1104.0,587.0L1103.0,585.0L1105.7,583.3L1106.0,580.3L1103.7,580.0L1089.0,584.3L1082.7,592.0L1080.3,590.3L1077.7,592.0L1072.7,591.0L1062.7,599.0L1048.3,597.3L1045.0,600.0L1042.7,598.0L1033.3,599.3L1028.0,604.0L1016.0,604.0L1013.7,607.7L1007.0,608.0L1005.3,609.7L995.3,607.3L992.0,608.3L990.0,611.3L983.3,612.3L981.0,615.0L974.7,613.0L967.7,616.3L960.0,616.0L957.7,619.3L952.3,620.3L949.0,623.0L945.3,622.0L946.3,619.3L938.0,617.3L933.7,622.3L925.7,622.3L923.7,620.3L923.7,625.7L916.3,631.3L908.7,632.0L902.0,630.0L898.0,633.0L895.7,631.0L883.7,631.0L878.3,635.7L874.0,635.0L864.3,637.7L858.0,634.7L852.7,639.7L845.7,643.0L837.0,643.0L834.0,641.0L818.7,647.0L816.7,645.3L812.0,645.7L805.0,637.7L796.3,622.0L792.0,618.7L785.0,605.0L774.7,604.0L765.7,606.0L754.0,598.3L754.0,592.7L760.0,592.7L768.7,585.7L765.7,574.0L765.7,564.7L762.0,558.3L762.7,564.7L759.7,572.3L756.3,573.0L754.7,576.3L750.3,575.3L749.7,579.7L743.7,587.7L738.0,585.3L725.0,592.3L714.3,606.0L714.0,609.7L707.3,621.3L701.3,627.7L698.0,627.7L696.3,631.7L692.0,631.0L680.7,637.7L677.3,636.0L677.7,639.3L674.0,641.0L664.7,636.3L665.7,642.3L658.0,643.0L642.7,635.0L641.3,632.3L636.0,630.7L624.0,622.0L617.7,624.7L609.0,623.3L596.0,631.3L581.7,649.7L564.3,666.7L528.3,672.7L518.7,678.0L502.7,681.0L496.7,684.0L494.7,687.0L490.3,685.3L475.3,686.3L474.3,689.3L472.7,686.7L468.7,689.7L466.0,686.3L463.7,689.0L445.7,687.0L421.0,692.3L416.0,691.3L400.7,693.0L385.7,690.0L369.3,693.3L355.3,693.3L348.3,691.3L339.0,685.0L336.0,685.0L336.0,692.0L327.7,702.7L320.0,705.0L316.7,703.3L306.7,705.0L296.3,712.3L294.0,710.7L281.7,712.0L260.0,707.0L246.7,711.0L231.0,705.0L224.7,706.0L222.7,704.3L217.7,707.7L211.0,707.0L209.3,708.7L201.7,706.3L197.7,709.3L195.7,707.0L185.0,710.0L177.3,707.3L171.0,710.0L162.7,708.7L129.0,726.3L121.3,735.0L117.0,744.0L109.7,746.7L104.3,745.3L104.3,749.7L1399.7,749.7L1399.7,0.0L256.7,0.0L255.0,2.0L249.3,2.3L243.0,14.7L246.3,35.3L242.7,46.7L236.0,52.0L232.3,51.7L234.3,63.3L231.7,68.7L228.7,70.7L227.7,80.3L229.0,90.3L218.7,98.7L213.0,99.7L210.3,98.3L210.0,104.0L202.7,107.3L197.7,113.7L185.3,122.0L184.3,124.7L179.0,124.0L177.0,126.3L175.0,123.7ZM0.0,204.7L11.7,204.7L13.3,211.3L20.0,211.7L25.7,207.7L26.0,204.7L30.7,202.7L37.3,203.0L39.0,200.7L42.0,202.0L43.0,199.3L39.7,196.7L41.0,193.7L44.3,193.0L46.0,195.7L49.0,194.3L50.3,197.3L55.3,197.0L63.0,191.7L68.0,184.7L77.7,183.7L83.0,185.3L82.7,181.7L86.0,175.0L89.3,172.7L95.0,162.0L96.7,162.3L98.7,168.7L102.7,170.7L109.0,170.7L114.0,167.3L112.3,162.3L114.7,160.7L141.7,164.7L147.7,162.3L148.7,158.0L151.3,161.0L162.0,161.0L164.0,157.7L173.3,157.3L172.7,155.0L166.7,156.0L161.7,152.3L160.0,156.3L155.7,157.7L155.3,155.0L152.7,153.0L154.3,144.3L148.3,139.3L145.7,141.0L140.3,139.3L137.7,136.7L137.7,133.0L145.3,130.0L147.3,127.0L150.3,127.3L156.3,118.3L156.3,115.7L160.3,113.3L161.3,109.0L174.3,103.3L180.0,103.3L188.7,95.7L206.3,88.7L208.0,77.0L211.0,72.0L215.3,69.7L215.0,66.3L221.7,62.0L218.0,47.3L231.3,41.0L234.7,36.7L234.7,27.0L230.7,20.0L230.0,14.7L234.7,5.0L234.7,0.0L0.0,0.0Z","routes":{"bus":[{"st":"solid","p":[[1213.4,522.6],[1175.2,499.8],[1071.0,472.2],[978.3,463.1],[885.7,449.3],[804.6,432.4],[723.5,421.7],[654.0,404.9],[584.5,371.2],[532.4,329.8],[462.9,273.1],[393.4,230.2],[323.9,199.5],[277.6,181.1],[241.7,173.4],[205.8,158.1],[180.7,148.3]]},{"st":"ferry","p":[[179.0,149.1],[161.7,142.7],[140.4,139.9]]}],"ada":[{"st":"solid","p":[[1230.5,531.3],[1198.4,533.4],[1133.9,542.1],[1071.0,525.0],[1012.5,514.3],[943.6,503.6],[881.4,496.6],[833.5,502.8],[787.2,508.9],[711.9,502.8],[643.3,496.9]]},{"st":"dot","p":[[643.3,496.9],[621.5,485.4],[607.8,473.4],[589.2,460.6],[569.9,456.1],[541.0,426.4],[507.1,392.2],[496.0,385.2],[484.1,378.6],[464.0,363.0],[435.8,349.4],[411.2,342.8],[388.9,336.4],[373.1,334.0],[363.5,321.0],[348.2,303.7],[321.9,287.2],[311.4,278.1],[299.8,261.1],[291.7,248.2],[277.5,236.4],[265.3,226.4],[253.2,213.3],[240.5,202.6],[227.8,194.1],[211.4,180.1],[202.4,165.5],[182.8,126.4],[141.5,143.8]]}],"yht":[{"st":"solid","p":[[1230.5,531.3],[1198.4,533.4],[1133.9,542.1],[1071.0,525.0],[1012.5,514.3],[943.6,503.6],[881.4,496.6],[833.5,502.8],[787.2,508.9],[711.9,502.8],[643.3,496.9],[621.5,485.4],[607.8,473.4],[589.2,460.6],[569.9,456.1],[541.0,426.4],[507.1,392.2],[496.0,385.2],[484.1,378.6],[464.0,363.0],[435.8,349.4],[411.2,342.8],[388.9,336.4],[373.1,334.0],[363.5,321.0],[348.2,303.7],[321.9,287.2],[311.4,278.1],[299.8,261.1],[291.7,248.2],[277.5,236.4],[265.3,226.4],[253.2,213.3],[240.5,202.6],[227.8,194.1],[211.4,180.1]]},{"st":"dot","p":[[211.4,180.1],[202.4,165.5],[182.8,126.4],[141.5,143.8]]}],"b200":[{"st":"solid","p":[[1295.9,508.8],[1273.7,518.1],[1250.5,525.0],[1221.6,529.6],[1198.4,533.4],[1133.9,542.1],[1071.0,525.0],[1012.5,514.3],[943.6,503.6],[881.4,496.6],[833.5,502.8],[787.2,508.9],[711.9,502.8],[643.3,496.9],[621.5,485.4],[607.8,473.4],[589.2,460.6],[569.9,456.1],[541.0,426.4],[507.1,392.2],[496.0,385.2],[484.1,378.6],[464.0,363.0],[435.8,349.4],[431.6,325.2],[412.3,309.0]]},{"st":"dot","p":[[412.3,309.0],[390.4,298.8],[374.9,293.1],[360.3,287.2],[329.1,264.1],[308.8,244.1],[289.6,219.9],[282.2,208.7],[274.1,193.4],[257.9,185.7],[241.7,173.4],[219.0,162.2],[202.4,165.5]]},{"st":"dot","p":[[202.4,165.5],[182.8,126.4],[141.5,143.8]]}],"car":[{"st":"solid","p":[[1341.4,518.1],[1291.0,495.2],[1175.2,479.9],[1071.0,472.2],[978.3,463.1],[885.7,449.3],[804.6,432.4],[723.5,421.7],[654.0,404.9],[584.5,371.2],[532.4,329.8],[462.9,273.1],[393.4,230.2],[323.9,199.5],[248.6,188.8],[208.1,176.5],[188.4,171.1]]},{"st":"tunnel","p":[[188.4,171.1],[166.4,159.6],[145.5,161.2]]},{"st":"solid","p":[[145.5,161.2],[140.7,156.9]]}]},"ctx":[],"stops":{"kocaelispor":[1343.4,520.9],"house":[1341.4,518.1],"otogar":[1295.9,508.8],"izmitgar":[1230.5,531.3],"halkevi":[1244.4,530.1],"kurucesme":[1182.6,528.8],"derince":[1133.9,542.1],"yarimca":[1012.5,514.3],"hereke":[881.4,496.6],"gebze":[643.3,496.9],"darica":[621.5,485.4],"osmangazi":[607.8,473.4],"gtufatih":[589.2,460.6],"cayirova":[569.9,456.1],"tuzla":[541.0,426.4],"aydintepe":[507.1,392.2],"guzelyali":[496.0,385.2],"tersane":[484.1,378.6],"kaynarca":[464.0,363.0],"pendik":[435.8,349.4],"yunus":[411.2,342.8],"kartalb1":[388.9,336.4],"basak":[373.1,334.0],"atalar":[363.5,321.0],"cevizli":[348.2,303.7],"maltepe":[321.9,287.2],"sureyya":[311.4,278.1],"idealtepe":[299.8,261.1],"kucukyali":[291.7,248.2],"bostanci":[277.5,236.4],"suadiye":[265.3,226.4],"erenkoy":[253.2,213.3],"goztepe":[240.5,202.6],"feneryolu":[227.8,194.1],"sogutlu":[211.4,180.1],"ayrilik":[202.4,165.5],"uskudar":[182.8,126.4],"sirkeci":[141.5,143.8],"yenikapi":[110.8,158.1],"kazlicesme":[73.7,173.4],"zeytinburnu":[56.3,182.6],"bakirkoy":[21.6,195.7],"kartalm4":[412.3,309.0],"soganlik":[390.4,298.8],"adliye":[374.9,293.1],"esenkent":[360.3,287.2],"maltepem4":[329.1,264.1],"kucukyalim4":[308.8,244.1],"bostancim4":[289.6,219.9],"kozyatagi":[282.2,208.7],"yenisahra":[274.1,193.4],"goztepem4":[257.9,185.7],"unalan":[241.7,173.4],"acibadem":[219.0,162.2],"kadikoy":[193.1,180.2],"yakacik":[428.1,319.1],"pendikm4":[443.9,336.5],"tavsantepe":[455.7,346.4],"fevzicakmak":[471.5,336.3],"yayalar":[486.9,312.9],"kurtkoy":[511.2,304.0],"saw":[528.3,309.0],"haremotogar":[180.7,148.3],"harempier":[179.0,149.1],"sirkecipier":[140.4,139.9],"sultanahmet":[140.7,156.9],"taksim":[150.2,109.1],"kabatas":[158.6,113.7],"mecidiyekoy":[162.6,62.6],"esenler":[45.4,104.1],"alibeykoy":[103.9,31.2],"dudullu":[355.2,161.2],"fsm":[238.2,26.0],"bridge15":[206.9,95.9],"avr_e":[223.1,198.0],"avr_w":[74.9,168.1],"alikahyatram":[1333.4,518.1],"otogartram":[1297.6,509.2],"kurucesmetram":[1183.7,527.0],"besiktas":[174.5,101.3],"ortakoy":[198.7,93.1],"galata":[137.5,126.5],"karakoy":[140.3,131.2],"eminonu":[136.3,138.9],"gulhane":[144.1,145.8],"cemberlitas":[134.5,152.7],"beyazit":[125.8,149.6],"findikli":[151.3,116.6],"tophane":[145.5,124.3],"sishane":[135.9,122.3],"halic":[128.9,130.9],"vezneciler":[121.2,146.6],"haydarpasa":[189.8,171.0],"efyeni":[1213.4,522.6],"fevziye":[1244.0,530.0]}},"ist":{"w":570,"h":490,"mpp":18.13,"land":"M263.3,326.7L261.0,325.0L257.7,325.0L253.7,328.0L244.0,331.0L236.0,330.3L233.3,336.0L237.3,336.3L239.7,335.0L243.7,336.3L246.3,335.3L248.0,332.0L254.7,333.0L256.3,331.0L259.7,330.7L260.0,328.3ZM95.0,188.0L95.0,189.3L98.7,191.7L104.7,190.7L103.7,186.0L99.0,185.3ZM0.0,91.7L0.0,368.0L12.0,377.3L26.7,382.7L43.0,382.7L57.7,377.3L68.7,369.7L98.3,370.3L96.7,369.0L73.7,368.0L71.0,366.7L67.7,362.0L65.3,351.7L71.7,345.7L78.0,345.7L81.7,348.0L87.0,346.7L102.0,351.3L103.3,351.0L102.7,347.7L104.7,345.7L126.0,345.7L134.7,347.7L142.7,346.7L144.7,349.3L147.0,348.0L148.3,350.3L154.3,351.3L157.7,353.7L168.7,353.7L171.0,351.7L184.0,352.7L186.3,349.0L189.0,350.0L190.7,348.3L192.3,349.0L197.3,347.3L206.0,348.3L209.0,345.0L213.3,344.0L216.0,345.7L218.7,342.0L221.3,343.3L223.0,341.3L225.7,343.7L227.7,340.7L230.7,340.0L232.7,336.0L229.7,335.0L220.0,337.0L211.0,342.0L197.7,344.0L202.3,337.3L202.3,334.7L205.3,333.3L209.0,328.0L212.3,327.3L213.7,324.7L217.7,323.0L218.3,318.3L221.7,313.7L221.0,309.0L225.7,302.0L225.3,298.3L227.7,295.7L226.7,288.0L228.7,285.7L228.7,282.0L227.0,280.3L227.7,277.0L225.0,272.3L221.7,253.7L214.0,251.3L202.7,255.0L198.7,258.0L176.3,257.7L168.7,252.3L163.7,251.3L160.3,248.3L156.0,247.3L158.7,237.3L155.0,241.3L152.7,247.3L149.0,246.7L142.7,240.3L134.7,241.0L127.0,239.7L124.7,233.3L121.7,233.0L115.0,228.7L113.7,226.0L114.3,222.0L108.0,215.7L108.0,212.7L106.3,212.0L105.3,214.7L103.0,214.3L96.7,204.0L96.3,198.0L93.3,196.7L90.3,192.7L93.3,191.3L93.7,189.7L86.7,189.0L85.7,185.0L79.7,186.0L71.0,182.0L67.0,181.7L64.3,177.3L65.3,173.0L63.7,170.7L56.3,168.3L54.3,163.3L56.3,160.7L51.0,160.3L50.7,157.0L52.0,155.0L47.7,151.0L47.3,142.0L38.0,134.7L35.7,130.0L37.0,127.7L42.0,128.0L43.3,123.0L38.7,122.7L36.0,125.0L34.3,124.7L27.0,110.0L12.7,104.0L10.7,100.3L8.0,101.3L5.0,99.7L4.0,92.7L2.7,91.3ZM12.0,22.0L10.0,21.0L5.7,22.0L2.7,28.0L5.7,30.7L9.7,29.3ZM569.7,0.0L530.0,0.0L531.0,7.7L526.7,14.3L526.7,16.7L524.0,19.0L525.0,23.7L523.0,30.7L525.0,33.0L525.0,35.7L522.0,39.7L522.0,43.7L520.3,45.3L512.7,45.0L510.0,47.7L511.3,53.3L519.7,50.7L525.7,51.0L528.0,55.7L525.7,63.3L519.7,68.0L513.3,69.3L506.7,74.7L488.0,85.3L483.7,89.7L473.0,92.3L459.0,103.3L453.7,109.7L451.0,110.3L444.7,117.7L439.3,118.3L434.3,123.7L430.0,124.3L425.7,128.7L425.7,131.7L424.0,133.3L421.3,133.3L416.3,137.7L413.0,138.3L385.0,165.0L381.0,167.0L376.0,167.3L366.0,175.3L359.7,182.7L359.0,186.0L354.0,188.3L351.7,192.7L348.3,195.0L347.3,198.3L342.3,199.7L341.0,196.3L338.7,196.3L335.7,193.3L336.7,199.3L335.7,200.3L330.3,199.3L327.7,202.7L324.0,203.3L322.7,207.3L320.0,208.3L314.0,219.0L313.7,226.3L315.3,228.3L315.3,231.3L318.3,236.3L321.3,237.0L324.3,240.7L323.3,244.7L325.0,249.0L323.7,251.0L327.0,253.7L325.7,256.3L322.3,256.3L322.0,261.0L329.0,260.7L332.0,262.0L335.3,269.7L334.3,272.7L337.0,275.7L336.7,280.3L332.7,280.3L334.7,286.0L333.7,290.7L329.0,294.0L327.0,293.7L330.3,296.3L330.3,301.3L328.3,304.0L324.7,303.3L329.7,310.0L331.7,316.0L316.0,314.7L318.0,322.0L323.7,329.7L341.3,332.3L346.3,343.0L345.3,344.0L332.3,343.3L336.3,352.7L339.7,354.7L353.0,355.7L358.7,360.0L371.7,377.3L366.7,383.0L368.3,385.3L371.0,385.7L375.7,382.7L388.0,384.7L390.0,386.7L389.3,390.3L393.3,391.3L396.0,395.0L395.7,401.7L392.0,404.0L389.7,403.0L391.7,405.3L391.0,408.0L385.3,411.3L380.0,412.7L374.3,410.3L373.0,413.3L371.3,412.7L368.3,414.3L358.0,410.7L362.0,417.7L364.0,425.0L377.7,450.0L377.0,454.0L378.3,456.3L378.7,464.0L376.3,476.7L382.7,489.7L394.0,489.7L398.7,483.7L408.0,482.7L412.0,486.3L419.7,484.3L432.7,478.3L440.0,468.7L443.7,470.3L444.3,472.7L459.3,487.7L459.3,489.7L569.7,489.7ZM1.7,57.0L7.7,71.3L12.0,75.7L12.3,79.7L17.7,85.0L27.7,88.0L42.3,99.7L43.7,105.0L47.0,106.3L46.7,109.3L53.0,118.7L54.0,125.7L57.7,129.0L62.7,139.0L68.7,139.7L64.7,144.7L65.7,146.7L71.0,147.7L74.0,150.3L77.7,149.7L81.7,152.7L99.0,151.7L120.7,170.0L125.0,169.3L130.0,177.3L133.7,177.7L135.3,180.3L140.0,181.3L139.3,195.3L137.0,197.0L131.7,197.7L124.7,197.0L123.0,198.7L123.0,202.0L124.7,203.7L131.3,203.3L133.3,209.7L143.7,221.7L150.0,224.7L153.0,224.3L158.0,226.3L161.7,225.7L163.7,229.0L166.0,226.7L175.3,227.0L192.7,213.3L195.0,209.7L201.0,211.0L203.0,204.0L230.0,187.3L227.7,185.0L228.3,183.0L233.0,180.7L240.3,180.3L240.3,174.3L236.0,174.0L238.0,169.3L255.0,168.7L260.7,169.7L261.3,168.3L259.3,164.3L255.0,165.0L252.3,163.7L249.7,165.0L247.0,164.3L245.0,166.0L243.0,164.3L247.7,159.7L254.3,156.3L255.3,150.0L259.0,148.0L268.3,149.3L267.3,144.3L261.7,145.0L257.3,144.0L256.7,142.3L259.0,139.3L258.7,136.7L261.7,136.3L268.7,129.7L301.0,117.7L307.7,114.3L313.3,109.0L317.7,108.3L319.0,105.7L330.3,106.0L333.0,103.0L336.0,103.7L338.7,102.3L341.0,104.7L342.3,100.0L360.7,93.3L367.0,89.3L367.3,86.0L402.7,67.7L406.3,68.0L408.0,70.7L410.7,70.3L418.0,61.0L424.0,58.0L426.0,58.7L426.3,62.3L429.3,62.3L427.3,56.7L434.0,55.0L436.3,52.7L445.7,30.0L449.7,17.0L451.7,0.0L0.0,0.0L0.0,20.7L14.0,16.7L20.0,13.0L26.0,13.7L38.0,8.0L43.7,10.3L41.0,20.0L20.0,28.3L17.3,31.7L12.0,33.3L7.3,37.0L3.0,44.7Z","routes":{},"ctx":[],"stops":{"goztepe":[575.4,507.4],"feneryolu":[524.4,473.7],"sogutlu":[459.1,417.5],"ayrilik":[423.0,359.2],"uskudar":[344.4,202.7],"sirkeci":[179.3,272.3],"yenikapi":[56.5,329.4],"unalan":[580.0,390.8],"acibadem":[489.2,345.8],"kadikoy":[385.6,417.9],"haremotogar":[336.2,290.4],"harempier":[329.5,293.6],"sirkecipier":[174.9,256.8],"sultanahmet":[176.0,324.5],"taksim":[214.0,133.5],"kabatas":[247.6,151.7],"bridge15":[441.0,80.7],"avr_e":[505.9,489.0],"besiktas":[311.3,102.2],"ortakoy":[408.1,69.6],"galata":[163.5,202.9],"karakoy":[174.6,222.0],"eminonu":[158.4,252.7],"gulhane":[189.9,280.3],"cemberlitas":[151.5,307.9],"beyazit":[116.7,295.6],"findikli":[218.6,163.6],"tophane":[195.5,194.3],"sishane":[157.0,186.3],"halic":[129.1,220.8],"vezneciler":[98.2,283.4],"haydarpasa":[372.7,381.3]},"lines":[{"id":"b1","c":"#7c3aed","w":4.6,"r":["ada","yht","b200"],"p":[[-40.8,360.1],[56.5,329.4],[179.3,272.3],[344.2,202.9],[423.0,358.9],[459.1,417.2],[524.4,473.7],[589.3,519.7]]},{"id":"yht","c":"#dc2626","w":4.6,"r":["yht"],"p":[[589.3,519.7],[524.4,473.7],[459.1,417.2]]},{"id":"t1","c":"#1d4ed8","w":4.2,"r":["bus"],"p":[[247.8,151.9],[218.6,163.6],[195.5,194.3],[174.6,222.0],[158.4,252.7],[176.9,266.8],[189.9,281.5],[177.9,318.4],[151.5,307.9],[116.7,295.6],[79.6,304.8],[42.6,311.0],[-40.8,301.8]]},{"id":"m2","c":"#16a34a","w":4.2,"r":[],"p":[[56.5,329.4],[98.2,283.4],[129.2,220.7],[157.0,186.3],[214.0,133.5],[223.3,71.5],[237.2,-8.4]]},{"id":"m4","c":"#db2777","w":4.2,"r":["b200"],"p":[[385.4,417.8],[423.0,358.9],[489.2,346.0],[575.4,382.8],[644.9,433.8]]},{"id":"f1","c":"#f97316","w":3.6,"r":[],"p":[[247.8,151.9],[214.0,133.5]]},{"id":"ferry","c":"#0891b2","w":4,"d":"9 7","r":["bus"],"p":[[329.4,293.8],[260.3,268.0],[175.1,257.0]]},{"id":"bus","c":"#0e9f6e","w":3,"d":"2 0","r":["bus"],"p":[[607.8,354.0],[436.4,335.5],[336.3,290.1]]}],"sta":[{"n":"1","t":"Sirkeci","s":"하렘 배 · Marmaray · T1","a":"end","dx":-12,"dy":18,"m":1,"p":[175.1,257.0]},{"n":"2","t":"Harem","s":"버스터미널 · 선착장","a":"start","dx":12,"dy":5,"m":1,"p":[336.3,290.1]},{"n":"3","t":"Üsküdar","s":"Marmaray","a":"start","dx":12,"dy":4,"m":1,"p":[344.2,202.9]},{"n":"4","t":"Ayrılık Çeşmesi","s":"M4 ↔ Marmaray","a":"end","dx":-12,"dy":-8,"p":[423.0,358.9]},{"n":"5","t":"Söğütlüçeşme","s":"YHT ↔ Marmaray","a":"start","dx":12,"dy":5,"p":[459.1,417.2]},{"n":"6","t":"Kabataş","s":"T1 ↔ F1","a":"start","dx":12,"dy":12,"p":[247.8,151.9]},{"n":"7","t":"Yenikapı","s":"Marmaray ↔ M2","a":"middle","dx":0,"dy":28,"m":1,"p":[56.5,329.4]},{"c":"#16a34a","x":1,"t":"Taksim","s":"M2 ↔ F1","a":"end","dx":-10,"dy":-4,"m":1,"p":[214.0,133.5]},{"c":"#16a34a","t":"Şişhane","a":"end","dx":-8,"dy":4,"p":[157.0,186.3]},{"c":"#16a34a","t":"Haliç","a":"end","dx":-8,"dy":4,"p":[129.2,220.7]},{"c":"#16a34a","t":"Vezneciler","a":"end","dx":-8,"dy":-4,"p":[98.2,283.4]},{"c":"#1d4ed8","t":"Karaköy","a":"start","dx":8,"dy":4,"p":[174.6,222.0]},{"c":"#1d4ed8","t":"Tophane","a":"start","dx":8,"dy":4,"sm":1,"p":[195.5,194.3]},{"c":"#1d4ed8","t":"Eminönü","a":"end","dx":-8,"dy":-10,"p":[158.4,252.7]},{"c":"#1d4ed8","t":"Gülhane","a":"start","dx":8,"dy":4,"p":[189.9,281.5]},{"c":"#1d4ed8","t":"Sultanahmet","s":"구시가지","a":"start","dx":9,"dy":14,"m":1,"b":1,"p":[177.9,318.4]},{"c":"#1d4ed8","t":"Çemberlitaş","a":"end","dx":-6,"dy":16,"sm":1,"p":[151.5,307.9]},{"c":"#1d4ed8","t":"Beyazıt","a":"start","dx":7,"dy":-8,"p":[116.7,295.6]},{"c":"#db2777","t":"Kadıköy","s":"M4 · 배","a":"end","dx":-10,"dy":4,"m":1,"p":[385.4,417.8]},{"c":"#db2777","t":"Acıbadem","a":"start","dx":6,"dy":17,"sm":1,"p":[489.2,346.0]},{"pl":1,"t":"Galata Kulesi","a":"start","dx":7,"dy":4,"sm":1,"p":[163.5,202.9]},{"pl":1,"t":"Beşiktaş","a":"end","dx":-7,"dy":-4,"p":[311.3,102.2]},{"pl":1,"t":"Ortaköy","a":"end","dx":-7,"dy":-4,"p":[408.1,69.6]}]},"izm":{"w":760,"h":290,"mpp":18.2,"land":"M0.0,0.0L0.0,186.3L8.0,177.0L11.0,177.0L12.7,175.3L12.7,172.0L14.3,175.3L25.0,177.7L28.7,182.0L60.0,177.7L72.7,166.7L83.0,166.7L96.7,169.7L113.0,170.7L117.7,166.7L124.0,166.7L130.7,171.0L139.0,172.7L148.7,176.7L155.7,175.7L165.0,176.7L168.7,173.7L176.0,173.7L179.3,171.0L209.0,170.7L211.0,166.0L222.7,162.3L225.0,158.7L229.7,160.0L231.0,156.3L232.7,156.0L237.3,159.3L245.3,158.0L246.3,160.3L254.7,164.7L260.0,162.7L265.7,164.7L288.7,166.7L296.0,175.3L303.0,175.7L308.0,177.7L318.7,186.7L323.7,184.7L348.0,185.7L351.3,184.0L361.0,185.3L358.7,187.0L350.7,186.0L348.0,189.0L335.0,188.3L340.0,190.7L346.0,202.7L347.0,214.0L353.7,221.0L360.7,240.0L359.7,246.7L354.3,251.0L353.3,253.7L349.0,255.7L349.0,271.7L354.0,279.0L357.0,289.7L759.7,289.7L759.7,0.0ZM367.3,182.0L366.3,183.7L361.0,185.3Z","routes":{"bus":[{"st":"taxi","p":[[690.9,104.5],[443.0,67.8],[257.7,92.2],[178.9,122.2]],"t":"택시 직행 12~15분"},{"st":"taxi","p":[[690.9,104.5],[512.5,128.9],[302.8,152.3]],"t":"택시 15분"},{"st":"svc","p":[[302.8,152.3],[234.5,141.2],[178.9,122.2]],"t":"무료 셔틀 15~25분"},{"st":"arrow","p":[[178.9,122.2],[95.5,104.5],[26.0,67.8]],"t":"Harem행 버스"}],"ada":[{"st":"taxi","p":[[690.9,104.5],[489.3,132.0],[247.0,157.1]],"t":"택시 15분"},{"st":"arrow","p":[[247.0,157.1],[165.0,163.8],[67.7,168.1]],"t":"Gebze 방면"}],"yht":[{"st":"taxi","p":[[690.9,104.5],[489.3,132.0],[247.0,157.1]],"t":"트램 38분 · 택시 15분"},{"st":"arrow","p":[[247.0,157.1],[165.0,165.6],[67.7,170.5]],"t":"Gebze · Pendik 방면"}],"b200":[{"st":"taxi","p":[[690.9,104.5],[605.2,64.7],[508.9,67.2]],"t":"택시 5분 · 트램 14분"},{"st":"arrow","p":[[508.9,67.2],[443.0,97.1],[368.9,116.7]],"t":"200번 → Kartal"}],"car":[{"st":"arrow","p":[[690.9,104.5],[605.2,36.0],[517.1,17.6]],"t":"O-4 (TEM)"}]},"ctx":[{"k":"t3","t":"T3 (대략)","p":[[698.8,115.7],[658.6,104.2],[609.8,91.0],[563.5,76.9],[515.5,68.6],[452.3,97.1],[387.4,124.1],[317.9,142.4],[301.0,151.9],[248.4,157.7]]}],"stops":{"kocaelispor":[698.8,115.7],"house":[690.9,104.5],"otogar":[508.9,67.2],"izmitgar":[247.0,157.1],"halkevi":[302.8,152.3],"kurucesme":[55.7,147.0],"alikahyatram":[658.6,104.2],"otogartram":[515.5,68.6],"kurucesmetram":[60.0,139.8],"efyeni":[178.9,122.2],"fevziye":[301.0,151.9]}}};
+const RC={bus:'#0e9f6e',ada:'#7c3aed',yht:'#e11d2e',b200:'#1d5fd1',coach:'#5fae3e',car:'#d48a00'};
+const RN={bus:'초록선 버스+배',b200:'파란선 200번',yht:'빨간선 YHT',car:'노란선 차량',ada:'보라선 Ada'};
+const ORDER=['bus','b200','yht','car','ada'];
+const GM=q=>'https://www.google.com/maps/search/?api=1&query='+encodeURIComponent(q);
+const Q={
+ efyeni:'Efetur Yenidoğan İzmit',kurucesme:'Yeni Mahalle Fatih Sokak No:13 İzmit Kocaeli',izmitgar:'İzmit Garı',otogar:'İzmit Otogarı Kocaeli',
+ halkevi:'Şahabettin Bilgisu Caddesi No:108 İzmit',kocaelispor:'Kocaelispor Tramvay Durağı İzmit',gebze:'Gebze Garı',
+ pendik:'Pendik YHT Garı',kartalm4:'Kartal Metro İstasyonu M4',saw:'Sabiha Gökçen Havalimanı',sogutlu:'Söğütlüçeşme YHT Garı',
+ haremotogar:'Harem Otogarı',sirkeci:'Sirkeci Harem Arabalı Vapur İskelesi',sultanahmet:'Sultanahmet Meydanı',
+ dudullu:'Ataşehir Dudullu Otobüs Terminali',alibeykoy:'Alibeyköy Cep Otogarı',esenler:'Esenler Otogarı',
+ uskudar:'Üsküdar Marmaray İstasyonu',ayrilik:'Ayrılık Çeşmesi İstasyonu',kadikoy:'Kadıköy İskelesi',kabatas:'Kabataş İskelesi',
+ taksim:'Taksim Meydanı',galata:'Galata Kulesi',besiktas:'Beşiktaş İskelesi',ortakoy:'Ortaköy Camii',yenikapi:'Yenikapı Aktarma Merkezi',
+ ist:'İstanbul Havalimanı'
+};
+/* 정류장: k=좌표키, n=번호/문자, t=이름, s=보조, a=정렬, dx/dy=글자 위치, m=휴대폰에서도 이름 표시, big=큰 핀 */
+const STOPS={
+ reg:[
+  {k:'house',t:'숙소',s:'Alikahya',big:1,a:'middle',dx:0,dy:28,m:1},
+  {k:'otogar',t:'İzmit Otogarı',a:'middle',dx:0,dy:-12,q:'otogar'},
+  {k:'izmitgar',t:'İzmit Garı',a:'middle',dx:4,dy:25,q:'izmitgar'},
+  {k:'efyeni',t:'Efetur Yenidoğan',a:'end',dx:-24,dy:21,q:'efyeni'},
+  {k:'gebze',t:'Gebze',s:'Ada → Marmaray 환승',a:'middle',dx:0,dy:24,m:1,q:'gebze',x:1},
+  {k:'pendik',t:'Pendik',a:'start',dx:8,dy:15,q:'pendik',sm:1},
+  {k:'kartalm4',t:'Kartal',s:'200번 종점 · M4',a:'end',dx:-9,dy:-7,m:1,ma:'start',mdx:2,mdy:32,q:'kartalm4',x:1},
+  {k:'saw',t:'✈ Sabiha Gökçen',tm:'✈ SAW',a:'start',dx:9,dy:5,m:1,q:'saw',air:1},
+  {k:'bostanci',t:'',sm:1},
+  {k:'sogutlu',t:'Söğütlüçeşme',a:'start',dx:8,dy:15,q:'sogutlu',x:1},
+  {k:'haremotogar',t:'Harem',a:'start',dx:8,dy:-3,ma:'start',mdx:16,mdy:2,m:1,q:'haremotogar',x:1},
+  {k:'sirkeci',t:'Sirkeci',s:'구시가지',big:1,a:'end',dx:-10,dy:-10,ma:'middle',mdx:0,mdy:-14,m:1,q:'sirkeci'},
+  {k:'dudullu',t:'Dudullu',a:'start',dx:7,dy:4,q:'dudullu',sm:1},
+  {k:'alibeykoy',t:'Alibeyköy',a:'start',dx:7,dy:4,q:'alibeykoy',sm:1},
+  {k:'esenler',t:'Esenler',a:'start',dx:7,dy:-4,q:'esenler',sm:1}
+ ],
+ ist:[],
+ izm:[
+  {k:'efyeni',n:'1',t:'Efetur Yenidoğan',s:'Harem행 버스 타는 곳 · Otogar 아님',a:'end',dx:-12,dy:-16,q:'efyeni'},
+  {k:'izmitgar',n:'2',t:'İzmit Garı',s:'YHT · Ada Ekspresi',a:'middle',dx:0,dy:30,q:'izmitgar'},
+  {k:'halkevi',n:'3',t:'Efe Tur Kuruçeşme',s:'시내 영업소 · 무료 셔틀 · Fevziye',a:'start',dx:12,dy:-14,q:'halkevi'},
+  {k:'otogar',n:'4',t:'İzmit Otogarı',s:'200번 버스',a:'middle',dx:0,dy:-30,q:'otogar'},
+  {k:'kocaelispor',n:'5',t:'Kocaelispor',s:'T3 · 숙소에서 도보 6분',a:'end',dx:-12,dy:22,hs:1,q:'kocaelispor'},
+  {k:'house',t:'숙소',s:'이레네 게스트하우스',big:1,a:'end',dx:-14,dy:-12,m:1}
+ ]
+};
+const WATER={
+ reg:[{x:250,y:575,t:'마르마라해'},{x:960,y:585,t:'이즈미트만'},{x:222,y:62,t:'보스포루스',r:-63,m:0},{x:300,y:356,t:'프린스 제도',m:0,sm:1}],
+ ist:[{x:430,y:150,t:'보스포루스 해협',r:-38},{x:92,y:168,t:'금각만',r:53,m:0},{x:230,y:465,t:'마르마라해'}],
+ izm:[{x:205,y:228,t:'이즈미트만'}]
+};
+const EDGE={
+ reg:[{x:66,y:14,t:'↑ 이스탄불 공항(IST) 약 25 km',a:'start'}],
+ ist:[{x:565,y:484,t:'게브제·이즈미트 방면 →',a:'end'}],
+ izm:[{x:6,y:96,t:'← 이스탄불 방면',a:'start'}]
+};
+const OFF={reg:{yht:-6,ada:0,b200:7,bus:-1,coach:-7,car:6},ist:{yht:5,ada:0,b200:-5,bus:0,car:0},izm:{yht:3,ada:-3}};
+const SW={solid:4,ferry:4.2,dot:4.6,thin:2.6,tunnel:3.6,taxi:2.6,svc:2.4,arrow:4.2};
+const DASH={ferry:'9 7',dot:'0.1 7.4',thin:'7 5',tunnel:'5 5',taxi:'7 5',svc:'0.1 6'};
+let sel=null;
+const esc=s=>String(s==null?'':s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const f1=v=>Math.round(v*10)/10;
+function offset(pts,d){
+ if(!d||pts.length<2) return pts;
+ const n=pts.length,out=[];
+ for(let i=0;i<n;i++){
+  const a=pts[Math.max(0,i-1)],p=pts[i],b=pts[Math.min(n-1,i+1)];
+  let x1=p[0]-a[0],y1=p[1]-a[1],x2=b[0]-p[0],y2=b[1]-p[1];
+  if(i===0){x1=x2;y1=y2} if(i===n-1){x2=x1;y2=y1}
+  const l1=Math.hypot(x1,y1)||1,l2=Math.hypot(x2,y2)||1;
+  const n1x=-y1/l1,n1y=x1/l1,n2x=-y2/l2,n2y=x2/l2;
+  let nx=n1x+n2x,ny=n1y+n2y;const ln=Math.hypot(nx,ny);
+  if(ln<1e-6){nx=n1x;ny=n1y}else{nx/=ln;ny/=ln}
+  const c=Math.max(.5,nx*n1x+ny*n1y);
+  out.push([p[0]+nx*d/c,p[1]+ny*d/c]);
+ }
+ return out;
+}
+const pd=p=>'M'+p.map(q=>f1(q[0])+','+f1(q[1])).join('L');
+function midpoint(p){
+ let L=0;const seg=[];
+ for(let i=1;i<p.length;i++){const l=Math.hypot(p[i][0]-p[i-1][0],p[i][1]-p[i-1][1]);seg.push(l);L+=l}
+ let h=L/2;
+ for(let i=1;i<p.length;i++){if(h<=seg[i-1]){const t=h/(seg[i-1]||1);return[p[i-1][0]+(p[i][0]-p[i-1][0])*t,p[i-1][1]+(p[i][1]-p[i-1][1])*t]}h-=seg[i-1]}
+ return p[p.length-1];
+}
+const tw=(t,fs)=>[...String(t||'')].reduce((n,c)=>n+(c.charCodeAt(0)>0x2e80?1:(c===' '?.32:.6)),0)*fs;
+function label(x,y,t,s,a,cls,sm,W,H){
+ const fs=cls==='big'?(sm?14:16):(cls==='small'?(sm?11:12):(sm?12.5:14)),w=Math.max(tw(t,fs),s&&!sm?tw(s,11.5):0);
+ let L=a==='end'?x-w:(a==='middle'?x-w/2:x),R=L+w;
+ if(W){if(L<4)x+=4-L;else if(R>W-4)x-=R-(W-4)}
+ if(H&&y<14)y=14;
+ let o=`<text x="${f1(x)}" y="${f1(y)}" text-anchor="${a||'start'}" class="lb ${cls||''}">${esc(t)}</text>`;
+ if(s&&!sm) o+=`<text x="${f1(x)}" y="${f1(y+14)}" text-anchor="${a||'start'}" class="lb2">${esc(s)}</text>`;
+ return o;
+}
+function draw(id){
+ const svg=document.getElementById('m-'+id); if(!svg) return;
+ const g=GEO[id],W=svg.clientWidth,H=svg.clientHeight; if(!W||!H) return;
+ const s=Math.min(W/g.w,H/g.h),ox=(W-g.w*s)/2,oy=(H-g.h*s)/2,sm=W<620;
+ const P=q=>[ox+q[0]*s,oy+q[1]*s];
+ let o=`<rect width="${W}" height="${H}" class="sea"/>`;
+ o+=`<g transform="translate(${f1(ox)} ${f1(oy)}) scale(${s.toFixed(5)})"><path d="${g.land}" class="land" vector-effect="non-scaling-stroke"/></g>`;
+ (WATER[id]||[]).forEach(w=>{ if(sm&&w.sm) return; const p=P([w.x,w.y]);
+  o+=`<text x="${f1(p[0])}" y="${f1(p[1])}" text-anchor="middle" class="wl"${w.r?` transform="rotate(${w.r} ${f1(p[0])} ${f1(p[1])})"`:''}>${esc(w.t)}</text>`});
+ (g.ctx||[]).forEach(c=>{ const p=c.p.map(P);
+  o+=`<path d="${pd(p)}" class="ctx ${c.k}"/>`;
+  if(!sm&&c.t){const m=c.li!=null&&p[c.li+1]?midpoint([p[c.li],p[c.li+1]]):midpoint(p);o+=`<text x="${f1(m[0]+6)}" y="${f1(m[1]-6)}" class="ctl">${esc(c.t)}</text>`}});
+ const ids=ORDER.filter(r=>g.routes[r]).sort((a,b)=>(a===sel)-(b===sel));
+ ids.forEach(rid=>{
+  const dim=sel&&sel!==rid,hi=sel===rid,col=RC[rid];
+  o+=`<g class="rt${dim?' dim':''}${hi?' hi':''}" data-r="${rid}">`;
+  g.routes[rid].forEach(sg=>{
+   if(id==='izm'&&(sg.st==='taxi'||sg.st==='svc')&&!hi) return;
+   let p=offset(sg.p.map(P),((OFF[id]||{})[rid]||0)*(sm?.6:1));
+   const w=(SW[sg.st]||4)*(sm?.8:1)+(hi?1.8:0),d=pd(p);
+   if(!(sg.st==='dot'||sg.st==='svc')) o+=`<path d="${d}" class="case" stroke-width="${f1(w+3.2)}"/>`;
+   o+=`<path d="${d}" stroke="${col}" stroke-width="${f1(w)}"${DASH[sg.st]?` stroke-dasharray="${DASH[sg.st]}"`:''} class="ln ${sg.st}"/>`;
+   if(sg.st==='arrow'){const a=p[p.length-1],b=p[p.length-2],ang=Math.atan2(a[1]-b[1],a[0]-b[0]),L=9+w;
+    o+=`<path d="M${f1(a[0]+Math.cos(ang)*4)},${f1(a[1]+Math.sin(ang)*4)}L${f1(a[0]-Math.cos(ang-.5)*L)},${f1(a[1]-Math.sin(ang-.5)*L)}L${f1(a[0]-Math.cos(ang+.5)*L)},${f1(a[1]-Math.sin(ang+.5)*L)}Z" fill="${col}"/>`}
+   if(sg.t&&!sm&&(hi||(!sel&&id!=='izm'))){const m=midpoint(p);o+=`<text x="${f1(m[0])}" y="${f1(m[1]-8)}" text-anchor="middle" class="sl" fill="${col}">${esc(sg.t)}</text>`}
+  });
+  o+='</g>';
+ });
+ if(id==='reg'||id==='ist'){
+  const fp=g.routes.bus&&g.routes.bus.find(x=>x.st==='ferry'), tp=g.routes.car&&g.routes.car.find(x=>x.st==='tunnel');
+  if(fp&&(!sel||sel==='bus')&&!(id==='reg'&&sm)){const m=midpoint(fp.p.map(P));o+=`<text x="${f1(m[0])}" y="${f1(m[1]-(id==='ist'?10:7))}" text-anchor="middle" class="sl" fill="${RC.bus}">${id==='ist'?'배 20분':'배'}</text>`}
+  if(id==='ist'&&tp&&(!sel||sel==='car')&&!sm){const m=midpoint(tp.p.map(P));o+=`<text x="${f1(m[0])}" y="${f1(m[1]+18)}" text-anchor="middle" class="sl" fill="${RC.car}">유라시아 터널(차량)</text>`}
+ }
+ (g.lines||[]).forEach(Ln=>{
+  const dim=sel&&!Ln.r.includes(sel),hi=sel&&Ln.r.includes(sel);
+  let p=Ln.p.map(P); if(Ln.id==='yht') p=offset(p,sm?3:5);
+  const w=(Ln.w||4)*(sm?.8:1)+(hi?1.4:0),d=pd(p);
+  o+=`<g class="rt${dim?' dim':''}"><path d="${d}" class="case" stroke-width="${f1(w+3)}"/><path d="${d}" stroke="${Ln.c}" stroke-width="${f1(w)}"${Ln.d&&Ln.d!=='2 0'?` stroke-dasharray="${Ln.d}"`:''} class="ln"/></g>`;
+ });
+ if(g.lines){
+  const lab={b1:'B1 Marmaray',t1:'T1',m2:'M2',m4:'M4',f1:'F1',yht:'YHT',ferry:'배 20분',bus:'하렘행 버스'};
+  const at={b1:[2,3,.5,0,-9],t1:[10,11,.5,0,-8],m2:[5,6,.5,8,0],m4:[3,4,.5,0,-8],f1:[0,1,.5,0,-8],yht:[1,2,.45,16,4],ferry:[1,2,.45,0,18],bus:[1,2,.45,0,-9]};
+  if(!sm) g.lines.forEach(Ln=>{const s_=at[Ln.id]; if(!s_||(sel&&!Ln.r.includes(sel))) return; const A_=P(Ln.p[s_[0]]),B_=P(Ln.p[s_[1]]);
+   o+=`<text x="${f1(A_[0]+(B_[0]-A_[0])*s_[2]+s_[3])}" y="${f1(A_[1]+(B_[1]-A_[1])*s_[2]+s_[4])}" text-anchor="middle" class="sl" fill="${Ln.c}">${esc(lab[Ln.id])}</text>`});
+ }
+ (g.sta||[]).forEach(st=>{
+  const [x,y]=P(st.p); const showL=!sm||st.m; let m='';
+  if(st.n){m+=`<circle cx="${f1(x)}" cy="${f1(y)}" r="${sm?8:9.5}" class="nb"/><text x="${f1(x)}" y="${f1(y+4.2)}" text-anchor="middle" class="nt">${esc(st.n)}</text>`}
+  else if(st.pl){m+=`<circle cx="${f1(x)}" cy="${f1(y)}" r="${sm?2.6:3.4}" fill="#10213a"/>`}
+  else{m+=`<circle cx="${f1(x)}" cy="${f1(y)}" r="${st.x?(sm?4.5:6):(sm?3:4.2)}" fill="#fff" stroke="${st.c}" stroke-width="${st.x?3:2.4}"/>`}
+  if(showL) m+=label(x+st.dx,y+st.dy,st.t,st.s,st.a,st.b?'':(st.sm||st.pl?'small':''),sm,W,H);
+  o+=`<a href="${GM(st.t+' İstanbul')}" target="_blank" rel="noopener" aria-label="${esc(st.t)} 구글 지도">${m}</a>`;
+ });
+ (STOPS[id]||[]).forEach(st=>{
+  const q=g.stops[st.k]; if(!q||(sm&&st.hs)) return; const [x,y]=P(q);
+  const la=sm&&st.ma?st.ma:st.a, ldx=sm&&st.mdx!=null?st.mdx:(st.dx||0), ldy=sm&&st.mdy!=null?st.mdy:(st.dy||0);
+  const showL=st.t&&(!sm||st.m);
+  let m='';
+  if(st.big){m+=`<circle cx="${f1(x)}" cy="${f1(y)}" r="${sm?8:10}" class="pin"/><circle cx="${f1(x)}" cy="${f1(y)}" r="${sm?3:4}" fill="#fff"/>`}
+  else if(st.n){const z=st.z;m+=`<circle cx="${f1(x)}" cy="${f1(y)}" r="${sm?8:9.5}" class="${z?'zn':'nb'}"/><text x="${f1(x)}" y="${f1(y+4.2)}" text-anchor="middle" class="nt${z?' zt':''}">${esc(st.n)}</text>`}
+  else if(st.air){m+=`<circle cx="${f1(x)}" cy="${f1(y)}" r="${sm?4.5:5.5}" class="st air"/>`}
+  else{m+=`<circle cx="${f1(x)}" cy="${f1(y)}" r="${st.x?(sm?4:5.5):(sm?2.6:3.6)}" class="st${st.x?' xf':''}"/>`}
+  if(showL) m+=label(x+ldx,y+ldy,sm&&st.tm?st.tm:st.t,st.s,la,st.big?'big':(st.sm?'small':''),sm,W,H);
+  o+= st.q? `<a href="${GM(Q[st.q])}" target="_blank" rel="noopener" aria-label="${esc((st.t||'')+' 구글 지도')}">${m}</a>` : m;
+ });
+ (EDGE[id]||[]).forEach(e=>{ if(!e.t||sm&&id!=='izm') return; const p=P([e.x,e.y]);
+  o+=`<text x="${f1(p[0])}" y="${f1(p[1])}" text-anchor="${e.a}" class="edge">${esc(e.t)}</text>`});
+ const km=id==='reg'?(sm?20:10):1, px=km*1000/g.mpp*s, bx=10, by=H-12;
+ o+=`<g class="scale"><path d="M${bx},${by-5}V${by}H${f1(bx+px)}V${by-5}"/><text x="${f1(bx+px+5)}" y="${by}">${km} km</text></g>`;
+ o+=`<g class="north" transform="translate(${W-18} 22)"><path d="M0,-11L5,4L0,1L-5,4Z"/><text y="16" text-anchor="middle">N</text></g>`;
+ svg.setAttribute('viewBox',`0 0 ${W} ${H}`);
+ svg.innerHTML=o;
+}
+const figs=[...document.querySelectorAll('.gmap[data-map]')];
+figs.forEach(f=>{const g=GEO[f.dataset.map]; if(g) f.style.aspectRatio=g.w+' / '+g.h;});
+function drawAll(){figs.forEach(f=>draw(f.dataset.map))}
+function chips(){
+ document.querySelectorAll('[data-chips]').forEach(box=>{
+  box.innerHTML=`<button type="button" class="chip-r" data-r="" style="--c:#10213a" aria-pressed="${!sel}"><span class="dot"></span>전체</button>`+
+   ORDER.filter(r=>box.dataset.chips==='all'||box.dataset.chips.split(',').includes(r)).map(r=>`<button type="button" class="chip-r" data-r="${r}" style="--c:${RC[r]}" aria-pressed="${sel===r}"><span class="dot"></span>${esc(RN[r])}</button>`).join('');
+ });
+}
+function setSel(r){
+ sel=r||null; chips(); drawAll();
+ document.querySelectorAll('[data-rpanel]').forEach(p=>{p.hidden=(p.dataset.rpanel||'')!==(sel||'')});
+ document.querySelectorAll('.tl-row[data-r]').forEach(row=>{row.classList.toggle('on',sel===row.dataset.r);row.classList.toggle('off',!!sel&&sel!==row.dataset.r)});
+ document.querySelectorAll('tr[data-r]').forEach(row=>row.classList.toggle('on',sel===row.dataset.r));
+}
+document.addEventListener('click',e=>{
+ const c=e.target.closest('.chip-r[data-r]'); if(c){setSel(c.dataset.r===sel?null:c.dataset.r);return}
+ const b=e.target.closest('[data-show]'); if(b){setSel(b.dataset.show);const m=document.getElementById('map');if(m){const nav=document.querySelector('nav.toc'),off=(nav?nav.offsetHeight:0)+10;window.scrollTo({top:m.getBoundingClientRect().top+window.scrollY-off,behavior:matchMedia('(prefers-reduced-motion: reduce)').matches?'auto':'smooth'})}}
+});
+document.querySelectorAll('.tl-row[data-r]').forEach(row=>row.addEventListener('click',()=>setSel(row.dataset.r===sel?null:row.dataset.r)));
+const mapRO=new ResizeObserver(()=>drawAll());
+figs.forEach(f=>mapRO.observe(f));
+setSel(null);
+try{ if(window.self!==window.top){const pb=document.getElementById('printBtn'); if(pb) pb.style.display='none';} }catch(err){}
+}
+
+</script>
+</body>
+</html>

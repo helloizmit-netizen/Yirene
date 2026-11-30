@@ -31,7 +31,7 @@
 <body class="bg-zinc-50 text-zinc-900">
 
   <!-- 1. Hero Section -->
-  <section class="relative h-[60vh] md:h-[70vh] flex items-center justify-center bg-gradient-to-br from-zinc-900 via-zinc-800 to-blue-950 text-white overflow-hidden">
+  <section class="relative min-h-[60vh] md:min-h-[70vh] flex items-center justify-center bg-gradient-to-br from-zinc-900 via-zinc-800 to-blue-950 text-white overflow-hidden">
     <!-- 은은한 장식 원 -->
     <div class="absolute -top-24 -left-24 w-96 h-96 bg-blue-600/10 rounded-full blur-3xl"></div>
     <div class="absolute -bottom-24 -right-24 w-96 h-96 bg-amber-500/10 rounded-full blur-3xl"></div>
@@ -63,6 +63,19 @@
       </div>
     </div>
   </section>
+
+  <!-- 1-1. 여행 안내서 빠른 링크 (히어로 바로 아래) -->
+  <a href="guides/istanbul.html" class="group block bg-blue-950 text-white border-b border-blue-900/40">
+    <div class="max-w-3xl mx-auto px-4 py-3 flex items-center gap-3">
+      <i data-lucide="map" class="shrink-0 w-5 h-5 text-amber-400"></i>
+      <p class="min-w-0 flex-1 text-sm sm:text-base font-bold leading-snug break-keep">
+        이스탄불 주말 여행 안내서 <span class="font-normal text-white/70">· 버스·기차·배 다섯 가지 길</span>
+      </p>
+      <span class="shrink-0 inline-flex items-center gap-1 text-xs sm:text-sm font-bold text-amber-400 group-hover:text-amber-300">
+        보기<i data-lucide="chevron-right" class="w-4 h-4"></i>
+      </span>
+    </div>
+  </a>
 
   <!-- 2. 출장자 맞춤 혜택 Section -->
   <section class="py-14 md:py-20 px-4 max-w-6xl mx-auto">
@@ -220,6 +233,38 @@
 
       <p class="text-blue-600 font-bold mt-5 text-lg">🏃‍♂️ 현대자동차 이즈미트 공장 도보 출퇴근 가능</p>
       <p class="text-sm text-zinc-400 mt-2">* 게스트하우스 내 무료 전용 주차장 이용 가능</p>
+    </div>
+  </section>
+
+  <!-- 4-1. 게스트 여행 안내서 (다른 여행지 안내서는 아래 목록에 같은 형식으로 추가) -->
+  <section id="guides" class="py-12 md:py-16 px-4 bg-zinc-50 border-b border-zinc-200">
+    <div class="max-w-3xl mx-auto">
+      <div class="text-center mb-8">
+        <h2 class="text-2xl md:text-3xl font-bold mb-2">게스트 여행 안내서</h2>
+        <p class="text-zinc-600 text-sm md:text-base break-keep">숙소에서 출발하는 여행 코스를 정리해 두었습니다. 휴대폰으로 바로 보세요.</p>
+      </div>
+
+      <div class="space-y-3">
+        <!-- 여행 안내서 카드: 이즈미트 → 이스탄불 -->
+        <a href="guides/istanbul.html" class="group flex items-center gap-4 bg-white rounded-2xl border border-zinc-200 shadow-sm hover:shadow-md hover:border-blue-300 transition p-4 sm:p-5">
+          <div class="shrink-0 w-12 h-12 sm:w-14 sm:h-14 rounded-xl bg-gradient-to-br from-blue-950 to-blue-700 text-white grid place-items-center">
+            <i data-lucide="ship" class="w-6 h-6 sm:w-7 sm:h-7"></i>
+          </div>
+          <div class="min-w-0 flex-1">
+            <p class="text-[11px] sm:text-xs font-bold text-blue-700 tracking-wide mb-0.5">이스탄불 · 주말</p>
+            <p class="text-base sm:text-lg font-bold text-zinc-900 leading-snug break-keep">이즈미트 → 이스탄불 주말 여행</p>
+            <p class="text-sm text-zinc-500 mt-1 leading-relaxed break-keep">버스·기차·배 다섯 가지 길, 맛집 26곳, 하루 코스</p>
+          </div>
+          <div class="shrink-0 flex flex-col items-center gap-1 text-blue-700">
+            <i data-lucide="chevron-right" class="w-5 h-5"></i>
+            <span class="hidden sm:block text-xs font-bold">보기</span>
+          </div>
+        </a>
+
+        <!-- 다음 안내서 카드(카파도키아 등)는 위 <a> 블록과 같은 형식으로 이 자리에 추가 -->
+      </div>
+
+      <p class="text-center text-xs text-zinc-400 mt-4 break-keep">안내서는 인쇄해서 들고 다니셔도 됩니다.</p>
     </div>
   </section>
 
