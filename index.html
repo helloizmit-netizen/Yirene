@@ -3,6 +3,14 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <!-- Google tag (gtag.js) · Google Ads 전환 측정 AW-18602312470 -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=AW-18602312470"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'AW-18602312470');
+  </script>
   <title>이레네 게스트하우스 | 터키 이즈미트 출장자 맞춤 숙소</title>
   <meta name="description" content="터키 이즈미트 현대자동차 공장 도보 거리, 이레네 게스트하우스. 한식 조·석식과 무료 세탁, 공항 픽업까지 출장자 맞춤으로 준비합니다.">
   <!-- 카카오톡 등 링크 공유 미리보기 -->
@@ -388,6 +396,32 @@
         fallbackCopy(address, done);
       }
     }
+
+    /* Google Ads 전환: 문의 폼 전송 시 submit_lead_form 전환 발화 */
+    (function () {
+      var form = document.querySelector('form[action*="web3forms.com"]');
+      if (!form) return;
+      var sent = false;
+      form.addEventListener('submit', function (e) {
+        if (sent || typeof gtag !== 'function') return;  // 측정 불가(차단 등)면 원래대로 전송
+        e.preventDefault();
+        var moved = false;
+        var proceed = function () {
+          if (moved) return;
+          moved = true;
+          sent = true;
+          HTMLFormElement.prototype.submit.call(form);   // 전환 전송 뒤 폼은 한 번만 전송
+        };
+        gtag('event', 'conversion', {
+          'send_to': 'AW-18602312470/w7CwCLnW08EdEJaGo6ZF',
+          'value': 1.0,
+          'currency': 'TRY',
+          'event_callback': proceed,
+          'event_timeout': 800
+        });
+        setTimeout(proceed, 1000);                        // 전환 응답이 없어도 폼은 반드시 전송
+      });
+    })();
 
     function fallbackCopy(text, done) {
       const ta = document.createElement("textarea");
